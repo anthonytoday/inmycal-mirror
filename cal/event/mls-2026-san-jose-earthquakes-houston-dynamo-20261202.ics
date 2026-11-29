@@ -6,13 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-san-jose-earthquakes-houston-dynamo-20261202@sports.anthonytod
  ay.com
-DTSTAMP:20261110T064359Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-TRANSP:TRANSPARENT
+DTSTAMP:20261129T002224Z
+DTSTART:20261203T030000Z
+DTEND:20261203T045500Z
+TRANSP:OPAQUE
 SUMMARY:San Jose Earthquakes - Houston Dynamo
-DESCRIPTION:MLS\, Western Conference\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:MLS\, Western Conference\nhttps://inmycal.com
 LOCATION:PayPal Park\, San Jose\, CA
 URL:https://inmycal.com/mls/san-jose-earthquakes/
 STATUS:CONFIRMED

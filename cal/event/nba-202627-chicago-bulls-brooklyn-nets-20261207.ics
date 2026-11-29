@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-chicago-bulls-brooklyn-nets-20261207@sports.anthonytoday.com
+DTSTAMP:20261128T123659Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Brooklyn Nets @ Chicago Bulls
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+LOCATION:United Center
+URL:https://inmycal.com/nba/chicago-bulls/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

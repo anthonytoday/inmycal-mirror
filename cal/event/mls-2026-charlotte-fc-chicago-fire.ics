@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-charlotte-fc-chicago-fire@sports.anthonytoday.com
-DTSTAMP:20261110T003323Z
+DTSTAMP:20261129T002224Z
 DTSTART:20261128T173000Z
 DTEND:20261128T192500Z
 TRANSP:OPAQUE
-SUMMARY:Charlotte FC - Chicago Fire
+SUMMARY:Charlotte FC - Chicago Fire (2-1)
 DESCRIPTION:MLS\, Eastern Conference\nhttps://inmycal.com
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 URL:https://inmycal.com/mls/charlotte-fc/
