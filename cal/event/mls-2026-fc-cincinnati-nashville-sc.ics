@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-fc-cincinnati-nashville-sc@sports.anthonytoday.com
-DTSTAMP:20261120T121959Z
+DTSTAMP:20261129T121930Z
 DTSTART:20261128T233000Z
 DTEND:20261129T012500Z
 TRANSP:OPAQUE
-SUMMARY:FC Cincinnati - Nashville SC
+SUMMARY:FC Cincinnati - Nashville SC (1-0)
 DESCRIPTION:MLS\, Eastern Conference\nhttps://inmycal.com
 LOCATION:TQL Stadium\, Cincinnati\, OH
 URL:https://inmycal.com/mls/fc-cincinnati/

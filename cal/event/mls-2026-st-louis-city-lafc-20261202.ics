@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-st-louis-city-lafc-20261202@sports.anthonytoday.com
-DTSTAMP:20261110T064359Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-TRANSP:TRANSPARENT
+DTSTAMP:20261129T121930Z
+DTSTART:20261203T010000Z
+DTEND:20261203T025500Z
+TRANSP:OPAQUE
 SUMMARY:St. Louis City - LAFC
-DESCRIPTION:MLS\, Western Conference\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:MLS\, Western Conference\nhttps://inmycal.com
 LOCATION:Energizer Park\, St. Louis\, MO
 URL:https://inmycal.com/mls/st-louis-city/
 STATUS:CONFIRMED

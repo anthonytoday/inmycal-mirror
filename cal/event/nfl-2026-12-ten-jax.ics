@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-12-ten-jax@sports.anthonytoday.com
-DTSTAMP:20261118T001934Z
+DTSTAMP:20261130T002330Z
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
 TRANSP:OPAQUE
-SUMMARY:Tennessee Titans @ Jacksonville Jaguars
+SUMMARY:Tennessee Titans @ Jacksonville Jaguars (20-37)
 DESCRIPTION:NFL\, Week 12\nhttps://inmycal.com
 LOCATION:EverBank Stadium
 URL:https://inmycal.com/nfl/jacksonville-jaguars/

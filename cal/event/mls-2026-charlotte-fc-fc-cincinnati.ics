@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mls-2026-charlotte-fc-fc-cincinnati@sports.anthonytoday.com
+DTSTAMP:20261129T121930Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Charlotte FC - FC Cincinnati
+DESCRIPTION:MLS\, Eastern Conference\nKickoff time not announced yet.\nhttp
+ s://inmycal.com
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+URL:https://inmycal.com/mls/charlotte-fc/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

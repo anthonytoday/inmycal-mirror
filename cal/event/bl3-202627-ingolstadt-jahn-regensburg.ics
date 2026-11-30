@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-ingolstadt-jahn-regensburg@sports.anthonytoday.com
-DTSTAMP:20261105T032053Z
+DTSTAMP:20261130T001847Z
 DTSTART:20261129T183000Z
 DTEND:20261129T202500Z
 TRANSP:OPAQUE
-SUMMARY:Ingolstadt - Jahn Regensburg
+SUMMARY:Ingolstadt - Jahn Regensburg (1-1)
 DESCRIPTION:3. Liga\, Matchday 15\nhttps://inmycal.com
 LOCATION:Audi Sportpark\, Ingolstadt
 URL:https://inmycal.com/3-liga/ingolstadt/

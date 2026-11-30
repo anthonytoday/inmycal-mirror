@@ -4,13 +4,13 @@ PRODID:-//inmycal.com//InMyCal//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:nba-202627-washington-wizards-orlando-magic-20261122@sports.anthonytoda
- y.com
-DTSTAMP:20261129T014351Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+UID:nba-202627-washington-wizards-memphis-grizzlies-20261116@sports.anthony
+ today.com
+DTSTAMP:20261117T122200Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
 TRANSP:TRANSPARENT
-SUMMARY:Orlando Magic @ Washington Wizards (96-116)
+SUMMARY:Memphis Grizzlies @ Washington Wizards (136-120)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Capital One Arena
 URL:https://inmycal.com/nba/washington-wizards/

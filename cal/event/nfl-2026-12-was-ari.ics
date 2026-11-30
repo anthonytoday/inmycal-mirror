@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-12-was-ari@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261130T003413Z
 DTSTART:20261129T212500Z
 DTEND:20261130T004000Z
 TRANSP:OPAQUE
-SUMMARY:Washington Commanders @ Arizona Cardinals
+SUMMARY:Washington Commanders @ Arizona Cardinals (27-17)
 DESCRIPTION:NFL\, Week 12\nhttps://inmycal.com
 LOCATION:State Farm Stadium
 URL:https://inmycal.com/nfl/arizona-cardinals/
