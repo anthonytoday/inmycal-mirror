@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:efl1-202627-doncaster-rovers-bromley@sports.anthonytoday.com
-DTSTAMP:20261105T064202Z
+DTSTAMP:20261201T122924Z
 DTSTART:20261212T150000Z
 DTEND:20261212T165500Z
 TRANSP:OPAQUE
 SUMMARY:Doncaster Rovers - Bromley
 DESCRIPTION:League One\, Matchday 19\nhttps://inmycal.com
-LOCATION:The Eco-Power Stadium
+LOCATION:Club Doncaster Sports Village
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT

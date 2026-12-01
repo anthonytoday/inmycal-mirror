@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-new-orleans-pelicans-20261130@sports.anthon
  ytoday.com
-DTSTAMP:20261106T003438Z
-DTSTART:20261201T030000Z
-DTEND:20261201T053000Z
-TRANSP:OPAQUE
-SUMMARY:New Orleans Pelicans @ Sacramento Kings
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261201T121518Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:New Orleans Pelicans @ Sacramento Kings (113-105)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/
 STATUS:CONFIRMED

@@ -4,12 +4,12 @@ PRODID:-//inmycal.com//InMyCal//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:nba-202627-utah-jazz-san-antonio-spurs-20261115@sports.anthonytoday.com
-DTSTAMP:20261116T003335Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
+UID:nba-202627-utah-jazz-dallas-mavericks-20261122@sports.anthonytoday.com
+DTSTAMP:20261201T134409Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
-SUMMARY:San Antonio Spurs @ Utah Jazz (110-102)
+SUMMARY:Dallas Mavericks @ Utah Jazz (116-114)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Delta Center
 URL:https://inmycal.com/nba/utah-jazz/

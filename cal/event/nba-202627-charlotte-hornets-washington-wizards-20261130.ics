@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-charlotte-hornets-washington-wizards-20261130@sports.anthony
  today.com
-DTSTAMP:20261106T025300Z
-DTSTART:20261201T000000Z
-DTEND:20261201T023000Z
-TRANSP:OPAQUE
-SUMMARY:Washington Wizards @ Charlotte Hornets
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261201T122418Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Washington Wizards @ Charlotte Hornets (103-115)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Spectrum Center
 URL:https://inmycal.com/nba/charlotte-hornets/
 STATUS:CONFIRMED

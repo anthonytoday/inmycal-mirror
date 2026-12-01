@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-12-car-tb@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261201T071444Z
 DTSTART:20261201T011500Z
 DTEND:20261201T043000Z
 TRANSP:OPAQUE
-SUMMARY:Carolina Panthers @ Tampa Bay Buccaneers
+SUMMARY:Carolina Panthers @ Tampa Bay Buccaneers (38-20)
 DESCRIPTION:NFL\, Week 12\nhttps://inmycal.com
 LOCATION:Raymond James Stadium
 URL:https://inmycal.com/nfl/tampa-bay-buccaneers/
