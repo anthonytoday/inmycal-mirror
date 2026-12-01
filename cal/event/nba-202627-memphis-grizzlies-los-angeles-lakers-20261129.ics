@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-memphis-grizzlies-los-angeles-lakers-20261129@sports.anthony
  today.com
-DTSTAMP:20261130T013640Z
-DTSTART:20261129T210000Z
-DTEND:20261129T233000Z
-TRANSP:OPAQUE
-SUMMARY:Los Angeles Lakers @ Memphis Grizzlies
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261201T013959Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+TRANSP:TRANSPARENT
+SUMMARY:Los Angeles Lakers @ Memphis Grizzlies (105-93)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:FedExForum
 URL:https://inmycal.com/nba/memphis-grizzlies/
 STATUS:CONFIRMED

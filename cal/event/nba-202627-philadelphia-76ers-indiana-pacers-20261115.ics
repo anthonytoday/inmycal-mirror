@@ -4,16 +4,16 @@ PRODID:-//inmycal.com//InMyCal//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:nba-202627-los-angeles-clippers-charlotte-hornets-20261115@sports.antho
- nytoday.com
-DTSTAMP:20261116T083432Z
+UID:nba-202627-philadelphia-76ers-indiana-pacers-20261115@sports.anthonytod
+ ay.com
+DTSTAMP:20261116T002930Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 TRANSP:TRANSPARENT
-SUMMARY:Charlotte Hornets @ Los Angeles Clippers (106-113)
+SUMMARY:Indiana Pacers @ Philadelphia 76ers (124-131)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
-LOCATION:Intuit Dome
-URL:https://inmycal.com/nba/los-angeles-clippers/
+LOCATION:Xfinity Mobile Arena
+URL:https://inmycal.com/nba/philadelphia-76ers/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

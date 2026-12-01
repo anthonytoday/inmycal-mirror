@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-12-lv-cle@sports.anthonytoday.com
-DTSTAMP:20261118T001934Z
+DTSTAMP:20261130T122004Z
 DTSTART:20261130T012000Z
 DTEND:20261130T043500Z
 TRANSP:OPAQUE
-SUMMARY:Las Vegas Raiders @ Cleveland Browns
+SUMMARY:Las Vegas Raiders @ Cleveland Browns (16-13)
 DESCRIPTION:NFL\, Week 12\nhttps://inmycal.com
 LOCATION:Huntington Bank Field
 URL:https://inmycal.com/nfl/cleveland-browns/
