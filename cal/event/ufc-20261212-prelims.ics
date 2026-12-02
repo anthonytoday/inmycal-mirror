@@ -5,13 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20261212-prelims@sports.anthonytoday.com
-DTSTAMP:20261107T053726Z
+DTSTAMP:20261202T002109Z
 DTSTART:20261212T230000Z
 DTEND:20261213T010000Z
 TRANSP:OPAQUE
 SUMMARY:UFC 335: Oliveira vs. Lopes (Prelims)
-DESCRIPTION:UFC\nPrelims. Estimated start (usual start for the region)\; th
- e official time replaces it once published.\nhttps://inmycal.com
+DESCRIPTION:UFC\n\nPrelims (2 hrs before the main card)\n------------------
+ --\n• Jacqueline Cavalcanti vs. Michelle Montague @135\n• Quentin Pasl
+ ey vs. Junior Tafa @205\n• Roque Conceição Jr. vs. Nilson Rojas @125\n
+ \nMain card follows: Charles Oliveira (c) vs. Diego Lopes\n\nhttps://www.u
+ fc.com/event/ufc-335\n\nEstimated start (usual start for the region)\; the
+  official time replaces it once published.\n\nhttps://inmycal.com\n\nAccur
+ ate as of 2 Dec 2026\, 00:21 UTC
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://inmycal.com/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dfbpokal-202627-stuttgart-dynamo-dresden@sports.anthonytoday.com
-DTSTAMP:20261105T032057Z
+DTSTAMP:20261202T001908Z
 DTSTART:20261201T170000Z
 DTEND:20261201T185500Z
 TRANSP:OPAQUE
-SUMMARY:Stuttgart - Dynamo Dresden [DFB]
+SUMMARY:Stuttgart - Dynamo Dresden [DFB] (2-1)
 DESCRIPTION:DFB-Pokal\, Round of 16\nhttps://inmycal.com
 LOCATION:MHPArena\, Stuttgart
 URL:https://inmycal.com/bundesliga/stuttgart/

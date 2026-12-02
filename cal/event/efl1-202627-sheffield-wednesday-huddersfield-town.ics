@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efl1-202627-sheffield-wednesday-huddersfield-town@sports.anthonytoday.c
+ om
+DTSTAMP:20261105T064202Z
+DTSTART:20270101T150000Z
+DTEND:20270101T165500Z
+TRANSP:OPAQUE
+SUMMARY:Sheffield Wednesday - Huddersfield Town
+DESCRIPTION:League One\, Matchday 23\nhttps://inmycal.com
+LOCATION:Hillsborough
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

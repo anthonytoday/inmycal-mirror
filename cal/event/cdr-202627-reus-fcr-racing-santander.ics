@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-reus-fcr-racing-santander@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261202T001905Z
 DTSTART:20261201T180000Z
 DTEND:20261201T195500Z
 TRANSP:OPAQUE
-SUMMARY:Reus FCR - Racing Santander [CDR]
+SUMMARY:Reus FCR - Racing Santander [CDR] (3-1)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:Estadi Municipal de Reus\, Reus
 URL:https://inmycal.com/

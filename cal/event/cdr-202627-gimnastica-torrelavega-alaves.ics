@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-gimnastica-torrelavega-alaves@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261202T001905Z
 DTSTART:20261201T200000Z
 DTEND:20261201T215500Z
 TRANSP:OPAQUE
-SUMMARY:Gimnástica Torrelavega - Alavés [CDR]
+SUMMARY:Gimnástica Torrelavega - Alavés [CDR] (0-2)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:El Malecón\, Torrelavega
 URL:https://inmycal.com/
