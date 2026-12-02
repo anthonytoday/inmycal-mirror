@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-deportivo-la-coruna-barcelona@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261129T151500Z
 DTEND:20261129T171000Z
 TRANSP:OPAQUE
-SUMMARY:Deportivo La Coruña - Barcelona
+SUMMARY:Deportivo La Coruña - Barcelona (1-5)
 DESCRIPTION:La Liga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Riazor\, A Coruña
 URL:https://inmycal.com/la-liga/deportivo-la-coruna/

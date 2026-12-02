@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-osasuna-malaga@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261122T173000Z
 DTEND:20261122T192500Z
 TRANSP:OPAQUE
-SUMMARY:Osasuna - Málaga
+SUMMARY:Osasuna - Málaga (1-0)
 DESCRIPTION:La Liga\, Matchday 13\nhttps://inmycal.com
 LOCATION:El Sadar\, Pamplona
 URL:https://inmycal.com/la-liga/osasuna/

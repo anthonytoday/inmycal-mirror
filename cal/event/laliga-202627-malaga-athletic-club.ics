@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-malaga-athletic-club@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261128T151500Z
 DTEND:20261128T171000Z
 TRANSP:OPAQUE
-SUMMARY:Málaga - Athletic Club
+SUMMARY:Málaga - Athletic Club (3-4)
 DESCRIPTION:La Liga\, Matchday 14\nhttps://inmycal.com
 LOCATION:La Rosaleda\, Málaga
 URL:https://inmycal.com/la-liga/malaga/

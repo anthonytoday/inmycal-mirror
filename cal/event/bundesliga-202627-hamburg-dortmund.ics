@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hamburg-dortmund@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20270123T173000Z
+DTEND:20270123T192500Z
+TRANSP:OPAQUE
 SUMMARY:Hamburger SV - Borussia Dortmund
-DESCRIPTION:Bundesliga\, Matchday 18\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 18\nhttps://inmycal.com
 LOCATION:Volksparkstadion\, Hamburg
 URL:https://inmycal.com/bundesliga/hamburg/
 STATUS:CONFIRMED

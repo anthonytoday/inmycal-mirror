@@ -6,13 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-leverkusen-eintracht-frankfurt@sports.anthonytoday.co
  m
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261219T143000Z
+DTEND:20261219T162500Z
+TRANSP:OPAQUE
 SUMMARY:Leverkusen - Eintracht Frankfurt
-DESCRIPTION:Bundesliga\, Matchday 14\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 14\nhttps://inmycal.com
 LOCATION:BayArena\, Leverkusen
 URL:https://inmycal.com/bundesliga/leverkusen/
 STATUS:CONFIRMED

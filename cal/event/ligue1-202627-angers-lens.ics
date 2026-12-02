@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-angers-lens@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261128T161500Z
 DTEND:20261128T181000Z
 TRANSP:OPAQUE
-SUMMARY:Angers - Lens
+SUMMARY:Angers - Lens (2-5)
 DESCRIPTION:Ligue 1\, Matchday 12\nhttps://inmycal.com
 LOCATION:Stade Raymond Kopa\, Angers
 URL:https://inmycal.com/ligue-1/angers/

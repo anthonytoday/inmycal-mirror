@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-angers-nice@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261108T161500Z
 DTEND:20261108T181000Z
 TRANSP:OPAQUE
-SUMMARY:Angers - Nice
+SUMMARY:Angers - Nice (0-2)
 DESCRIPTION:Ligue 1\, Matchday 10\nhttps://inmycal.com
 LOCATION:Stade Raymond Kopa\, Angers
 URL:https://inmycal.com/ligue-1/angers/

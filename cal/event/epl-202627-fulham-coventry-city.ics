@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-fulham-coventry-city@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143457Z
+DTSTART:20270523T140000Z
+DTEND:20270523T155500Z
+TRANSP:OPAQUE
 SUMMARY:Fulham - Coventry City
-DESCRIPTION:Premier League\, Matchday 37\nKickoff time not announced yet.\n
- https://inmycal.com
+DESCRIPTION:Premier League\, Matchday 37\nhttps://inmycal.com
 LOCATION:Craven Cottage\, London
 URL:https://inmycal.com/premier-league/fulham/
 STATUS:CONFIRMED

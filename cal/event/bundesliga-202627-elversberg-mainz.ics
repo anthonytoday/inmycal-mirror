@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-elversberg-mainz@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261030T193000Z
 DTEND:20261030T212500Z
 TRANSP:OPAQUE
-SUMMARY:Elversberg - Mainz 05
+SUMMARY:Elversberg - Mainz 05 (4-1)
 DESCRIPTION:Bundesliga\, Matchday 8\nhttps://inmycal.com
 LOCATION:Ursapharm-Arena an der Kaiserlinde\, Spiesen-Elversberg
 URL:https://inmycal.com/bundesliga/elversberg/

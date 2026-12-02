@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-schalke-dortmund@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261206T143000Z
+DTEND:20261206T162500Z
+TRANSP:OPAQUE
 SUMMARY:Schalke 04 - Borussia Dortmund
-DESCRIPTION:Bundesliga\, Matchday 12\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Veltins-Arena\, Gelsenkirchen
 URL:https://inmycal.com/bundesliga/schalke/
 STATUS:CONFIRMED

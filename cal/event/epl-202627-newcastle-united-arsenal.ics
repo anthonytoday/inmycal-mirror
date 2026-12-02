@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-newcastle-united-arsenal@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261121T150000Z
 DTEND:20261121T165500Z
 TRANSP:OPAQUE
-SUMMARY:Newcastle United - Arsenal
+SUMMARY:Newcastle United - Arsenal (2-2)
 DESCRIPTION:Premier League\, Matchday 11\nhttps://inmycal.com
 LOCATION:St James' Park\, Newcastle
 URL:https://inmycal.com/premier-league/newcastle-united/

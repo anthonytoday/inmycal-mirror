@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-sassuolo-fiorentina@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261102T173000Z
 DTEND:20261102T192500Z
 TRANSP:OPAQUE
-SUMMARY:Sassuolo - Fiorentina
+SUMMARY:Sassuolo - Fiorentina (2-4)
 DESCRIPTION:Serie A\, Matchday 10\nhttps://inmycal.com
 LOCATION:Mapei Stadium\, Reggio Emilia
 URL:https://inmycal.com/serie-a/sassuolo/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-bologna-monza@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261031T140000Z
 DTEND:20261031T155500Z
 TRANSP:OPAQUE
-SUMMARY:Bologna - Monza
+SUMMARY:Bologna - Monza (2-1)
 DESCRIPTION:Serie A\, Matchday 10\nhttps://inmycal.com
 LOCATION:Stadio Renato Dall'Ara\, Bologna
 URL:https://inmycal.com/serie-a/bologna/

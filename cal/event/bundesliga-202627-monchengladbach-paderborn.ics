@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-monchengladbach-paderborn@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261031T143000Z
 DTEND:20261031T162500Z
 TRANSP:OPAQUE
-SUMMARY:Mönchengladbach - Paderborn
+SUMMARY:Mönchengladbach - Paderborn (0-0)
 DESCRIPTION:Bundesliga\, Matchday 8\nhttps://inmycal.com
 LOCATION:Borussia-Park\, Mönchengladbach
 URL:https://inmycal.com/bundesliga/monchengladbach/

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-deportivo-la-coruna-real-madrid@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143508Z
+DTSTART:20261220T200000Z
+DTEND:20261220T215500Z
+TRANSP:OPAQUE
 SUMMARY:Deportivo La Coruña - Real Madrid
-DESCRIPTION:La Liga\, Matchday 17\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Riazor\, A Coruña
 URL:https://inmycal.com/la-liga/deportivo-la-coruna/
 STATUS:CONFIRMED

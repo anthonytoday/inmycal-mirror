@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-paderborn-eintracht-frankfurt@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261107T143000Z
 DTEND:20261107T162500Z
 TRANSP:OPAQUE
-SUMMARY:Paderborn - Eintracht Frankfurt
+SUMMARY:Paderborn - Eintracht Frankfurt (2-2)
 DESCRIPTION:Bundesliga\, Matchday 9\nhttps://inmycal.com
 LOCATION:Home Deluxe Arena\, Paderborn
 URL:https://inmycal.com/bundesliga/paderborn/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-koln-elversberg@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261128T143000Z
 DTEND:20261128T162500Z
 TRANSP:OPAQUE
-SUMMARY:Köln - Elversberg
+SUMMARY:Köln - Elversberg (5-0)
 DESCRIPTION:Bundesliga\, Matchday 11\nhttps://inmycal.com
 LOCATION:RheinEnergieStadion\, Cologne
 URL:https://inmycal.com/bundesliga/koln/

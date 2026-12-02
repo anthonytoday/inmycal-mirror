@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-brighton-newcastle-united@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261128T150000Z
 DTEND:20261128T165500Z
 TRANSP:OPAQUE
-SUMMARY:Brighton - Newcastle United
+SUMMARY:Brighton - Newcastle United (0-1)
 DESCRIPTION:Premier League\, Matchday 12\nhttps://inmycal.com
 LOCATION:Amex Stadium\, Brighton
 URL:https://inmycal.com/premier-league/brighton/

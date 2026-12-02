@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-augsburg-paderborn@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261219T143000Z
+DTEND:20261219T162500Z
+TRANSP:OPAQUE
 SUMMARY:Augsburg - Paderborn
-DESCRIPTION:Bundesliga\, Matchday 14\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 14\nhttps://inmycal.com
 LOCATION:WWK Arena\, Augsburg
 URL:https://inmycal.com/bundesliga/augsburg/
 STATUS:CONFIRMED

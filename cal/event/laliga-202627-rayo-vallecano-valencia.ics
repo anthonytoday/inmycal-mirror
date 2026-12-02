@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-rayo-vallecano-valencia@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261121T151500Z
 DTEND:20261121T171000Z
 TRANSP:OPAQUE
-SUMMARY:Rayo Vallecano - Valencia
+SUMMARY:Rayo Vallecano - Valencia (0-1)
 DESCRIPTION:La Liga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Estadio de Vallecas\, Madrid
 URL:https://inmycal.com/la-liga/rayo-vallecano/

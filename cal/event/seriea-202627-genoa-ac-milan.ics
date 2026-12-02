@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-genoa-ac-milan@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261108T140000Z
 DTEND:20261108T155500Z
 TRANSP:OPAQUE
-SUMMARY:Genoa - AC Milan
+SUMMARY:Genoa - AC Milan (1-2)
 DESCRIPTION:Serie A\, Matchday 11\nhttps://inmycal.com
 LOCATION:Stadio Luigi Ferraris\, Genoa
 URL:https://inmycal.com/serie-a/genoa/

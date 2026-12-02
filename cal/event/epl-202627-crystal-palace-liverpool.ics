@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-crystal-palace-liverpool@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261107T150000Z
 DTEND:20261107T165500Z
 TRANSP:OPAQUE
-SUMMARY:Crystal Palace - Liverpool
+SUMMARY:Crystal Palace - Liverpool (1-3)
 DESCRIPTION:Premier League\, Matchday 10\nhttps://inmycal.com
 LOCATION:Selhurst Park\, London
 URL:https://inmycal.com/premier-league/crystal-palace/

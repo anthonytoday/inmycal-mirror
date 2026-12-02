@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-marseille-le-havre@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261025T161500Z
 DTEND:20261025T181000Z
 TRANSP:OPAQUE
-SUMMARY:Marseille - Le Havre
+SUMMARY:Marseille - Le Havre (4-3)
 DESCRIPTION:Ligue 1\, Matchday 8\nhttps://inmycal.com
 LOCATION:Orange Vélodrome\, Marseille
 URL:https://inmycal.com/ligue-1/marseille/

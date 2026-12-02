@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-west-brom-southampton@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261202T143712Z
 DTSTART:20261103T200000Z
 DTEND:20261103T215500Z
 TRANSP:OPAQUE
-SUMMARY:West Brom - Southampton
+SUMMARY:West Brom - Southampton (1-1)
 DESCRIPTION:Championship\, Matchday 14\nhttps://inmycal.com
 LOCATION:The Hawthorns\, West Bromwich
 URL:https://inmycal.com/championship/west-brom/

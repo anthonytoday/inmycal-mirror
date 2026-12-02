@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-bayern-munich-paderborn@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261204T193000Z
+DTEND:20261204T212500Z
+TRANSP:OPAQUE
 SUMMARY:Bayern Munich - Paderborn
-DESCRIPTION:Bundesliga\, Matchday 12\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Allianz Arena\, Munich
 URL:https://inmycal.com/bundesliga/bayern-munich/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-watford-lincoln-city@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261202T143712Z
 DTSTART:20261103T194500Z
 DTEND:20261103T214000Z
 TRANSP:OPAQUE
-SUMMARY:Watford - Lincoln City
+SUMMARY:Watford - Lincoln City (1-0)
 DESCRIPTION:Championship\, Matchday 14\nhttps://inmycal.com
 LOCATION:Vicarage Road\, Watford
 URL:https://inmycal.com/championship/watford/

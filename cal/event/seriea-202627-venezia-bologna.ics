@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-venezia-bologna@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Venezia - Bologna
-DESCRIPTION:Serie A\, Matchday 13\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DTSTAMP:20261202T143700Z
+DTSTART:20261127T194500Z
+DTEND:20261127T214000Z
+TRANSP:OPAQUE
+SUMMARY:Venezia - Bologna (0-0)
+DESCRIPTION:Serie A\, Matchday 13\nhttps://inmycal.com
 LOCATION:Stadio Pier Luigi Penzo\, Venice
 URL:https://inmycal.com/serie-a/venezia/
 STATUS:CONFIRMED

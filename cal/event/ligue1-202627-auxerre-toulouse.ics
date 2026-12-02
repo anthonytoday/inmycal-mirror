@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-auxerre-toulouse@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143708Z
+DTSTART:20261211T194500Z
+DTEND:20261211T214000Z
+TRANSP:OPAQUE
 SUMMARY:Auxerre - Toulouse
-DESCRIPTION:Ligue 1\, Matchday 14\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:Ligue 1\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
 URL:https://inmycal.com/ligue-1/auxerre/
 STATUS:CONFIRMED

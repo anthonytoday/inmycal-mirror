@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-cagliari-ac-milan@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Cagliari - AC Milan
-DESCRIPTION:Serie A\, Matchday 13\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DTSTAMP:20261202T143700Z
+DTSTART:20261130T194500Z
+DTEND:20261130T214000Z
+TRANSP:OPAQUE
+SUMMARY:Cagliari - AC Milan (0-1)
+DESCRIPTION:Serie A\, Matchday 13\nhttps://inmycal.com
 LOCATION:Unipol Domus\, Cagliari
 URL:https://inmycal.com/serie-a/cagliari/
 STATUS:CONFIRMED

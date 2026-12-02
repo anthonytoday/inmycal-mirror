@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-lens-marseille@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261108T194500Z
 DTEND:20261108T214000Z
 TRANSP:OPAQUE
-SUMMARY:Lens - Marseille
+SUMMARY:Lens - Marseille (1-2)
 DESCRIPTION:Ligue 1\, Matchday 10\nhttps://inmycal.com
 LOCATION:Stade Bollaert-Delelis\, Lens
 URL:https://inmycal.com/ligue-1/lens/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-real-betis-rayo-vallecano@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261128T130000Z
 DTEND:20261128T145500Z
 TRANSP:OPAQUE
-SUMMARY:Real Betis - Rayo Vallecano
+SUMMARY:Real Betis - Rayo Vallecano (0-1)
 DESCRIPTION:La Liga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Benito Villamarín\, Seville
 URL:https://inmycal.com/la-liga/real-betis/

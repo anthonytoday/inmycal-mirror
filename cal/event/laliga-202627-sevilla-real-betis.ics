@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-sevilla-real-betis@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261121T173000Z
 DTEND:20261121T192500Z
 TRANSP:OPAQUE
-SUMMARY:Sevilla - Real Betis
+SUMMARY:Sevilla - Real Betis (1-1)
 DESCRIPTION:La Liga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Ramón Sánchez-Pizjuán\, Seville
 URL:https://inmycal.com/la-liga/sevilla/

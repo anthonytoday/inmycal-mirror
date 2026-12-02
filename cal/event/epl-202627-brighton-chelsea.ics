@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-brighton-chelsea@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143457Z
+DTSTART:20270417T140000Z
+DTEND:20270417T155500Z
+TRANSP:OPAQUE
 SUMMARY:Brighton - Chelsea
-DESCRIPTION:Premier League\, Matchday 32\nKickoff time not announced yet.\n
- https://inmycal.com
+DESCRIPTION:Premier League\, Matchday 32\nhttps://inmycal.com
 LOCATION:Amex Stadium\, Brighton
 URL:https://inmycal.com/premier-league/brighton/
 STATUS:CONFIRMED

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-coventry-city-manchester-united@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143457Z
+DTSTART:20270501T140000Z
+DTEND:20270501T155500Z
+TRANSP:OPAQUE
 SUMMARY:Coventry City - Manchester United
-DESCRIPTION:Premier League\, Matchday 34\nKickoff time not announced yet.\n
- https://inmycal.com
+DESCRIPTION:Premier League\, Matchday 34\nhttps://inmycal.com
 LOCATION:Coventry Building Society Arena\, Coventry
 URL:https://inmycal.com/premier-league/coventry-city/
 STATUS:CONFIRMED

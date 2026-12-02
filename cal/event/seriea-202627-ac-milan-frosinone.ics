@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-ac-milan-frosinone@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261122T140000Z
 DTEND:20261122T155500Z
 TRANSP:OPAQUE
-SUMMARY:AC Milan - Frosinone
+SUMMARY:AC Milan - Frosinone (5-1)
 DESCRIPTION:Serie A\, Matchday 12\nhttps://inmycal.com
 LOCATION:San Siro\, Milan
 URL:https://inmycal.com/serie-a/ac-milan/

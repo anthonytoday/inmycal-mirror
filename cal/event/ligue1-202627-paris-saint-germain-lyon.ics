@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-paris-saint-germain-lyon@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261025T194500Z
 DTEND:20261025T214000Z
 TRANSP:OPAQUE
-SUMMARY:Paris Saint-Germain - Lyon
+SUMMARY:Paris Saint-Germain - Lyon (2-0)
 DESCRIPTION:Ligue 1\, Matchday 8\nhttps://inmycal.com
 LOCATION:Parc des Princes\, Paris
 URL:https://inmycal.com/ligue-1/paris-saint-germain/

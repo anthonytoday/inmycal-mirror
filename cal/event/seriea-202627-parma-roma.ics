@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-parma-roma@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261121T170000Z
 DTEND:20261121T185500Z
 TRANSP:OPAQUE
-SUMMARY:Parma - Roma
+SUMMARY:Parma - Roma (1-5)
 DESCRIPTION:Serie A\, Matchday 12\nhttps://inmycal.com
 LOCATION:Stadio Ennio Tardini\, Parma
 URL:https://inmycal.com/serie-a/parma/

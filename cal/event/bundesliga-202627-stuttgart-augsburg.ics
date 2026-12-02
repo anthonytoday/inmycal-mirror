@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-stuttgart-augsburg@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20270109T143000Z
+DTEND:20270109T162500Z
+TRANSP:OPAQUE
 SUMMARY:Stuttgart - Augsburg
-DESCRIPTION:Bundesliga\, Matchday 15\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 15\nhttps://inmycal.com
 LOCATION:MHPArena\, Stuttgart
 URL:https://inmycal.com/bundesliga/stuttgart/
 STATUS:CONFIRMED

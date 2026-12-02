@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-racing-santander-real-madrid@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261101T151500Z
 DTEND:20261101T171000Z
 TRANSP:OPAQUE
-SUMMARY:Racing Santander - Real Madrid
+SUMMARY:Racing Santander - Real Madrid (0-3)
 DESCRIPTION:La Liga\, Matchday 11\nhttps://inmycal.com
 LOCATION:El Sardinero\, Santander
 URL:https://inmycal.com/la-liga/racing-santander/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hoffenheim-augsburg@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261129T163000Z
 DTEND:20261129T182500Z
 TRANSP:OPAQUE
-SUMMARY:Hoffenheim - Augsburg
+SUMMARY:Hoffenheim - Augsburg (0-4)
 DESCRIPTION:Bundesliga\, Matchday 11\nhttps://inmycal.com
 LOCATION:PreZero Arena\, Sinsheim
 URL:https://inmycal.com/bundesliga/hoffenheim/

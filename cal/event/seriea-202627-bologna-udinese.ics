@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-bologna-udinese@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261122T170000Z
 DTEND:20261122T185500Z
 TRANSP:OPAQUE
-SUMMARY:Bologna - Udinese
+SUMMARY:Bologna - Udinese (1-1)
 DESCRIPTION:Serie A\, Matchday 12\nhttps://inmycal.com
 LOCATION:Stadio Renato Dall'Ara\, Bologna
 URL:https://inmycal.com/serie-a/bologna/

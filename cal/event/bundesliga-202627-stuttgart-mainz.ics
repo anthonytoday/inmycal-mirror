@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-stuttgart-mainz@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20270115T193000Z
+DTEND:20270115T212500Z
+TRANSP:OPAQUE
 SUMMARY:Stuttgart - Mainz 05
-DESCRIPTION:Bundesliga\, Matchday 17\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 17\nhttps://inmycal.com
 LOCATION:MHPArena\, Stuttgart
 URL:https://inmycal.com/bundesliga/stuttgart/
 STATUS:CONFIRMED

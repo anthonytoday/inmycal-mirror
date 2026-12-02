@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-bayern-munich-koln@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261120T193000Z
 DTEND:20261120T212500Z
 TRANSP:OPAQUE
-SUMMARY:Bayern Munich - Köln
+SUMMARY:Bayern Munich - Köln (1-1)
 DESCRIPTION:Bundesliga\, Matchday 10\nhttps://inmycal.com
 LOCATION:Allianz Arena\, Munich
 URL:https://inmycal.com/bundesliga/bayern-munich/

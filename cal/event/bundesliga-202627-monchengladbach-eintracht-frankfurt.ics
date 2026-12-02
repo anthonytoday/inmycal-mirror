@@ -6,13 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-monchengladbach-eintracht-frankfurt@sports.anthonytod
  ay.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261212T173000Z
+DTEND:20261212T192500Z
+TRANSP:OPAQUE
 SUMMARY:Mönchengladbach - Eintracht Frankfurt
-DESCRIPTION:Bundesliga\, Matchday 13\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Borussia-Park\, Mönchengladbach
 URL:https://inmycal.com/bundesliga/monchengladbach/
 STATUS:CONFIRMED

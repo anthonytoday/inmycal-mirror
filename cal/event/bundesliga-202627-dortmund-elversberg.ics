@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-dortmund-elversberg@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261107T143000Z
 DTEND:20261107T162500Z
 TRANSP:OPAQUE
-SUMMARY:Borussia Dortmund - Elversberg
+SUMMARY:Borussia Dortmund - Elversberg (2-1)
 DESCRIPTION:Bundesliga\, Matchday 9\nhttps://inmycal.com
 LOCATION:Signal Iduna Park\, Dortmund
 URL:https://inmycal.com/bundesliga/dortmund/

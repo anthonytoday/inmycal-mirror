@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-union-berlin-hoffenheim@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261220T163000Z
+DTEND:20261220T182500Z
+TRANSP:OPAQUE
 SUMMARY:Union Berlin - Hoffenheim
-DESCRIPTION:Bundesliga\, Matchday 14\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stadion An der Alten Försterei\, Berlin
 URL:https://inmycal.com/bundesliga/union-berlin/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hamburg-monchengladbach@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261106T193000Z
 DTEND:20261106T212500Z
 TRANSP:OPAQUE
-SUMMARY:Hamburger SV - Mönchengladbach
+SUMMARY:Hamburger SV - Mönchengladbach (3-1)
 DESCRIPTION:Bundesliga\, Matchday 9\nhttps://inmycal.com
 LOCATION:Volksparkstadion\, Hamburg
 URL:https://inmycal.com/bundesliga/hamburg/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-toulouse-troyes@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261024T151500Z
 DTEND:20261024T171000Z
 TRANSP:OPAQUE
-SUMMARY:Toulouse - Troyes
+SUMMARY:Toulouse - Troyes (0-0)
 DESCRIPTION:Ligue 1\, Matchday 8\nhttps://inmycal.com
 LOCATION:Stadium de Toulouse\, Toulouse
 URL:https://inmycal.com/ligue-1/toulouse/

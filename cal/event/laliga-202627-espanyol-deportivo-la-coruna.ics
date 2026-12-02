@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-espanyol-deportivo-la-coruna@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261107T151500Z
 DTEND:20261107T171000Z
 TRANSP:OPAQUE
-SUMMARY:Espanyol - Deportivo La Coruña
+SUMMARY:Espanyol - Deportivo La Coruña (0-0)
 DESCRIPTION:La Liga\, Matchday 12\nhttps://inmycal.com
 LOCATION:RCDE Stadium\, Cornellà de Llobregat
 URL:https://inmycal.com/la-liga/espanyol/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-bolton-wanderers-portsmouth@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261202T143712Z
 DTSTART:20261121T150000Z
 DTEND:20261121T165500Z
 TRANSP:OPAQUE
-SUMMARY:Bolton Wanderers - Portsmouth
+SUMMARY:Bolton Wanderers - Portsmouth (1-1)
 DESCRIPTION:Championship\, Matchday 16\nhttps://inmycal.com
 LOCATION:Toughsheet Community Stadium\, Bolton
 URL:https://inmycal.com/championship/bolton-wanderers/

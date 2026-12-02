@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hamburg-leverkusen@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20270110T163000Z
+DTEND:20270110T182500Z
+TRANSP:OPAQUE
 SUMMARY:Hamburger SV - Leverkusen
-DESCRIPTION:Bundesliga\, Matchday 15\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 15\nhttps://inmycal.com
 LOCATION:Volksparkstadion\, Hamburg
 URL:https://inmycal.com/bundesliga/hamburg/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-mainz-union-berlin@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261128T143000Z
 DTEND:20261128T162500Z
 TRANSP:OPAQUE
-SUMMARY:Mainz 05 - Union Berlin
+SUMMARY:Mainz 05 - Union Berlin (2-1)
 DESCRIPTION:Bundesliga\, Matchday 11\nhttps://inmycal.com
 LOCATION:Mewa Arena\, Mainz
 URL:https://inmycal.com/bundesliga/mainz/

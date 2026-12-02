@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-marseille-troyes@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143708Z
+DTSTART:20270131T161500Z
+DTEND:20270131T181000Z
+TRANSP:OPAQUE
 SUMMARY:Marseille - Troyes
-DESCRIPTION:Ligue 1\, Matchday 18\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:Ligue 1\, Matchday 18\nhttps://inmycal.com
 LOCATION:Orange Vélodrome\, Marseille
 URL:https://inmycal.com/ligue-1/marseille/
 STATUS:CONFIRMED

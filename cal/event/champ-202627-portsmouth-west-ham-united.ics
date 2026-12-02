@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-portsmouth-west-ham-united@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261202T143712Z
 DTSTART:20261124T194500Z
 DTEND:20261124T214000Z
 TRANSP:OPAQUE
-SUMMARY:Portsmouth - West Ham United
+SUMMARY:Portsmouth - West Ham United (1-0)
 DESCRIPTION:Championship\, Matchday 17\nhttps://inmycal.com
 LOCATION:Fratton Park\, Portsmouth
 URL:https://inmycal.com/championship/portsmouth/

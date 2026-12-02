@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-auxerre-le-mans@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261025T161500Z
 DTEND:20261025T181000Z
 TRANSP:OPAQUE
-SUMMARY:Auxerre - Le Mans
+SUMMARY:Auxerre - Le Mans (1-1)
 DESCRIPTION:Ligue 1\, Matchday 8\nhttps://inmycal.com
 LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
 URL:https://inmycal.com/ligue-1/auxerre/

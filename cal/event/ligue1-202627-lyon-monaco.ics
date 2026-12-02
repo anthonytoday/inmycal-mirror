@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-lyon-monaco@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261129T194500Z
 DTEND:20261129T214000Z
 TRANSP:OPAQUE
-SUMMARY:Lyon - Monaco
+SUMMARY:Lyon - Monaco (1-3)
 DESCRIPTION:Ligue 1\, Matchday 12\nhttps://inmycal.com
 LOCATION:Groupama Stadium\, Décines-Charpieu
 URL:https://inmycal.com/ligue-1/lyon/

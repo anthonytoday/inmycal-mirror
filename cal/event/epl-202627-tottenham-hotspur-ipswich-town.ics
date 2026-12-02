@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-tottenham-hotspur-ipswich-town@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261121T150000Z
 DTEND:20261121T165500Z
 TRANSP:OPAQUE
-SUMMARY:Tottenham Hotspur - Ipswich Town
+SUMMARY:Tottenham Hotspur - Ipswich Town (2-0)
 DESCRIPTION:Premier League\, Matchday 11\nhttps://inmycal.com
 LOCATION:Tottenham Hotspur Stadium\, London
 URL:https://inmycal.com/premier-league/tottenham-hotspur/

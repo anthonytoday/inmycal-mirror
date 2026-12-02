@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-osasuna-athletic-club@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261107T173000Z
 DTEND:20261107T192500Z
 TRANSP:OPAQUE
-SUMMARY:Osasuna - Athletic Club
+SUMMARY:Osasuna - Athletic Club (1-1)
 DESCRIPTION:La Liga\, Matchday 12\nhttps://inmycal.com
 LOCATION:El Sadar\, Pamplona
 URL:https://inmycal.com/la-liga/osasuna/

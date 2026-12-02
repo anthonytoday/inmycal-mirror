@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-freiburg-union-berlin@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261108T163000Z
 DTEND:20261108T182500Z
 TRANSP:OPAQUE
-SUMMARY:Freiburg - Union Berlin
+SUMMARY:Freiburg - Union Berlin (2-0)
 DESCRIPTION:Bundesliga\, Matchday 9\nhttps://inmycal.com
 LOCATION:Europa-Park Stadion\, Freiburg
 URL:https://inmycal.com/bundesliga/freiburg/

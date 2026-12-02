@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hamburg-schalke@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261211T193000Z
+DTEND:20261211T212500Z
+TRANSP:OPAQUE
 SUMMARY:Hamburger SV - Schalke 04
-DESCRIPTION:Bundesliga\, Matchday 13\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Volksparkstadion\, Hamburg
 URL:https://inmycal.com/bundesliga/hamburg/
 STATUS:CONFIRMED

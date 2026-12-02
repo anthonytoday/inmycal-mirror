@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-monza-napoli@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261028T194500Z
 DTEND:20261028T214000Z
 TRANSP:OPAQUE
-SUMMARY:Monza - Napoli
+SUMMARY:Monza - Napoli (1-4)
 DESCRIPTION:Serie A\, Matchday 9\nhttps://inmycal.com
 LOCATION:U-Power Stadium\, Monza
 URL:https://inmycal.com/serie-a/monza/

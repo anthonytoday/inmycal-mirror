@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-como-venezia@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261101T113000Z
 DTEND:20261101T132500Z
 TRANSP:OPAQUE
-SUMMARY:Como - Venezia
+SUMMARY:Como - Venezia (1-0)
 DESCRIPTION:Serie A\, Matchday 10\nhttps://inmycal.com
 LOCATION:Stadio Giuseppe Sinigaglia\, Como
 URL:https://inmycal.com/serie-a/como/

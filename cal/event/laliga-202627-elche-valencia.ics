@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-elche-valencia@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261101T173000Z
 DTEND:20261101T192500Z
 TRANSP:OPAQUE
-SUMMARY:Elche - Valencia
+SUMMARY:Elche - Valencia (0-1)
 DESCRIPTION:La Liga\, Matchday 11\nhttps://inmycal.com
 LOCATION:Martínez Valero\, Elche
 URL:https://inmycal.com/la-liga/elche/

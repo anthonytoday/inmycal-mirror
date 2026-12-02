@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-cleveland-cavaliers-indiana-pacers-20261201@sports.anthonyto
  day.com
-DTSTAMP:20261106T035335Z
-DTSTART:20261202T000000Z
-DTEND:20261202T023000Z
-TRANSP:OPAQUE
-SUMMARY:Indiana Pacers @ Cleveland Cavaliers
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261202T121502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Indiana Pacers @ Cleveland Cavaliers (124-107)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Rocket Arena
 URL:https://inmycal.com/nba/cleveland-cavaliers/
 STATUS:CONFIRMED

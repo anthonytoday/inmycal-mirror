@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-sassuolo-parma@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143700Z
+DTSTART:20261219T140000Z
+DTEND:20261219T155500Z
+TRANSP:OPAQUE
 SUMMARY:Sassuolo - Parma
-DESCRIPTION:Serie A\, Matchday 16\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:Serie A\, Matchday 16\nhttps://inmycal.com
 LOCATION:Mapei Stadium\, Reggio Emilia
 URL:https://inmycal.com/serie-a/sassuolo/
 STATUS:CONFIRMED

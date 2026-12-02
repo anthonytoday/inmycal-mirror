@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-napoli-cagliari@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143700Z
+DTSTART:20270107T194500Z
+DTEND:20270107T214000Z
+TRANSP:OPAQUE
 SUMMARY:Napoli - Cagliari
-DESCRIPTION:Serie A\, Matchday 18\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:Serie A\, Matchday 18\nhttps://inmycal.com
 LOCATION:Stadio Diego Armando Maradona\, Naples
 URL:https://inmycal.com/serie-a/napoli/
 STATUS:CONFIRMED

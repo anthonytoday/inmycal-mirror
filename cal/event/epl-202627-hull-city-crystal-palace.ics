@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-hull-city-crystal-palace@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143457Z
+DTSTART:20270131T140000Z
+DTEND:20270131T155500Z
+TRANSP:OPAQUE
 SUMMARY:Hull City - Crystal Palace
-DESCRIPTION:Premier League\, Matchday 23\nKickoff time not announced yet.\n
- https://inmycal.com
+DESCRIPTION:Premier League\, Matchday 23\nhttps://inmycal.com
 LOCATION:MKM Stadium\, Hull
 URL:https://inmycal.com/premier-league/hull-city/
 STATUS:CONFIRMED

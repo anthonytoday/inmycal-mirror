@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-freiburg-hoffenheim@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261205T143000Z
+DTEND:20261205T162500Z
+TRANSP:OPAQUE
 SUMMARY:Freiburg - Hoffenheim
-DESCRIPTION:Bundesliga\, Matchday 12\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Europa-Park Stadion\, Freiburg
 URL:https://inmycal.com/bundesliga/freiburg/
 STATUS:CONFIRMED

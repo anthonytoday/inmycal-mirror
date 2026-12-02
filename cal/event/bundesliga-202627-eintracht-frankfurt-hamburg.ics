@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-eintracht-frankfurt-hamburg@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261101T163000Z
 DTEND:20261101T182500Z
 TRANSP:OPAQUE
-SUMMARY:Eintracht Frankfurt - Hamburger SV
+SUMMARY:Eintracht Frankfurt - Hamburger SV (3-1)
 DESCRIPTION:Bundesliga\, Matchday 8\nhttps://inmycal.com
 LOCATION:Deutsche Bank Park\, Frankfurt
 URL:https://inmycal.com/bundesliga/eintracht-frankfurt/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-genoa-juventus@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261028T194500Z
 DTEND:20261028T214000Z
 TRANSP:OPAQUE
-SUMMARY:Genoa - Juventus
+SUMMARY:Genoa - Juventus (2-0)
 DESCRIPTION:Serie A\, Matchday 9\nhttps://inmycal.com
 LOCATION:Stadio Luigi Ferraris\, Genoa
 URL:https://inmycal.com/serie-a/genoa/

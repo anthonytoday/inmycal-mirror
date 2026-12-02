@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-crystal-palace-coventry-city@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143457Z
+DTSTART:20270206T150000Z
+DTEND:20270206T165500Z
+TRANSP:OPAQUE
 SUMMARY:Crystal Palace - Coventry City
-DESCRIPTION:Premier League\, Matchday 24\nKickoff time not announced yet.\n
- https://inmycal.com
+DESCRIPTION:Premier League\, Matchday 24\nhttps://inmycal.com
 LOCATION:Selhurst Park\, London
 URL:https://inmycal.com/premier-league/crystal-palace/
 STATUS:CONFIRMED

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-werder-bremen-union-berlin@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20270110T143000Z
+DTEND:20270110T162500Z
+TRANSP:OPAQUE
 SUMMARY:Werder Bremen - Union Berlin
-DESCRIPTION:Bundesliga\, Matchday 15\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 15\nhttps://inmycal.com
 LOCATION:Weserstadion\, Bremen
 URL:https://inmycal.com/bundesliga/werder-bremen/
 STATUS:CONFIRMED

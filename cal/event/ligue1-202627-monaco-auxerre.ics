@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-monaco-auxerre@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261121T194500Z
 DTEND:20261121T214000Z
 TRANSP:OPAQUE
-SUMMARY:Monaco - Auxerre
+SUMMARY:Monaco - Auxerre (1-1)
 DESCRIPTION:Ligue 1\, Matchday 11\nhttps://inmycal.com
 LOCATION:Stade Louis II\, Monaco
 URL:https://inmycal.com/ligue-1/monaco/

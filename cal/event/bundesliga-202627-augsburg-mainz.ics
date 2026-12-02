@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-augsburg-mainz@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261122T143000Z
 DTEND:20261122T162500Z
 TRANSP:OPAQUE
-SUMMARY:Augsburg - Mainz 05
+SUMMARY:Augsburg - Mainz 05 (3-1)
 DESCRIPTION:Bundesliga\, Matchday 10\nhttps://inmycal.com
 LOCATION:WWK Arena\, Augsburg
 URL:https://inmycal.com/bundesliga/augsburg/

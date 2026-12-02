@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-le-havre-paris-saint-germain@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261030T180000Z
 DTEND:20261030T195500Z
 TRANSP:OPAQUE
-SUMMARY:Le Havre - Paris Saint-Germain
+SUMMARY:Le Havre - Paris Saint-Germain (1-5)
 DESCRIPTION:Ligue 1\, Matchday 9\nhttps://inmycal.com
 LOCATION:Stade Océane\, Le Havre
 URL:https://inmycal.com/ligue-1/le-havre/

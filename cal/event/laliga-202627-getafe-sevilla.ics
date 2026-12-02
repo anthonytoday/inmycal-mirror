@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-getafe-sevilla@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261101T130000Z
 DTEND:20261101T145500Z
 TRANSP:OPAQUE
-SUMMARY:Getafe - Sevilla
+SUMMARY:Getafe - Sevilla (3-1)
 DESCRIPTION:La Liga\, Matchday 11\nhttps://inmycal.com
 LOCATION:Coliseum\, Getafe
 URL:https://inmycal.com/la-liga/getafe/

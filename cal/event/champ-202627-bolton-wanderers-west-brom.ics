@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-bolton-wanderers-west-brom@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261202T143712Z
 DTSTART:20261125T194500Z
 DTEND:20261125T214000Z
 TRANSP:OPAQUE
-SUMMARY:Bolton Wanderers - West Brom
+SUMMARY:Bolton Wanderers - West Brom (1-3)
 DESCRIPTION:Championship\, Matchday 17\nhttps://inmycal.com
 LOCATION:Toughsheet Community Stadium\, Bolton
 URL:https://inmycal.com/championship/bolton-wanderers/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-atalanta-inter@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261122T194500Z
 DTEND:20261122T214000Z
 TRANSP:OPAQUE
-SUMMARY:Atalanta - Inter
+SUMMARY:Atalanta - Inter (4-4)
 DESCRIPTION:Serie A\, Matchday 12\nhttps://inmycal.com
 LOCATION:Gewiss Stadium\, Bergamo
 URL:https://inmycal.com/serie-a/atalanta/

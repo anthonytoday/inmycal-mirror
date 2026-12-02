@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-derby-county-watford@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261202T143712Z
 DTSTART:20261128T150000Z
 DTEND:20261128T165500Z
 TRANSP:OPAQUE
-SUMMARY:Derby County - Watford
+SUMMARY:Derby County - Watford (0-0)
 DESCRIPTION:Championship\, Matchday 18\nhttps://inmycal.com
 LOCATION:Pride Park\, Derby
 URL:https://inmycal.com/championship/derby-county/

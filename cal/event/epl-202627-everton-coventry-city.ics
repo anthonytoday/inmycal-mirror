@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-everton-coventry-city@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261107T150000Z
 DTEND:20261107T165500Z
 TRANSP:OPAQUE
-SUMMARY:Everton - Coventry City
+SUMMARY:Everton - Coventry City (3-1)
 DESCRIPTION:Premier League\, Matchday 10\nhttps://inmycal.com
 LOCATION:Hill Dickinson Stadium\, Liverpool
 URL:https://inmycal.com/premier-league/everton/

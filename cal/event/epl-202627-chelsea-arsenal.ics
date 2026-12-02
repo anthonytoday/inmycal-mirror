@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-chelsea-arsenal@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143457Z
+DTSTART:20270313T150000Z
+DTEND:20270313T165500Z
+TRANSP:OPAQUE
 SUMMARY:Chelsea - Arsenal
-DESCRIPTION:Premier League\, Matchday 29\nKickoff time not announced yet.\n
- https://inmycal.com
+DESCRIPTION:Premier League\, Matchday 29\nhttps://inmycal.com
 LOCATION:Stamford Bridge\, London
 URL:https://inmycal.com/premier-league/chelsea/
 STATUS:CONFIRMED

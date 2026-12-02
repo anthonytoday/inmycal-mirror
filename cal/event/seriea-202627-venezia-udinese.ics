@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-venezia-udinese@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261106T194500Z
 DTEND:20261106T214000Z
 TRANSP:OPAQUE
-SUMMARY:Venezia - Udinese
+SUMMARY:Venezia - Udinese (2-1)
 DESCRIPTION:Serie A\, Matchday 11\nhttps://inmycal.com
 LOCATION:Stadio Pier Luigi Penzo\, Venice
 URL:https://inmycal.com/serie-a/venezia/

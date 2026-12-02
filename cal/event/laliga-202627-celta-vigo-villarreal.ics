@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-celta-vigo-villarreal@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261129T173000Z
 DTEND:20261129T192500Z
 TRANSP:OPAQUE
-SUMMARY:Celta Vigo - Villarreal
+SUMMARY:Celta Vigo - Villarreal (1-2)
 DESCRIPTION:La Liga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Balaídos\, Vigo
 URL:https://inmycal.com/la-liga/celta-vigo/

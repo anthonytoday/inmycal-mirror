@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-levante-racing-santander@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261127T200000Z
 DTEND:20261127T215500Z
 TRANSP:OPAQUE
-SUMMARY:Levante - Racing Santander
+SUMMARY:Levante - Racing Santander (1-3)
 DESCRIPTION:La Liga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Ciutat de València\, Valencia
 URL:https://inmycal.com/la-liga/levante/

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-paderborn-elversberg@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261212T143000Z
+DTEND:20261212T162500Z
+TRANSP:OPAQUE
 SUMMARY:Paderborn - Elversberg
-DESCRIPTION:Bundesliga\, Matchday 13\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Home Deluxe Arena\, Paderborn
 URL:https://inmycal.com/bundesliga/paderborn/
 STATUS:CONFIRMED

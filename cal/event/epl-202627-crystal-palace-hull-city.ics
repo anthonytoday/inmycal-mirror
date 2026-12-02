@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-crystal-palace-hull-city@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261128T150000Z
 DTEND:20261128T165500Z
 TRANSP:OPAQUE
-SUMMARY:Crystal Palace - Hull City
+SUMMARY:Crystal Palace - Hull City (2-3)
 DESCRIPTION:Premier League\, Matchday 12\nhttps://inmycal.com
 LOCATION:Selhurst Park\, London
 URL:https://inmycal.com/premier-league/crystal-palace/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-fulham-bournemouth@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261128T150000Z
 DTEND:20261128T165500Z
 TRANSP:OPAQUE
-SUMMARY:Fulham - Bournemouth
+SUMMARY:Fulham - Bournemouth (1-2)
 DESCRIPTION:Premier League\, Matchday 12\nhttps://inmycal.com
 LOCATION:Craven Cottage\, London
 URL:https://inmycal.com/premier-league/fulham/

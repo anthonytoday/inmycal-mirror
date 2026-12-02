@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-valencia-espanyol@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143508Z
+DTSTART:20261219T151500Z
+DTEND:20261219T171000Z
+TRANSP:OPAQUE
 SUMMARY:Valencia - Espanyol
-DESCRIPTION:La Liga\, Matchday 17\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Mestalla\, Valencia
 URL:https://inmycal.com/la-liga/valencia/
 STATUS:CONFIRMED

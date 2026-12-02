@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hoffenheim-bayern-munich@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20261213T163000Z
+DTEND:20261213T182500Z
+TRANSP:OPAQUE
 SUMMARY:Hoffenheim - Bayern Munich
-DESCRIPTION:Bundesliga\, Matchday 13\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:PreZero Arena\, Sinsheim
 URL:https://inmycal.com/bundesliga/hoffenheim/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-union-berlin-koln@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261101T143000Z
 DTEND:20261101T162500Z
 TRANSP:OPAQUE
-SUMMARY:Union Berlin - Köln
+SUMMARY:Union Berlin - Köln (1-1)
 DESCRIPTION:Bundesliga\, Matchday 8\nhttps://inmycal.com
 LOCATION:Stadion An der Alten Försterei\, Berlin
 URL:https://inmycal.com/bundesliga/union-berlin/

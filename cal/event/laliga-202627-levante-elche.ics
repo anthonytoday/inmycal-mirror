@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-levante-elche@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261123T200000Z
 DTEND:20261123T215500Z
 TRANSP:OPAQUE
-SUMMARY:Levante - Elche
+SUMMARY:Levante - Elche (1-1)
 DESCRIPTION:La Liga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Ciutat de València\, Valencia
 URL:https://inmycal.com/la-liga/levante/

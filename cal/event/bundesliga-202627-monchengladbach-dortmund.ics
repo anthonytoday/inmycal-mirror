@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-monchengladbach-dortmund@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261121T143000Z
 DTEND:20261121T162500Z
 TRANSP:OPAQUE
-SUMMARY:Mönchengladbach - Borussia Dortmund
+SUMMARY:Mönchengladbach - Borussia Dortmund (0-1)
 DESCRIPTION:Bundesliga\, Matchday 10\nhttps://inmycal.com
 LOCATION:Borussia-Park\, Mönchengladbach
 URL:https://inmycal.com/bundesliga/monchengladbach/

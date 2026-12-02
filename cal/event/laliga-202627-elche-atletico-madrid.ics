@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-elche-atletico-madrid@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261128T173000Z
 DTEND:20261128T192500Z
 TRANSP:OPAQUE
-SUMMARY:Elche - Atlético Madrid
+SUMMARY:Elche - Atlético Madrid (2-3)
 DESCRIPTION:La Liga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Martínez Valero\, Elche
 URL:https://inmycal.com/la-liga/elche/

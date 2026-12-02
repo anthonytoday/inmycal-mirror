@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-stuttgart-eintracht-frankfurt@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
+DTSTAMP:20261202T143622Z
 DTSTART:20261128T173000Z
 DTEND:20261128T192500Z
 TRANSP:OPAQUE
-SUMMARY:Stuttgart - Eintracht Frankfurt
+SUMMARY:Stuttgart - Eintracht Frankfurt (2-2)
 DESCRIPTION:Bundesliga\, Matchday 11\nhttps://inmycal.com
 LOCATION:MHPArena\, Stuttgart
 URL:https://inmycal.com/bundesliga/stuttgart/

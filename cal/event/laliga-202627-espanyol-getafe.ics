@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-espanyol-getafe@sports.anthonytoday.com
-DTSTAMP:20261108T080453Z
+DTSTAMP:20261202T143508Z
 DTSTART:20261130T200000Z
 DTEND:20261130T215500Z
 TRANSP:OPAQUE
-SUMMARY:Espanyol - Getafe
+SUMMARY:Espanyol - Getafe (0-0)
 DESCRIPTION:La Liga\, Matchday 14\nhttps://inmycal.com
 LOCATION:RCDE Stadium\, Cornellà de Llobregat
 URL:https://inmycal.com/la-liga/espanyol/

@@ -6,13 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-eintracht-frankfurt-bayern-munich@sports.anthonytoday
  .com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143622Z
+DTSTART:20270116T173000Z
+DTEND:20270116T192500Z
+TRANSP:OPAQUE
 SUMMARY:Eintracht Frankfurt - Bayern Munich
-DESCRIPTION:Bundesliga\, Matchday 17\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Deutsche Bank Park\, Frankfurt
 URL:https://inmycal.com/bundesliga/eintracht-frankfurt/
 STATUS:CONFIRMED

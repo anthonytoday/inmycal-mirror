@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-roma-sassuolo@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261107T194500Z
 DTEND:20261107T214000Z
 TRANSP:OPAQUE
-SUMMARY:Roma - Sassuolo
+SUMMARY:Roma - Sassuolo (3-0)
 DESCRIPTION:Serie A\, Matchday 11\nhttps://inmycal.com
 LOCATION:Stadio Olimpico\, Rome
 URL:https://inmycal.com/serie-a/roma/

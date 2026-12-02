@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-strasbourg-auxerre@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261202T143708Z
 DTSTART:20261101T140000Z
 DTEND:20261101T155500Z
 TRANSP:OPAQUE
-SUMMARY:Strasbourg - Auxerre
+SUMMARY:Strasbourg - Auxerre (5-1)
 DESCRIPTION:Ligue 1\, Matchday 9\nhttps://inmycal.com
 LOCATION:Stade de la Meinau\, Strasbourg
 URL:https://inmycal.com/ligue-1/strasbourg/

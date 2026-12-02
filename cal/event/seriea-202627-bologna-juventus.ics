@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-bologna-juventus@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-TRANSP:TRANSPARENT
+DTSTAMP:20261202T143700Z
+DTSTART:20270103T194500Z
+DTEND:20270103T214000Z
+TRANSP:OPAQUE
 SUMMARY:Bologna - Juventus
-DESCRIPTION:Serie A\, Matchday 17\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:Serie A\, Matchday 17\nhttps://inmycal.com
 LOCATION:Stadio Renato Dall'Ara\, Bologna
 URL:https://inmycal.com/serie-a/bologna/
 STATUS:CONFIRMED

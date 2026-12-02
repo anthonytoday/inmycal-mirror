@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-hull-city-ipswich-town@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261031T150000Z
 DTEND:20261031T165500Z
 TRANSP:OPAQUE
-SUMMARY:Hull City - Ipswich Town
+SUMMARY:Hull City - Ipswich Town (2-2)
 DESCRIPTION:Premier League\, Matchday 9\nhttps://inmycal.com
 LOCATION:MKM Stadium\, Hull
 URL:https://inmycal.com/premier-league/hull-city/

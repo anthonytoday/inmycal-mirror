@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-parma-bologna@sports.anthonytoday.com
-DTSTAMP:20261104T043408Z
+DTSTAMP:20261202T143700Z
 DTSTART:20261107T170000Z
 DTEND:20261107T185500Z
 TRANSP:OPAQUE
-SUMMARY:Parma - Bologna
+SUMMARY:Parma - Bologna (1-2)
 DESCRIPTION:Serie A\, Matchday 11\nhttps://inmycal.com
 LOCATION:Stadio Ennio Tardini\, Parma
 URL:https://inmycal.com/serie-a/parma/

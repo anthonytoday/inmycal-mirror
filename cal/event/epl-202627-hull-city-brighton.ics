@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-hull-city-brighton@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261202T143457Z
 DTSTART:20261121T150000Z
 DTEND:20261121T165500Z
 TRANSP:OPAQUE
-SUMMARY:Hull City - Brighton
+SUMMARY:Hull City - Brighton (2-0)
 DESCRIPTION:Premier League\, Matchday 11\nhttps://inmycal.com
 LOCATION:MKM Stadium\, Hull
 URL:https://inmycal.com/premier-league/hull-city/
