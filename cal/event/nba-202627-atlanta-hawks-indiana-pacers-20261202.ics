@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-atlanta-hawks-indiana-pacers-20261202@sports.anthonytoday.co
+ m
+DTSTAMP:20261203T122239Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Indiana Pacers @ Atlanta Hawks (127-119)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+LOCATION:State Farm Arena
+URL:https://inmycal.com/nba/atlanta-hawks/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

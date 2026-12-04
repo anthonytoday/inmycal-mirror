@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-c-e-sabadell-f-c-u-d-las-palmas@sports.anthonytoday.com
+DTSTAMP:20261203T165401Z
+DTSTART:20261219T130000Z
+DTEND:20261219T145500Z
+TRANSP:OPAQUE
+SUMMARY:C. E. Sabadell F. C. - U. D. Las Palmas
+DESCRIPTION:Segunda División\, Jornada 19\nhttps://inmycal.com
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

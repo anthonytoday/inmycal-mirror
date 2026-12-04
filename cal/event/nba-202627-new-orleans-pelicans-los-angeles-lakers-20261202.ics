@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-new-orleans-pelicans-los-angeles-lakers-20261202@sports.anth
  onytoday.com
-DTSTAMP:20261106T003438Z
-DTSTART:20261203T010000Z
-DTEND:20261203T033000Z
-TRANSP:OPAQUE
-SUMMARY:Los Angeles Lakers @ New Orleans Pelicans
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261203T122239Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Los Angeles Lakers @ New Orleans Pelicans (129-123)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Smoothie King Center
 URL:https://inmycal.com/nba/new-orleans-pelicans/
 STATUS:CONFIRMED

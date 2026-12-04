@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-u-d-almeria-real-valladolid-c-f@sports.anthonytoday.com
+DTSTAMP:20261203T165401Z
+DTSTART:20261219T200000Z
+DTEND:20261219T215500Z
+TRANSP:OPAQUE
+SUMMARY:U. D. Almería - Real Valladolid C. F.
+DESCRIPTION:Segunda División\, Jornada 19\nhttps://inmycal.com
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

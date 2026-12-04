@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-aston-villa-everton@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261203T162525Z
 DTSTART:20261202T200000Z
 DTEND:20261202T215500Z
 TRANSP:OPAQUE
-SUMMARY:Aston Villa - Everton
+SUMMARY:Aston Villa - Everton (2-1)
 DESCRIPTION:Premier League\, Matchday 13\nhttps://inmycal.com
 LOCATION:Villa Park\, Birmingham
 URL:https://inmycal.com/premier-league/aston-villa/

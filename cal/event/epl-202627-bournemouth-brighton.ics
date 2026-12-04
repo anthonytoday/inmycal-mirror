@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-bournemouth-brighton@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261203T162525Z
 DTSTART:20261202T200000Z
 DTEND:20261202T215500Z
 TRANSP:OPAQUE
-SUMMARY:Bournemouth - Brighton
+SUMMARY:Bournemouth - Brighton (0-0)
 DESCRIPTION:Premier League\, Matchday 13\nhttps://inmycal.com
 LOCATION:Vitality Stadium\, Bournemouth
 URL:https://inmycal.com/premier-league/bournemouth/

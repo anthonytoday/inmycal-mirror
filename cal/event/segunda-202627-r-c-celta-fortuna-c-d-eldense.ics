@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-r-c-celta-fortuna-c-d-eldense@sports.anthonytoday.com
+DTSTAMP:20261203T165401Z
+DTSTART:20261221T193000Z
+DTEND:20261221T212500Z
+TRANSP:OPAQUE
+SUMMARY:R. C. Celta Fortuna - C. D. Eldense
+DESCRIPTION:Segunda División\, Jornada 19\nhttps://inmycal.com
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

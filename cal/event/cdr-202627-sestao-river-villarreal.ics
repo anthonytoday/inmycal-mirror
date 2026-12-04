@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-sestao-river-villarreal@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261203T001837Z
 DTSTART:20261202T200000Z
 DTEND:20261202T215500Z
 TRANSP:OPAQUE
-SUMMARY:Sestao River - Villarreal [CDR]
+SUMMARY:Sestao River - Villarreal [CDR] (1-2)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:Las Llanas\, Sestao
 URL:https://inmycal.com/

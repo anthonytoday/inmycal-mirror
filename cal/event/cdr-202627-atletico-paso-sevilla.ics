@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-atletico-paso-sevilla@sports.anthonytoday.com
-DTSTAMP:20261202T001905Z
+DTSTAMP:20261204T001947Z
 DTSTART:20261203T180000Z
 DTEND:20261203T195500Z
 TRANSP:OPAQUE
-SUMMARY:Atlético Paso - Sevilla [CDR]
+SUMMARY:Atlético Paso - Sevilla [CDR] (1-8)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:Municipal\, El Paso
 URL:https://inmycal.com/

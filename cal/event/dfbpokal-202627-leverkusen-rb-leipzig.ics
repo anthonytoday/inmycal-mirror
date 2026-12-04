@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dfbpokal-202627-leverkusen-rb-leipzig@sports.anthonytoday.com
-DTSTAMP:20261105T032057Z
+DTSTAMP:20261203T001856Z
 DTSTART:20261202T170000Z
 DTEND:20261202T185500Z
 TRANSP:OPAQUE
-SUMMARY:Leverkusen - RB Leipzig [DFB]
+SUMMARY:Leverkusen - RB Leipzig [DFB] (4-5)
 DESCRIPTION:DFB-Pokal\, Round of 16\nhttps://inmycal.com
 LOCATION:BayArena\, Leverkusen
 URL:https://inmycal.com/bundesliga/leverkusen/

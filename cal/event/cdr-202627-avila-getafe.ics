@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-avila-getafe@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261204T001947Z
 DTSTART:20261203T180000Z
 DTEND:20261203T195500Z
 TRANSP:OPAQUE
-SUMMARY:Ávila - Getafe [CDR]
+SUMMARY:Ávila - Getafe [CDR] (1-0)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:Estadio Adolfo Suárez\, Ávila
 URL:https://inmycal.com/

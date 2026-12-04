@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-portugalete-deportivo-la-coruna@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261203T001837Z
 DTSTART:20261202T180000Z
 DTEND:20261202T195500Z
 TRANSP:OPAQUE
-SUMMARY:Portugalete - Deportivo La Coruña [CDR]
+SUMMARY:Portugalete - Deportivo La Coruña [CDR] (2-3)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:La Florida\, Portugalete
 URL:https://inmycal.com/

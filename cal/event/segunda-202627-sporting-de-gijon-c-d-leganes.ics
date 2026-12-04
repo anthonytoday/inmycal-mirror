@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-sporting-de-gijon-c-d-leganes@sports.anthonytoday.com
+DTSTAMP:20261203T165401Z
+DTSTART:20261220T173000Z
+DTEND:20261220T192500Z
+TRANSP:OPAQUE
+SUMMARY:Sporting de Gijón - C. D. Leganés
+DESCRIPTION:Segunda División\, Jornada 19\nhttps://inmycal.com
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

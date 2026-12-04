@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-tottenham-hotspur-fulham@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261204T001617Z
 DTSTART:20261202T200000Z
 DTEND:20261202T215500Z
 TRANSP:OPAQUE
-SUMMARY:Tottenham Hotspur - Fulham
+SUMMARY:Tottenham Hotspur - Fulham (1-1)
 DESCRIPTION:Premier League\, Matchday 13\nhttps://inmycal.com
 LOCATION:Tottenham Hotspur Stadium\, London
 URL:https://inmycal.com/premier-league/tottenham-hotspur/

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-san-jose-earthquakes-houston-dynamo-20261202@sports.anthonytod
  ay.com
-DTSTAMP:20261129T002224Z
+DTSTAMP:20261203T121853Z
 DTSTART:20261203T030000Z
 DTEND:20261203T045500Z
 TRANSP:OPAQUE
-SUMMARY:San Jose Earthquakes - Houston Dynamo
+SUMMARY:San Jose Earthquakes - Houston Dynamo (3-1)
 DESCRIPTION:MLS\, Western Conference\nhttps://inmycal.com
 LOCATION:PayPal Park\, San Jose\, CA
 URL:https://inmycal.com/mls/san-jose-earthquakes/

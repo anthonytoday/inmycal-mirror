@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-san-antonio-spurs-toronto-raptors-20261202@sports.anthonytod
  ay.com
-DTSTAMP:20261128T123051Z
+DTSTAMP:20261203T122033Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 TRANSP:TRANSPARENT
-SUMMARY:Toronto Raptors @ San Antonio Spurs
+SUMMARY:Toronto Raptors @ San Antonio Spurs (109-120)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Frost Bank Center
 URL:https://inmycal.com/nba/san-antonio-spurs/

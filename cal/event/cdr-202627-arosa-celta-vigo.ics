@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-arosa-celta-vigo@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261203T001837Z
 DTSTART:20261202T200000Z
 DTEND:20261202T215500Z
 TRANSP:OPAQUE
-SUMMARY:Arosa - Celta Vigo [CDR]
+SUMMARY:Arosa - Celta Vigo [CDR] (1-0)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:A Lomba\, Vilagarcía de Arousa
 URL:https://inmycal.com/

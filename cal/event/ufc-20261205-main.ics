@@ -5,20 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20261205-main@sports.anthonytoday.com
-DTSTAMP:20261202T122302Z
+DTSTAMP:20261204T003125Z
 DTSTART:20261205T180000Z
 DTEND:20261205T213000Z
 TRANSP:OPAQUE
-SUMMARY:UFC Fight Night: Adesanya vs. Magomedov
+SUMMARY:UFC Fight Night: Adesanya vs. Kopylov
 DESCRIPTION:UFC\n\nMain card\n--------------------\n• Israel Adesanya vs.
-  Sharabutdin Magomedov @185\n• Ian Machado Garry vs. Yaroslav Amosov @17
- 0\n• Luke Riley vs. Gabriel Santos @145\n• Levan Chokheli vs. Islam Du
- latov @170\n• Mairon Santos vs. Akbar Abdullaev @155\n• Magomed Tuchal
- ov vs. Ion Cuțelaba @205\n\nPrelims (2 hrs before the main card\, its own
-  entry): 8 bouts\n\nhttps://www.ufc.com/event/ufc-fight-night-december-05-
- 2026\n\nEstimated start (usual start for the region)\; the official time r
- eplaces it once published.\n\nhttps://inmycal.com\n\nAccurate as of 2 Dec 
- 2026\, 12:23 UTC
+  Roman Kopylov @185\n• Ian Machado Garry vs. Yaroslav Amosov @170\n• L
+ uke Riley vs. Gabriel Santos @145\n• Levan Chokheli vs. Islam Dulatov @1
+ 70\n• Mairon Santos vs. Akbar Abdullaev @155\n• Magomed Tuchalov vs. I
+ on Cuțelaba @205\n\nPrelims (2 hrs before the main card\, its own entry):
+  8 bouts\n\nhttps://www.ufc.com/event/ufc-fight-night-december-05-2026\n\n
+ Estimated start (usual start for the region)\; the official time replaces 
+ it once published.\n\nhttps://inmycal.com\n\nAccurate as of 4 Dec 2026\, 0
+ 0:31 UTC
 LOCATION:anb Arena\, Riyadh\, Saudi Arabia
 URL:https://inmycal.com/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-amorebieta-osasuna@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261204T001947Z
 DTSTART:20261203T200000Z
 DTEND:20261203T215500Z
 TRANSP:OPAQUE
-SUMMARY:Amorebieta - Osasuna [CDR]
+SUMMARY:Amorebieta - Osasuna [CDR] (0-3)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:Urritxe\, Amorebieta-Etxano
 URL:https://inmycal.com/

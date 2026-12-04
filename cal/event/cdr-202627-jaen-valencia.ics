@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-jaen-valencia@sports.anthonytoday.com
-DTSTAMP:20261124T002819Z
+DTSTAMP:20261204T001947Z
 DTSTART:20261203T200000Z
 DTEND:20261203T215500Z
 TRANSP:OPAQUE
-SUMMARY:Jaén - Valencia [CDR]
+SUMMARY:Jaén - Valencia [CDR] (0-2)
 DESCRIPTION:Copa del Rey\, Second round\nhttps://inmycal.com
 LOCATION:Nuevo La Victoria\, Jaén
 URL:https://inmycal.com/

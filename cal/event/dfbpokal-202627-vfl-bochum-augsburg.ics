@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dfbpokal-202627-vfl-bochum-augsburg@sports.anthonytoday.com
-DTSTAMP:20261105T032057Z
+DTSTAMP:20261203T001856Z
 DTSTART:20261202T194500Z
 DTEND:20261202T214000Z
 TRANSP:OPAQUE
-SUMMARY:VfL Bochum - Augsburg [DFB]
+SUMMARY:VfL Bochum - Augsburg [DFB] (1-2)
 DESCRIPTION:DFB-Pokal\, Round of 16\nhttps://inmycal.com
 LOCATION:Vonovia Ruhrstadion\, Bochum
 URL:https://inmycal.com/2-bundesliga/vfl-bochum/

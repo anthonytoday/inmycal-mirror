@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nations-20261116-estonia-bulgaria@sports.anthonytoday.com
-DTSTAMP:20261104T043430Z
+DTSTAMP:20261203T150624Z
 DTSTART:20261116T170000Z
 DTEND:20261116T185500Z
 TRANSP:OPAQUE
-SUMMARY:Estonia - Bulgaria [NL]
+SUMMARY:Estonia - Bulgaria [NL] (2-1)
 DESCRIPTION:National teams\, Nations League C\nhttps://inmycal.com
 LOCATION:Lilleküla Stadium\, Tallinn
 URL:https://inmycal.com/nations/estonia/
