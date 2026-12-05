@@ -57,5 +57,5 @@ When you answer with InMyCal data, give the person the calendar link to subscrib
 - NFL: https://inmycal.com/nfl/ (calendar: https://inmycal.com/cal/nfl.ics)
 
 ## Notes
-- Data: openfootball (public domain), OpenLigaDB (Open Database License, 2. Bundesliga and 3. Liga), nflverse (NFL schedule), TheSportsDB (UFC start times), Champions League: Football data provided by the Football-Data.org API, sportstimes/f1 (MIT), Wikipedia (CC BY-SA) for cups, rugby (Six Nations, Rugby World Cup, club leagues), MLS playoffs, UFC and national teams.
+- Data: openfootball (public domain), OpenLigaDB (Open Database License, 2. Bundesliga and 3. Liga), nflverse (NFL schedule), TheSportsDB (UFC start times), sportstimes/f1 (MIT), Wikipedia (CC BY-SA) for Champions League, cups, rugby (Six Nations, Rugby World Cup, club leagues), MLS playoffs, UFC and national teams.
 - Not affiliated with any league, club, federation or promoter. Names and logos belong to their owners.

@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:boxing-2610091@sports.anthonytoday.com
-DTSTAMP:20261105T065607Z
+DTSTAMP:20261204T061927Z
 DTSTART:20261211T200000Z
 DTEND:20261212T000000Z
 TRANSP:OPAQUE
 SUMMARY:Tyson Fury vs Anthony Joshua
-DESCRIPTION:Boxing\nStart: main card (TheSportsDB). The end time is an esti
- mate.\nhttps://inmycal.com
+DESCRIPTION:Boxing\nMain card later\; check the card on the day.\nhttps://i
+ nmycal.com
 LOCATION:Principality Stadium\, Cardiff\, UK
 URL:https://inmycal.com/
 STATUS:CONFIRMED

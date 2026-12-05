@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-13-kc-la@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261204T042710Z
 DTSTART:20261204T011500Z
 DTEND:20261204T043000Z
 TRANSP:OPAQUE
-SUMMARY:Kansas City Chiefs @ Los Angeles Rams
+SUMMARY:Kansas City Chiefs @ Los Angeles Rams (17-10)
 DESCRIPTION:NFL\, Week 13\nhttps://inmycal.com
 LOCATION:SoFi Stadium
 URL:https://inmycal.com/nfl/los-angeles-rams/

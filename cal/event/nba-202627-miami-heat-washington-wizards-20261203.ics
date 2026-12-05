@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-miami-heat-washington-wizards-20261203@sports.anthonytoday.c
  om
-DTSTAMP:20261204T003125Z
-DTSTART:20261204T003000Z
-DTEND:20261204T030000Z
-TRANSP:OPAQUE
-SUMMARY:Washington Wizards @ Miami Heat
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261204T123625Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Washington Wizards @ Miami Heat (121-125)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Kaseya Center
 URL:https://inmycal.com/nba/miami-heat/
 STATUS:CONFIRMED

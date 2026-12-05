@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-bologna-roma@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261205T001636Z
 DTSTART:20261204T194500Z
 DTEND:20261204T214000Z
 TRANSP:OPAQUE
-SUMMARY:Bologna - Roma
+SUMMARY:Bologna - Roma (1-0)
 DESCRIPTION:Serie A\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stadio Renato Dall'Ara\, Bologna
 URL:https://inmycal.com/serie-a/bologna/

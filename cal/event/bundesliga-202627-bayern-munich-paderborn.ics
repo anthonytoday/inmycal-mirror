@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-bayern-munich-paderborn@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261205T002503Z
 DTSTART:20261204T193000Z
 DTEND:20261204T212500Z
 TRANSP:OPAQUE
-SUMMARY:Bayern Munich - Paderborn
+SUMMARY:Bayern Munich - Paderborn (1-0)
 DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Allianz Arena\, Munich
 URL:https://inmycal.com/bundesliga/bayern-munich/

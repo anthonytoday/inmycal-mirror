@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-msv-duisburg-waldhof-mannheim@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261205T001725Z
 DTSTART:20261204T180000Z
 DTEND:20261204T195500Z
 TRANSP:OPAQUE
-SUMMARY:MSV Duisburg - Waldhof Mannheim
+SUMMARY:MSV Duisburg - Waldhof Mannheim (3-1)
 DESCRIPTION:3. Liga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Schauinsland-Reisen-Arena\, Duisburg
 URL:https://inmycal.com/3-liga/msv-duisburg/

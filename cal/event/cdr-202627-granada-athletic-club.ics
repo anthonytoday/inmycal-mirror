@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdr-202627-granada-athletic-club@sports.anthonytoday.com
+DTSTAMP:20261205T002833Z
+DTSTART:20261217T200000Z
+DTEND:20261217T215500Z
+TRANSP:OPAQUE
+SUMMARY:Granada - Athletic Club [CDR]
+DESCRIPTION:Copa del Rey\, Round of 32\nhttps://inmycal.com
+LOCATION:Estadio Nuevo Los Cármenes\, Granada
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

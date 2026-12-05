@@ -5,14 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:efl1-202627-doncaster-rovers-wigan-athletic@sports.anthonytoday.com
-DTSTAMP:20261105T064202Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-TRANSP:TRANSPARENT
+DTSTAMP:20261205T002723Z
+DTSTART:20261226T150000Z
+DTEND:20261226T165500Z
+TRANSP:OPAQUE
 SUMMARY:Doncaster Rovers - Wigan Athletic
-DESCRIPTION:League One\, Matchday 21\nKickoff time not announced yet.\nhttp
- s://inmycal.com
-LOCATION:The Eco-Power Stadium
+DESCRIPTION:League One\, Matchday 21\nhttps://inmycal.com
+LOCATION:Club Doncaster Sports Village
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT
