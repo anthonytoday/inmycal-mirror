@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270306-main@sports.anthonytoday.com
-DTSTAMP:20261204T123128Z
+DTSTAMP:20261206T002828Z
 DTSTART:20270307T000000Z
 DTEND:20270307T033000Z
 TRANSP:OPAQUE
-SUMMARY:UFC Fight Night 300
+SUMMARY:UFC Fight Night 301
 DESCRIPTION:UFC\nMain card. Estimated start (usual start for the region)\; 
  the official time replaces it once published.\nhttps://inmycal.com
 LOCATION:Meta Apex\, Las Vegas\, NV

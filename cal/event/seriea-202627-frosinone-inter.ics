@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-frosinone-inter@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261206T001759Z
 DTSTART:20261205T170000Z
 DTEND:20261205T185500Z
 TRANSP:OPAQUE
-SUMMARY:Frosinone - Inter
+SUMMARY:Frosinone - Inter (4-4)
 DESCRIPTION:Serie A\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stadio Benito Stirpe\, Frosinone
 URL:https://inmycal.com/serie-a/frosinone/

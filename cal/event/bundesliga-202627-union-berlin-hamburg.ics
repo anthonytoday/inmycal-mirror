@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-union-berlin-hamburg@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261206T001741Z
 DTSTART:20261205T143000Z
 DTEND:20261205T162500Z
 TRANSP:OPAQUE
-SUMMARY:Union Berlin - Hamburger SV
+SUMMARY:Union Berlin - Hamburger SV (1-2)
 DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Stadion An der Alten Försterei\, Berlin
 URL:https://inmycal.com/bundesliga/union-berlin/

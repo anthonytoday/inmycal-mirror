@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-eintracht-frankfurt-werder-bremen@sports.anthonytoday
  .com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261206T001741Z
 DTSTART:20261205T173000Z
 DTEND:20261205T192500Z
 TRANSP:OPAQUE
-SUMMARY:Eintracht Frankfurt - Werder Bremen
+SUMMARY:Eintracht Frankfurt - Werder Bremen (2-1)
 DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Deutsche Bank Park\, Frankfurt
 URL:https://inmycal.com/bundesliga/eintracht-frankfurt/

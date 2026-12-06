@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-sheffield-united-west-ham-united@sports.anthonytoday.com
-DTSTAMP:20261205T002621Z
+DTSTAMP:20261205T121623Z
 DTSTART:20261204T200000Z
 DTEND:20261204T215500Z
 TRANSP:OPAQUE
-SUMMARY:Sheffield United - West Ham United
+SUMMARY:Sheffield United - West Ham United (1-1)
 DESCRIPTION:Championship\, Matchday 19\nhttps://inmycal.com
 LOCATION:Bramall Lane\, Sheffield
 URL:https://inmycal.com/championship/sheffield-united/

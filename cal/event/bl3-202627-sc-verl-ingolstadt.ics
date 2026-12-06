@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-sc-verl-ingolstadt@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261206T001856Z
 DTSTART:20261205T130000Z
 DTEND:20261205T145500Z
 TRANSP:OPAQUE
-SUMMARY:SC Verl - Ingolstadt
+SUMMARY:SC Verl - Ingolstadt (2-1)
 DESCRIPTION:3. Liga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Sportclub Arena\, Verl
 URL:https://inmycal.com/3-liga/sc-verl/

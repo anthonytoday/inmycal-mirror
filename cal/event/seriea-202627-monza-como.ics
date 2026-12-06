@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-monza-como@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261206T001759Z
 DTSTART:20261205T140000Z
 DTEND:20261205T155500Z
 TRANSP:OPAQUE
-SUMMARY:Monza - Como
+SUMMARY:Monza - Como (2-0)
 DESCRIPTION:Serie A\, Matchday 14\nhttps://inmycal.com
 LOCATION:U-Power Stadium\, Monza
 URL:https://inmycal.com/serie-a/monza/

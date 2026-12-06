@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-barcelona-celta-vigo@sports.anthonytoday.com
-DTSTAMP:20261121T001956Z
+DTSTAMP:20261206T001721Z
 DTSTART:20261205T200000Z
 DTEND:20261205T215500Z
 TRANSP:OPAQUE
-SUMMARY:Barcelona - Celta Vigo
+SUMMARY:Barcelona - Celta Vigo (4-1)
 DESCRIPTION:La Liga\, Matchday 15\nhttps://inmycal.com
 LOCATION:Spotify Camp Nou\, Barcelona
 URL:https://inmycal.com/la-liga/barcelona/

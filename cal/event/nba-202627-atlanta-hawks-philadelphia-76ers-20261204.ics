@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-atlanta-hawks-philadelphia-76ers-20261204@sports.anthonytoda
  y.com
-DTSTAMP:20261205T001951Z
+DTSTAMP:20261205T122128Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
-SUMMARY:Philadelphia 76ers @ Atlanta Hawks
+SUMMARY:Philadelphia 76ers @ Atlanta Hawks (98-107)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:State Farm Arena
 URL:https://inmycal.com/nba/atlanta-hawks/

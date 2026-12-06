@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-wurzburger-kickers-viktoria-koln@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261206T001856Z
 DTSTART:20261205T130000Z
 DTEND:20261205T145500Z
 TRANSP:OPAQUE
-SUMMARY:Würzburger Kickers - Viktoria Köln
+SUMMARY:Würzburger Kickers - Viktoria Köln (1-4)
 DESCRIPTION:3. Liga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Flyeralarm Arena\, Würzburg
 URL:https://inmycal.com/3-liga/wurzburger-kickers/

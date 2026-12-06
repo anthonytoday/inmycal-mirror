@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-real-betis-alaves@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-TRANSP:TRANSPARENT
+DTSTAMP:20261206T001721Z
+DTSTART:20270104T200000Z
+DTEND:20270104T215500Z
+TRANSP:OPAQUE
 SUMMARY:Real Betis - Alavés
-DESCRIPTION:La Liga\, Matchday 18\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 18\nhttps://inmycal.com
 LOCATION:Benito Villamarín\, Seville
 URL:https://inmycal.com/la-liga/real-betis/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-strasbourg-lorient@sports.anthonytoday.com
-DTSTAMP:20261202T143708Z
+DTSTAMP:20261206T001805Z
 DTSTART:20261205T194500Z
 DTEND:20261205T214000Z
 TRANSP:OPAQUE
-SUMMARY:Strasbourg - Lorient
+SUMMARY:Strasbourg - Lorient (0-2)
 DESCRIPTION:Ligue 1\, Matchday 13\nhttps://inmycal.com
 LOCATION:Stade de la Meinau\, Strasbourg
 URL:https://inmycal.com/ligue-1/strasbourg/

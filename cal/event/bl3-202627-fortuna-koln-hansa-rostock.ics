@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-fortuna-koln-hansa-rostock@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261206T001856Z
 DTSTART:20261205T130000Z
 DTEND:20261205T145500Z
 TRANSP:OPAQUE
-SUMMARY:Fortuna Köln - Hansa Rostock
+SUMMARY:Fortuna Köln - Hansa Rostock (1-2)
 DESCRIPTION:3. Liga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Südstadion\, Cologne
 URL:https://inmycal.com/3-liga/fortuna-koln/

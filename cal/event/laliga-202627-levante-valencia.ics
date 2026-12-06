@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-levante-valencia@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-TRANSP:TRANSPARENT
+DTSTAMP:20261206T001721Z
+DTSTART:20270102T151500Z
+DTEND:20270102T171000Z
+TRANSP:OPAQUE
 SUMMARY:Levante - Valencia
-DESCRIPTION:La Liga\, Matchday 18\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 18\nhttps://inmycal.com
 LOCATION:Ciutat de València\, Valencia
 URL:https://inmycal.com/la-liga/levante/
 STATUS:CONFIRMED

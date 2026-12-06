@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20261205-prelims@sports.anthonytoday.com
-DTSTAMP:20261205T003044Z
+DTSTAMP:20261206T002828Z
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
 TRANSP:OPAQUE
@@ -19,7 +19,7 @@ DESCRIPTION:UFC\n\nPrelims (2 hrs before the main card)\n------------------
  czek @185\n\nMain card follows: Israel Adesanya vs. Roman Kopylov\n\nhttps
  ://www.ufc.com/event/ufc-fight-night-december-05-2026\n\nEstimated start (
  usual start for the region)\; the official time replaces it once published
- .\n\nhttps://inmycal.com\n\nAccurate as of 5 Dec 2026\, 00:30 UTC
+ .\n\nhttps://inmycal.com\n\nAccurate as of 5 Dec 2026\, 12:35 UTC
 LOCATION:anb Arena\, Riyadh\, Saudi Arabia
 URL:https://inmycal.com/
 STATUS:CONFIRMED

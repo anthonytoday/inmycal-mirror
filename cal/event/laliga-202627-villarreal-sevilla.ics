@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-villarreal-sevilla@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-TRANSP:TRANSPARENT
+DTSTAMP:20261206T001721Z
+DTSTART:20270103T130000Z
+DTEND:20270103T145500Z
+TRANSP:OPAQUE
 SUMMARY:Villarreal - Sevilla
-DESCRIPTION:La Liga\, Matchday 18\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 18\nhttps://inmycal.com
 LOCATION:Estadio de la Cerámica\, Villarreal
 URL:https://inmycal.com/la-liga/villarreal/
 STATUS:CONFIRMED

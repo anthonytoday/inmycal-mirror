@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-fortuna-dusseldorf-wehen-wiesbaden@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261206T001856Z
 DTSTART:20261205T153000Z
 DTEND:20261205T172500Z
 TRANSP:OPAQUE
-SUMMARY:Fortuna Düsseldorf - Wehen Wiesbaden
+SUMMARY:Fortuna Düsseldorf - Wehen Wiesbaden (0-0)
 DESCRIPTION:3. Liga\, Matchday 16\nhttps://inmycal.com
-LOCATION:Merkur Spiel-Arena\, Düsseldorf
+LOCATION:Merkur Spielarena\, Düsseldorf
 URL:https://inmycal.com/3-liga/fortuna-dusseldorf/
 STATUS:CONFIRMED
 END:VEVENT

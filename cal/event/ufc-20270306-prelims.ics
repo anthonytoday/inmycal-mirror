@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270306-prelims@sports.anthonytoday.com
-DTSTAMP:20261204T123128Z
+DTSTAMP:20261206T002828Z
 DTSTART:20270306T220000Z
 DTEND:20270307T000000Z
 TRANSP:OPAQUE
-SUMMARY:UFC Fight Night 300 (Prelims)
+SUMMARY:UFC Fight Night 301 (Prelims)
 DESCRIPTION:UFC\nPrelims. Estimated start (usual start for the region)\; th
  e official time replaces it once published.\nhttps://inmycal.com
 LOCATION:Meta Apex\, Las Vegas\, NV

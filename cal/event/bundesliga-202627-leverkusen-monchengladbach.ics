@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-leverkusen-monchengladbach@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261206T001741Z
 DTSTART:20261205T143000Z
 DTEND:20261205T162500Z
 TRANSP:OPAQUE
-SUMMARY:Leverkusen - Mönchengladbach
+SUMMARY:Leverkusen - Mönchengladbach (3-1)
 DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:BayArena\, Leverkusen
 URL:https://inmycal.com/bundesliga/leverkusen/

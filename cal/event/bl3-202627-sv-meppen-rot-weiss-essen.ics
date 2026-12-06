@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-sv-meppen-rot-weiss-essen@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261206T001856Z
 DTSTART:20261205T130000Z
 DTEND:20261205T145500Z
 TRANSP:OPAQUE
-SUMMARY:SV Meppen - Rot-Weiss Essen
+SUMMARY:SV Meppen - Rot-Weiss Essen (0-1)
 DESCRIPTION:3. Liga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Hänsch-Arena\, Meppen
 URL:https://inmycal.com/3-liga/sv-meppen/
