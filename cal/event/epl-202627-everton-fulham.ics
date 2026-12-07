@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-everton-fulham@sports.anthonytoday.com
-DTSTAMP:20261206T001639Z
+DTSTAMP:20261207T001531Z
 DTSTART:20261205T150000Z
 DTEND:20261205T165500Z
 TRANSP:OPAQUE
-SUMMARY:Everton - Fulham
+SUMMARY:Everton - Fulham (2-2)
 DESCRIPTION:Premier League\, Matchday 14\nhttps://inmycal.com
 LOCATION:Hill Dickinson Stadium\, Liverpool
 URL:https://inmycal.com/premier-league/everton/

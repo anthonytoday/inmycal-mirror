@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-athletic-club-real-madrid@sports.anthonytoday.com
-DTSTAMP:20261121T001956Z
+DTSTAMP:20261207T001541Z
 DTSTART:20261206T151500Z
 DTEND:20261206T171000Z
 TRANSP:OPAQUE
-SUMMARY:Athletic Club - Real Madrid
+SUMMARY:Athletic Club - Real Madrid (1-1)
 DESCRIPTION:La Liga\, Matchday 15\nhttps://inmycal.com
 LOCATION:San Mamés\, Bilbao
 URL:https://inmycal.com/la-liga/athletic-club/

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-houston-rockets-phoenix-suns-20261206@sports.anthonytoday.co
  m
-DTSTAMP:20261128T121521Z
+DTSTAMP:20261207T002342Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:Phoenix Suns @ Houston Rockets
+SUMMARY:Phoenix Suns @ Houston Rockets (110-121)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Toyota Center
 URL:https://inmycal.com/nba/houston-rockets/

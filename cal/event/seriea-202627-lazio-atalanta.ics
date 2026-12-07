@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-lazio-atalanta@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261207T001618Z
 DTSTART:20261206T140000Z
 DTEND:20261206T155500Z
 TRANSP:OPAQUE
-SUMMARY:Lazio - Atalanta
+SUMMARY:Lazio - Atalanta (2-2)
 DESCRIPTION:Serie A\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stadio Olimpico\, Rome
 URL:https://inmycal.com/serie-a/lazio/

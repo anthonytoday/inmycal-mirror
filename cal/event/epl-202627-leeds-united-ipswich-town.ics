@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-leeds-united-ipswich-town@sports.anthonytoday.com
-DTSTAMP:20261206T002202Z
+DTSTAMP:20261206T121527Z
 DTSTART:20261205T150000Z
 DTEND:20261205T165500Z
 TRANSP:OPAQUE
-SUMMARY:Leeds United - Ipswich Town
+SUMMARY:Leeds United - Ipswich Town (2-1)
 DESCRIPTION:Premier League\, Matchday 14\nhttps://inmycal.com
 LOCATION:Elland Road\, Leeds
 URL:https://inmycal.com/premier-league/leeds-united/

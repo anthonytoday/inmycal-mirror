@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-bristol-city-swansea-city@sports.anthonytoday.com
-DTSTAMP:20261206T002241Z
+DTSTAMP:20261206T121621Z
 DTSTART:20261205T123000Z
 DTEND:20261205T142500Z
 TRANSP:OPAQUE
-SUMMARY:Bristol City - Swansea City
+SUMMARY:Bristol City - Swansea City (2-4)
 DESCRIPTION:Championship\, Matchday 19\nhttps://inmycal.com
 LOCATION:Ashton Gate\, Bristol
 URL:https://inmycal.com/championship/bristol-city/

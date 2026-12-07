@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-elversberg-stuttgart@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261207T001558Z
 DTSTART:20261206T163000Z
 DTEND:20261206T182500Z
 TRANSP:OPAQUE
-SUMMARY:Elversberg - Stuttgart
+SUMMARY:Elversberg - Stuttgart (5-2)
 DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Ursapharm-Arena an der Kaiserlinde\, Spiesen-Elversberg
 URL:https://inmycal.com/bundesliga/elversberg/

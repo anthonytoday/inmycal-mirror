@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-rennes-brest@sports.anthonytoday.com
-DTSTAMP:20261202T143708Z
+DTSTAMP:20261207T001735Z
 DTSTART:20261206T161500Z
 DTEND:20261206T181000Z
 TRANSP:OPAQUE
-SUMMARY:Rennes - Brest
+SUMMARY:Rennes - Brest (4-3)
 DESCRIPTION:Ligue 1\, Matchday 13\nhttps://inmycal.com
 LOCATION:Roazhon Park\, Rennes
 URL:https://inmycal.com/ligue-1/rennes/

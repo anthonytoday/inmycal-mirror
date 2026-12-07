@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-utah-jazz-milwaukee-bucks-20261206@sports.anthonytoday.com
-DTSTAMP:20261128T123051Z
+DTSTAMP:20261207T014416Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:Milwaukee Bucks @ Utah Jazz
+SUMMARY:Milwaukee Bucks @ Utah Jazz (109-136)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Delta Center
 URL:https://inmycal.com/nba/utah-jazz/

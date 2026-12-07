@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-portland-trail-blazers-memphis-grizzlies-20261205@sports.ant
  honytoday.com
-DTSTAMP:20261206T002828Z
+DTSTAMP:20261206T121504Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
-SUMMARY:Memphis Grizzlies @ Portland Trail Blazers
+SUMMARY:Memphis Grizzlies @ Portland Trail Blazers (102-88)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Moda Center
 URL:https://inmycal.com/nba/portland-trail-blazers/

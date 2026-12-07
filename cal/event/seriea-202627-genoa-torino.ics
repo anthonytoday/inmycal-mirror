@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-genoa-torino@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261207T001618Z
 DTSTART:20261206T113000Z
 DTEND:20261206T132500Z
 TRANSP:OPAQUE
-SUMMARY:Genoa - Torino
+SUMMARY:Genoa - Torino (2-2)
 DESCRIPTION:Serie A\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stadio Luigi Ferraris\, Genoa
 URL:https://inmycal.com/serie-a/genoa/

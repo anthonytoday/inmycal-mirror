@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-new-england-revolution-columbus-crew@sports.anthonytoday.com
-DTSTAMP:20261203T121853Z
+DTSTAMP:20261206T121759Z
 DTSTART:20261206T003000Z
 DTEND:20261206T022500Z
 TRANSP:OPAQUE
-SUMMARY:New England Revolution - Columbus Crew
+SUMMARY:New England Revolution - Columbus Crew (2-1)
 DESCRIPTION:MLS\, Eastern Conference\nhttps://inmycal.com
 LOCATION:Gillette Stadium\, Foxborough\, MA
 URL:https://inmycal.com/mls/new-england-revolution/

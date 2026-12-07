@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-alemannia-aachen-havelse@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261207T001800Z
 DTSTART:20261206T183000Z
 DTEND:20261206T202500Z
 TRANSP:OPAQUE
-SUMMARY:Alemannia Aachen - TSV Havelse
+SUMMARY:Alemannia Aachen - TSV Havelse (5-1)
 DESCRIPTION:3. Liga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Tivoli\, Aachen
 URL:https://inmycal.com/3-liga/alemannia-aachen/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-norwich-city-wrexham@sports.anthonytoday.com
-DTSTAMP:20261206T002241Z
+DTSTAMP:20261206T121621Z
 DTSTART:20261205T150000Z
 DTEND:20261205T165500Z
 TRANSP:OPAQUE
-SUMMARY:Norwich City - Wrexham
+SUMMARY:Norwich City - Wrexham (1-1)
 DESCRIPTION:Championship\, Matchday 19\nhttps://inmycal.com
 LOCATION:Carrow Road\, Norwich
 URL:https://inmycal.com/championship/norwich-city/

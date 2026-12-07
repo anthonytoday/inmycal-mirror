@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-13-cin-cle@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261207T002124Z
 DTSTART:20261206T180000Z
 DTEND:20261206T211500Z
 TRANSP:OPAQUE
-SUMMARY:Cincinnati Bengals @ Cleveland Browns
+SUMMARY:Cincinnati Bengals @ Cleveland Browns (10-27)
 DESCRIPTION:NFL\, Week 13\nhttps://inmycal.com
 LOCATION:Huntington Bank Field
 URL:https://inmycal.com/nfl/cleveland-browns/

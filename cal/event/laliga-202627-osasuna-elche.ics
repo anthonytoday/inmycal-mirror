@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-osasuna-elche@sports.anthonytoday.com
-DTSTAMP:20261121T001956Z
+DTSTAMP:20261207T001541Z
 DTSTART:20261206T130000Z
 DTEND:20261206T145500Z
 TRANSP:OPAQUE
-SUMMARY:Osasuna - Elche
+SUMMARY:Osasuna - Elche (2-0)
 DESCRIPTION:La Liga\, Matchday 15\nhttps://inmycal.com
 LOCATION:El Sadar\, Pamplona
 URL:https://inmycal.com/la-liga/osasuna/

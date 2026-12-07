@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-middlesbrough-derby-county@sports.anthonytoday.com
-DTSTAMP:20261206T002241Z
+DTSTAMP:20261206T121621Z
 DTSTART:20261205T123000Z
 DTEND:20261205T142500Z
 TRANSP:OPAQUE
-SUMMARY:Middlesbrough - Derby County
+SUMMARY:Middlesbrough - Derby County (1-1)
 DESCRIPTION:Championship\, Matchday 19\nhttps://inmycal.com
 LOCATION:Riverside Stadium\, Middlesbrough
 URL:https://inmycal.com/championship/middlesbrough/

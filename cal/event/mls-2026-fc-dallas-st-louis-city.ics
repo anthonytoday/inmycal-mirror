@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-fc-dallas-st-louis-city@sports.anthonytoday.com
-DTSTAMP:20261203T121853Z
+DTSTAMP:20261207T001956Z
 DTSTART:20261206T203000Z
 DTEND:20261206T222500Z
 TRANSP:OPAQUE
-SUMMARY:FC Dallas - St. Louis City
+SUMMARY:FC Dallas - St. Louis City (0-2)
 DESCRIPTION:MLS\, Western Conference\nhttps://inmycal.com
 LOCATION:Toyota Stadium\, Frisco\, TX
 URL:https://inmycal.com/mls/fc-dallas/

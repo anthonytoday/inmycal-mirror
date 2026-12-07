@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-schalke-dortmund@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261207T001558Z
 DTSTART:20261206T143000Z
 DTEND:20261206T162500Z
 TRANSP:OPAQUE
-SUMMARY:Schalke 04 - Borussia Dortmund
+SUMMARY:Schalke 04 - Borussia Dortmund (0-1)
 DESCRIPTION:Bundesliga\, Matchday 12\nhttps://inmycal.com
 LOCATION:Veltins-Arena\, Gelsenkirchen
 URL:https://inmycal.com/bundesliga/schalke/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-juventus-udinese@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261207T001618Z
 DTSTART:20261206T170000Z
 DTEND:20261206T185500Z
 TRANSP:OPAQUE
-SUMMARY:Juventus - Udinese
+SUMMARY:Juventus - Udinese (4-0)
 DESCRIPTION:Serie A\, Matchday 14\nhttps://inmycal.com
 LOCATION:Allianz Stadium\, Turin
 URL:https://inmycal.com/serie-a/juventus/

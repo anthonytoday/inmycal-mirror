@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-13-mia-den@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261207T002124Z
 DTSTART:20261206T210500Z
 DTEND:20261207T002000Z
 TRANSP:OPAQUE
-SUMMARY:Miami Dolphins @ Denver Broncos
+SUMMARY:Miami Dolphins @ Denver Broncos (10-41)
 DESCRIPTION:NFL\, Week 13\nhttps://inmycal.com
 LOCATION:Empower Field at Mile High
 URL:https://inmycal.com/nfl/denver-broncos/
