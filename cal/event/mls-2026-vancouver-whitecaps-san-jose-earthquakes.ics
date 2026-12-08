@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-vancouver-whitecaps-san-jose-earthquakes@sports.anthonytoday.c
  om
-DTSTAMP:20261203T121853Z
+DTSTAMP:20261207T122012Z
 DTSTART:20261206T213000Z
 DTEND:20261206T232500Z
 TRANSP:OPAQUE
-SUMMARY:Vancouver Whitecaps - San Jose Earthquakes
+SUMMARY:Vancouver Whitecaps - San Jose Earthquakes (4-2)
 DESCRIPTION:MLS\, Western Conference\nhttps://inmycal.com
 LOCATION:BC Place\, Vancouver\, British Columbia
 URL:https://inmycal.com/mls/vancouver-whitecaps/

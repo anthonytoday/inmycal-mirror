@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-denver-nuggets-sacramento-kings-20261206@sports.anthonytoday
  .com
-DTSTAMP:20261207T002150Z
+DTSTAMP:20261207T122356Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:Sacramento Kings @ Denver Nuggets
+SUMMARY:Sacramento Kings @ Denver Nuggets (102-115)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Ball Arena
 URL:https://inmycal.com/nba/denver-nuggets/

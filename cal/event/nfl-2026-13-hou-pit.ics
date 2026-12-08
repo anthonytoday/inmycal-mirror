@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-13-hou-pit@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261207T122024Z
 DTSTART:20261207T012000Z
 DTEND:20261207T043500Z
 TRANSP:OPAQUE
-SUMMARY:Houston Texans @ Pittsburgh Steelers
+SUMMARY:Houston Texans @ Pittsburgh Steelers (10-13)
 DESCRIPTION:NFL\, Week 13\nhttps://inmycal.com
 LOCATION:Acrisure Stadium
 URL:https://inmycal.com/nfl/pittsburgh-steelers/

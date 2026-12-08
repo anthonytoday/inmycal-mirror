@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-oklahoma-city-thunder-los-angeles-lakers-20261206@sports.ant
  honytoday.com
-DTSTAMP:20261207T002150Z
+DTSTAMP:20261207T122442Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:Los Angeles Lakers @ Oklahoma City Thunder
+SUMMARY:Los Angeles Lakers @ Oklahoma City Thunder (117-113)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Paycom Center
 URL:https://inmycal.com/nba/oklahoma-city-thunder/

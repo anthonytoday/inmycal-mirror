@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-cleveland-cavaliers-orlando-magic-20261206@sports.anthonytod
  ay.com
-DTSTAMP:20261207T002150Z
+DTSTAMP:20261207T122356Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:Orlando Magic @ Cleveland Cavaliers
+SUMMARY:Orlando Magic @ Cleveland Cavaliers (118-105)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Rocket Arena
 URL:https://inmycal.com/nba/cleveland-cavaliers/

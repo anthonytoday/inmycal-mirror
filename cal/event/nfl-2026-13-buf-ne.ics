@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-13-buf-ne@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261207T122024Z
 DTSTART:20261206T212500Z
 DTEND:20261207T004000Z
 TRANSP:OPAQUE
-SUMMARY:Buffalo Bills @ New England Patriots
+SUMMARY:Buffalo Bills @ New England Patriots (24-26)
 DESCRIPTION:NFL\, Week 13\nhttps://inmycal.com
 LOCATION:Gillette Stadium
 URL:https://inmycal.com/nfl/new-england-patriots/

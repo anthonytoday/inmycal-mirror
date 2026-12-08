@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:facup-202627-leeds-united-crystal-palace@sports.anthonytoday.com
+DTSTAMP:20261208T053343Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Leeds United - Crystal Palace [FAC]
+DESCRIPTION:FA Cup\, Third round\nKickoff time not announced yet.\nhttps://
+ inmycal.com
+LOCATION:Elland Road\, Leeds
+URL:https://inmycal.com/premier-league/leeds-united/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

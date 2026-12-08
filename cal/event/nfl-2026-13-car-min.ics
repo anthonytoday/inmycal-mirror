@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-13-car-min@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261207T122024Z
 DTSTART:20261206T212500Z
 DTEND:20261207T004000Z
 TRANSP:OPAQUE
-SUMMARY:Carolina Panthers @ Minnesota Vikings
+SUMMARY:Carolina Panthers @ Minnesota Vikings (17-30)
 DESCRIPTION:NFL\, Week 13\nhttps://inmycal.com
 LOCATION:U.S. Bank Stadium
 URL:https://inmycal.com/nfl/minnesota-vikings/

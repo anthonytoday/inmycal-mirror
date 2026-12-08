@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-sevilla-malaga@sports.anthonytoday.com
-DTSTAMP:20261121T001956Z
+DTSTAMP:20261208T001626Z
 DTSTART:20261207T200000Z
 DTEND:20261207T215500Z
 TRANSP:OPAQUE
-SUMMARY:Sevilla - Málaga
+SUMMARY:Sevilla - Málaga (6-1)
 DESCRIPTION:La Liga\, Matchday 15\nhttps://inmycal.com
 LOCATION:Ramón Sánchez-Pizjuán\, Seville
 URL:https://inmycal.com/la-liga/sevilla/

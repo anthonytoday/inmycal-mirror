@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:facup-202627-charlton-athletic-rotherham-united@sports.anthonytoday.com
+DTSTAMP:20261208T001919Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Charlton Athletic - Rotherham United [FAC]
+DESCRIPTION:FA Cup\, Third round\nKickoff time not announced yet.\nhttps://
+ inmycal.com
+LOCATION:The Valley\, Charlton
+URL:https://inmycal.com/championship/charlton-athletic/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

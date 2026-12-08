@@ -5,14 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-andorra-tenerife@sports.anthonytoday.com
-DTSTAMP:20261205T002833Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
+DTSTAMP:20261207T122126Z
+DTSTART:20261217T180000Z
+DTEND:20261217T195500Z
+TRANSP:OPAQUE
 SUMMARY:Andorra - Tenerife [CDR]
-DESCRIPTION:Copa del Rey\, Round of 32\nKickoff time not announced yet.\nht
- tps://inmycal.com
-LOCATION:Estadi de la FAF\, Andorra la Vella
+DESCRIPTION:Copa del Rey\, Round of 32\nhttps://inmycal.com
+LOCATION:Estadi Nacional\, Andorra la Vella
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT

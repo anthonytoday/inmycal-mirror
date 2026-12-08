@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-fiorentina-cagliari@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261208T001658Z
 DTSTART:20261207T194500Z
 DTEND:20261207T214000Z
 TRANSP:OPAQUE
-SUMMARY:Fiorentina - Cagliari
+SUMMARY:Fiorentina - Cagliari (3-1)
 DESCRIPTION:Serie A\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stadio Artemio Franchi\, Florence
 URL:https://inmycal.com/serie-a/fiorentina/

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mls-2026-vancouver-whitecaps-st-louis-city@sports.anthonytoday.com
+DTSTAMP:20261207T122012Z
+DTSTART:20261213T000000Z
+DTEND:20261213T015500Z
+TRANSP:OPAQUE
+SUMMARY:Vancouver Whitecaps - St. Louis City
+DESCRIPTION:MLS\, Western Conference\nhttps://inmycal.com
+LOCATION:BC Place\, Vancouver\, British Columbia
+URL:https://inmycal.com/mls/vancouver-whitecaps/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
