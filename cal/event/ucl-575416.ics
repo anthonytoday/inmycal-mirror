@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ucl-575416@sports.anthonytoday.com
-DTSTAMP:20261104T072511Z
+DTSTAMP:20261209T002052Z
 DTSTART:20261208T200000Z
 DTEND:20261208T215500Z
 TRANSP:OPAQUE
-SUMMARY:Aston Villa - Paris Saint-Germain [CL]
+SUMMARY:Aston Villa - Paris Saint-Germain [CL] (1-1)
 DESCRIPTION:Champions League\, League phase\, Matchday 6\nhttps://inmycal.c
  om
 LOCATION:Villa Park\, Birmingham

@@ -4,13 +4,13 @@ PRODID:-//inmycal.com//InMyCal//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:nba-202627-new-york-knicks-washington-wizards-20261206@sports.anthonyto
- day.com
-DTSTAMP:20261208T014446Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:nba-202627-new-york-knicks-portland-trail-blazers-20261121@sports.antho
+ nytoday.com
+DTSTAMP:20261122T121521Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
 TRANSP:TRANSPARENT
-SUMMARY:Washington Wizards @ New York Knicks (115-112)
+SUMMARY:Portland Trail Blazers @ New York Knicks (96-97)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Madison Square Garden
 URL:https://inmycal.com/nba/new-york-knicks/

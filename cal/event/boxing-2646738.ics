@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2646738@sports.anthonytoday.com
+DTSTAMP:20261208T123019Z
+DTSTART:20261220T030000Z
+DTEND:20261220T070000Z
+TRANSP:OPAQUE
+SUMMARY:Devin Haney vs Liam Paro
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Chase Center\, San Francisco\, CA
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

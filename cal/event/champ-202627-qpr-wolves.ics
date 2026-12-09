@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-qpr-wolves@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261209T001640Z
 DTSTART:20261208T194500Z
 DTEND:20261208T214000Z
 TRANSP:OPAQUE
-SUMMARY:QPR - Wolves
+SUMMARY:QPR - Wolves (0-1)
 DESCRIPTION:Championship\, Matchday 20\nhttps://inmycal.com
 LOCATION:Loftus Road\, London
 URL:https://inmycal.com/championship/qpr/

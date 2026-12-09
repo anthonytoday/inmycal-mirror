@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ucl-575418@sports.anthonytoday.com
-DTSTAMP:20261104T072511Z
+DTSTAMP:20261209T002052Z
 DTSTART:20261208T200000Z
 DTEND:20261208T215500Z
 TRANSP:OPAQUE
-SUMMARY:Napoli - Club Brugge [CL]
+SUMMARY:Napoli - Club Brugge [CL] (2-1)
 DESCRIPTION:Champions League\, League phase\, Matchday 6\nhttps://inmycal.c
  om
 LOCATION:Stadio Diego Armando Maradona\, Naples

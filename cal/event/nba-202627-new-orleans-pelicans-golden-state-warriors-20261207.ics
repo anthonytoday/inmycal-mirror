@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-new-orleans-pelicans-golden-state-warriors-20261207@sports.a
  nthonytoday.com
-DTSTAMP:20261208T002007Z
+DTSTAMP:20261208T121523Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
-SUMMARY:Golden State Warriors @ New Orleans Pelicans
+SUMMARY:Golden State Warriors @ New Orleans Pelicans (120-119)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Smoothie King Center
 URL:https://inmycal.com/nba/new-orleans-pelicans/

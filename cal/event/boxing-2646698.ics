@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2646698@sports.anthonytoday.com
+DTSTAMP:20261209T122924Z
+DTSTART:20261224T130000Z
+DTEND:20261224T170000Z
+TRANSP:OPAQUE
+SUMMARY:Jake Paul vs Cédric Doumbé
+DESCRIPTION:Boxing\nStart: main card (TheSportsDB). The end time is an esti
+ mate.\nhttps://inmycal.com
+LOCATION:Dubai\, UAE
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

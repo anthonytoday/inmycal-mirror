@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-blackburn-rovers-norwich-city@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261209T001640Z
 DTSTART:20261208T194500Z
 DTEND:20261208T214000Z
 TRANSP:OPAQUE
-SUMMARY:Blackburn Rovers - Norwich City
+SUMMARY:Blackburn Rovers - Norwich City (2-2)
 DESCRIPTION:Championship\, Matchday 20\nhttps://inmycal.com
 LOCATION:Ewood Park\, Blackburn
 URL:https://inmycal.com/championship/blackburn-rovers/

@@ -4,12 +4,12 @@ PRODID:-//inmycal.com//InMyCal//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:nba-202627-utah-jazz-dallas-mavericks-20261122@sports.anthonytoday.com
-DTSTAMP:20261208T054302Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+UID:nba-202627-utah-jazz-phoenix-suns-20261120@sports.anthonytoday.com
+DTSTAMP:20261121T121502Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
 TRANSP:TRANSPARENT
-SUMMARY:Dallas Mavericks @ Utah Jazz (116-114)
+SUMMARY:Phoenix Suns @ Utah Jazz (111-101)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Delta Center
 URL:https://inmycal.com/nba/utah-jazz/

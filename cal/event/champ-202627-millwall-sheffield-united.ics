@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-millwall-sheffield-united@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261209T001640Z
 DTSTART:20261208T194500Z
 DTEND:20261208T214000Z
 TRANSP:OPAQUE
-SUMMARY:Millwall - Sheffield United
+SUMMARY:Millwall - Sheffield United (2-2)
 DESCRIPTION:Championship\, Matchday 20\nhttps://inmycal.com
 LOCATION:The Den\, London
 URL:https://inmycal.com/championship/millwall/

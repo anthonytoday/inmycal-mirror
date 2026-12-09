@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-indiana-pacers-miami-heat-20261207@sports.anthonytoday.com
-DTSTAMP:20261208T002007Z
+DTSTAMP:20261208T121523Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
-SUMMARY:Miami Heat @ Indiana Pacers
+SUMMARY:Miami Heat @ Indiana Pacers (110-138)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Gainbridge Fieldhouse
 URL:https://inmycal.com/nba/indiana-pacers/

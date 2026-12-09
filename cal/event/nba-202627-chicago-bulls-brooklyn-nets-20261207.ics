@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-chicago-bulls-brooklyn-nets-20261207@sports.anthonytoday.com
-DTSTAMP:20261208T002007Z
+DTSTAMP:20261208T123438Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
-SUMMARY:Brooklyn Nets @ Chicago Bulls
+SUMMARY:Brooklyn Nets @ Chicago Bulls (118-91)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:United Center
 URL:https://inmycal.com/nba/chicago-bulls/

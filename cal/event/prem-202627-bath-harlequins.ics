@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:prem-202627-bath-harlequins@sports.anthonytoday.com
-DTSTAMP:20261208T002057Z
+DTSTAMP:20261209T003013Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
 SUMMARY:Bath - Harlequins
 DESCRIPTION:Premiership Rugby\, Round 16\nKickoff time not announced yet.\n
  https://inmycal.com
-LOCATION:Select Car Leasing Stadium
+LOCATION:Madejski Stadium
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT
