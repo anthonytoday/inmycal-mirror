@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:boxing-2619167@sports.anthonytoday.com
-DTSTAMP:20261107T042027Z
-DTSTART:20261212T180000Z
-DTEND:20261212T220000Z
+DTSTAMP:20261210T110517Z
+DTSTART:20261212T170000Z
+DTEND:20261212T210000Z
 TRANSP:OPAQUE
 SUMMARY:Monte Carlo Showdown VII
-DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
- time replaces it once published.\nhttps://inmycal.com
-LOCATION:Salle des Etoliles\, Monte Carlo\, Monaco
+DESCRIPTION:Boxing\nStart: main card (TheSportsDB). The end time is an esti
+ mate.\nhttps://inmycal.com
+LOCATION:Monte Carlo\, Mónaco\, Monaco
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT

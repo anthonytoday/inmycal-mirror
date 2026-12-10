@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nations-20270327-norway-england@sports.anthonytoday.com
-DTSTAMP:20261121T001859Z
+DTSTAMP:20261210T003235Z
 DTSTART:20270327T170000Z
 DTEND:20270327T185500Z
 TRANSP:OPAQUE
 SUMMARY:Norway - England [NL]
 DESCRIPTION:National teams\, Nations League A\nhttps://inmycal.com
-LOCATION:|attendance =
+LOCATION:Ullevaal Stadion\, Oslo
 URL:https://inmycal.com/nations/norway/
 STATUS:CONFIRMED
 END:VEVENT

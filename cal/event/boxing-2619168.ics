@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:boxing-2619168@sports.anthonytoday.com
-DTSTAMP:20261107T042027Z
-DTSTART:20261212T140000Z
-DTEND:20261212T180000Z
+DTSTAMP:20261210T110517Z
+DTSTART:20261212T120000Z
+DTEND:20261212T160000Z
 TRANSP:OPAQUE
 SUMMARY:Dmitry Bivol vs Callum Smith
-DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
- time replaces it once published.\nhttps://inmycal.com
+DESCRIPTION:Boxing\nStart: main card (TheSportsDB). The end time is an esti
+ mate.\nhttps://inmycal.com
 LOCATION:UMMC Arena\, Ekaterinburg\, Russia
 URL:https://inmycal.com/
 STATUS:CONFIRMED

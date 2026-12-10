@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-southampton-burnley@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261210T103427Z
 DTSTART:20261209T200000Z
 DTEND:20261209T215500Z
 TRANSP:OPAQUE
-SUMMARY:Southampton - Burnley
+SUMMARY:Southampton - Burnley (1-1)
 DESCRIPTION:Championship\, Matchday 20\nhttps://inmycal.com
 LOCATION:St Mary's Stadium\, Southampton
 URL:https://inmycal.com/championship/southampton/

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2646697@sports.anthonytoday.com
+DTSTAMP:20261210T110517Z
+DTSTART:20261213T090000Z
+DTEND:20261213T130000Z
+TRANSP:OPAQUE
+SUMMARY:Tim Tszyu vs Erislandy Lara
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Cbus Super Stadium\, Gold Coast\, Australia
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

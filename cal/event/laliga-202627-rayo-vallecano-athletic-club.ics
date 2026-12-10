@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-rayo-vallecano-athletic-club@sports.anthonytoday.com
-DTSTAMP:20261202T150248Z
+DTSTAMP:20261210T122525Z
 DTSTART:20261209T190000Z
 DTEND:20261209T205500Z
 TRANSP:OPAQUE
-SUMMARY:Rayo Vallecano - Athletic Club
+SUMMARY:Rayo Vallecano - Athletic Club (0-5)
 DESCRIPTION:La Liga\, Matchday 8\nhttps://inmycal.com
 LOCATION:Estadio de Vallecas\, Madrid
 URL:https://inmycal.com/la-liga/rayo-vallecano/

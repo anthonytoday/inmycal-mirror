@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-fc-saint-paul-en-jarez-troyes@sports.anthonytoday.com
+DTSTAMP:20261210T033758Z
+DTSTART:20261219T170000Z
+DTEND:20261219T185500Z
+TRANSP:OPAQUE
+SUMMARY:FC Saint-Paul-en-Jarez - Troyes [CDF]
+DESCRIPTION:Coupe de France\, Group A\nhttps://inmycal.com
+LOCATION:Saint-Paul-en-Jarez
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

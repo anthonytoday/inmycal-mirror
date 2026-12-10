@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2647014@sports.anthonytoday.com
+DTSTAMP:20261210T110517Z
+DTSTART:20270228T000000Z
+DTEND:20270228T040000Z
+TRANSP:OPAQUE
+SUMMARY:Jaron Ennis vs Josh Kelly
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:State Farm Arena\, Atlanta\, GA
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

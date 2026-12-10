@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2647013@sports.anthonytoday.com
+DTSTAMP:20261210T123328Z
+DTSTART:20270130T190000Z
+DTEND:20270130T230000Z
+TRANSP:OPAQUE
+SUMMARY:Daniel Dubois vs Joseph Parker
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Co-op Live\, Manchester\, UK
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
