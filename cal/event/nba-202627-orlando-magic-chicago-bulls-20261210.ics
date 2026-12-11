@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-orlando-magic-chicago-bulls-20261210@sports.anthonytoday.com
-DTSTAMP:20261128T121521Z
+DTSTAMP:20261211T043410Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Chicago Bulls @ Orlando Magic
+SUMMARY:Chicago Bulls @ Orlando Magic (106-101)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Kia Center
 URL:https://inmycal.com/nba/orlando-magic/

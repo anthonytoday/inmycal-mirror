@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-lakers-utah-jazz-20261210@sports.anthonytoday.co
  m
-DTSTAMP:20261128T123051Z
+DTSTAMP:20261211T121916Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Utah Jazz @ Los Angeles Lakers
+SUMMARY:Utah Jazz @ Los Angeles Lakers (120-119)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Crypto.com Arena
 URL:https://inmycal.com/nba/los-angeles-lakers/

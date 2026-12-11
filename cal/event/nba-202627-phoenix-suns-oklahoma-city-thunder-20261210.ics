@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-phoenix-suns-oklahoma-city-thunder-20261210@sports.anthonyto
  day.com
-DTSTAMP:20261128T121521Z
+DTSTAMP:20261211T121841Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Oklahoma City Thunder @ Phoenix Suns
+SUMMARY:Oklahoma City Thunder @ Phoenix Suns (123-104)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Mortgage Matchup Center
 URL:https://inmycal.com/nba/phoenix-suns/

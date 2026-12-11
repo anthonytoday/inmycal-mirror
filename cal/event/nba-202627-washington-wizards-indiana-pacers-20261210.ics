@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-washington-wizards-indiana-pacers-20261210@sports.anthonytod
  ay.com
-DTSTAMP:20261128T123621Z
+DTSTAMP:20261211T121956Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Indiana Pacers @ Washington Wizards
+SUMMARY:Indiana Pacers @ Washington Wizards (105-106)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Capital One Arena
 URL:https://inmycal.com/nba/washington-wizards/

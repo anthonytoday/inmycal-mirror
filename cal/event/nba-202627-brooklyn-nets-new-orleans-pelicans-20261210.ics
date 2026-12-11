@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-brooklyn-nets-new-orleans-pelicans-20261210@sports.anthonyto
  day.com
-DTSTAMP:20261128T123859Z
+DTSTAMP:20261211T121513Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:New Orleans Pelicans @ Brooklyn Nets
+SUMMARY:New Orleans Pelicans @ Brooklyn Nets (116-121)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Barclays Center
 URL:https://inmycal.com/nba/brooklyn-nets/

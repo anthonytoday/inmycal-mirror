@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-clippers-houston-rockets-20261210@sports.anthony
  today.com
-DTSTAMP:20261128T123745Z
+DTSTAMP:20261211T122058Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Houston Rockets @ Los Angeles Clippers
+SUMMARY:Houston Rockets @ Los Angeles Clippers (127-113)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Intuit Dome
 URL:https://inmycal.com/nba/los-angeles-clippers/

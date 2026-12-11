@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-golden-state-warriors-denver-nuggets-20261210@sports.anthony
  today.com
-DTSTAMP:20261202T121502Z
+DTSTAMP:20261211T072743Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Denver Nuggets @ Golden State Warriors
+SUMMARY:Denver Nuggets @ Golden State Warriors (117-142)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Chase Center
 URL:https://inmycal.com/nba/golden-state-warriors/

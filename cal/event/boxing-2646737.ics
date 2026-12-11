@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2646737@sports.anthonytoday.com
+DTSTAMP:20261211T003009Z
+DTSTART:20261231T050000Z
+DTEND:20261231T090000Z
+TRANSP:OPAQUE
+SUMMARY:U-Next Boxing 8
+DESCRIPTION:Boxing\nStart: main card (TheSportsDB). The end time is an esti
+ mate.\nhttps://inmycal.com
+LOCATION:OtaKu\, Tokyo\, Japan
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

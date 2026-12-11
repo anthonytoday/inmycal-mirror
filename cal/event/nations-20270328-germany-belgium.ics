@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nations-20270328-germany-belgium@sports.anthonytoday.com
-DTSTAMP:20261209T122943Z
+DTSTAMP:20261211T122848Z
 DTSTART:20270328T184500Z
 DTEND:20270328T204000Z
 TRANSP:OPAQUE
 SUMMARY:Germany - Belgium [NL]
 DESCRIPTION:National teams\, Nations League A\nhttps://inmycal.com
-LOCATION:| attendance =\, }}
+LOCATION:Westfalenstadion\, Dortmund
 URL:https://inmycal.com/nations/germany/
 STATUS:CONFIRMED
 END:VEVENT

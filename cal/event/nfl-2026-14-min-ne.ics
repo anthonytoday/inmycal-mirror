@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-14-min-ne@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261211T043431Z
 DTSTART:20261211T011500Z
 DTEND:20261211T043000Z
 TRANSP:OPAQUE
-SUMMARY:Minnesota Vikings @ New England Patriots
+SUMMARY:Minnesota Vikings @ New England Patriots (10-9)
 DESCRIPTION:NFL\, Week 14\nhttps://inmycal.com
 LOCATION:Gillette Stadium
 URL:https://inmycal.com/nfl/new-england-patriots/

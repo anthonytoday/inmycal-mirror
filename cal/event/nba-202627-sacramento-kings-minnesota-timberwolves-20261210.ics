@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-minnesota-timberwolves-20261210@sports.anth
  onytoday.com
-DTSTAMP:20261128T123051Z
+DTSTAMP:20261211T121513Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Minnesota Timberwolves @ Sacramento Kings
+SUMMARY:Minnesota Timberwolves @ Sacramento Kings (106-109)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/

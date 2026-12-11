@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-miami-heat-cleveland-cavaliers-20261210@sports.anthonytoday.
  com
-DTSTAMP:20261128T123659Z
+DTSTAMP:20261211T121513Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Cleveland Cavaliers @ Miami Heat
+SUMMARY:Cleveland Cavaliers @ Miami Heat (89-139)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Kaseya Center
 URL:https://inmycal.com/nba/miami-heat/

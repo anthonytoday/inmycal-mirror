@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-milwaukee-bucks-toronto-raptors-20261210@sports.anthonytoday
  .com
-DTSTAMP:20261128T123051Z
+DTSTAMP:20261211T121513Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Toronto Raptors @ Milwaukee Bucks
+SUMMARY:Toronto Raptors @ Milwaukee Bucks (130-119)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Fiserv Forum
 URL:https://inmycal.com/nba/milwaukee-bucks/
