@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:segunda-202627-granada-c-f-u-d-almeria@sports.anthonytoday.com
-DTSTAMP:20261210T033247Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-TRANSP:TRANSPARENT
+DTSTAMP:20261212T001735Z
+DTSTART:20270102T200000Z
+DTEND:20270102T215500Z
+TRANSP:OPAQUE
 SUMMARY:Granada C. F. - U. D. Almería
-DESCRIPTION:Segunda División\, Jornada 20\nKickoff time not announced yet.
- \nhttps://inmycal.com
+DESCRIPTION:Segunda División\, Jornada 20\nhttps://inmycal.com
 LOCATION:Nuevo Los Cármenes
 URL:https://inmycal.com/
 STATUS:CONFIRMED

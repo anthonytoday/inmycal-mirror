@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:facup-202627-blackburn-rovers-newcastle-united@sports.anthonytoday.com
-DTSTAMP:20261208T001919Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
+DTSTAMP:20261212T075934Z
+DTSTART:20270111T193000Z
+DTEND:20270111T212500Z
+TRANSP:OPAQUE
 SUMMARY:Blackburn Rovers - Newcastle United [FAC]
-DESCRIPTION:FA Cup\, Third round\nKickoff time not announced yet.\nhttps://
- inmycal.com
+DESCRIPTION:FA Cup\, Third round\nhttps://inmycal.com
 LOCATION:Ewood Park\, Blackburn
 URL:https://inmycal.com/championship/blackburn-rovers/
 STATUS:CONFIRMED

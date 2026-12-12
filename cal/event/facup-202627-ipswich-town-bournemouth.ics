@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:facup-202627-ipswich-town-bournemouth@sports.anthonytoday.com
-DTSTAMP:20261208T001919Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
+DTSTAMP:20261212T075934Z
+DTSTART:20270109T150000Z
+DTEND:20270109T165500Z
+TRANSP:OPAQUE
 SUMMARY:Ipswich Town - Bournemouth [FAC]
-DESCRIPTION:FA Cup\, Third round\nKickoff time not announced yet.\nhttps://
- inmycal.com
+DESCRIPTION:FA Cup\, Third round\nhttps://inmycal.com
 LOCATION:Portman Road\, Ipswich
 URL:https://inmycal.com/premier-league/ipswich-town/
 STATUS:CONFIRMED

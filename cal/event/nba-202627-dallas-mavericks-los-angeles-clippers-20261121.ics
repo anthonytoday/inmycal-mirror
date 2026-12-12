@@ -4,15 +4,15 @@ PRODID:-//inmycal.com//InMyCal//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:nba-202627-dallas-mavericks-san-antonio-spurs-20261204@sports.anthonyto
- day.com
-DTSTAMP:20261211T134426Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+UID:nba-202627-dallas-mavericks-los-angeles-clippers-20261121@sports.anthon
+ ytoday.com
+DTSTAMP:20261212T134419Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
 TRANSP:TRANSPARENT
-SUMMARY:San Antonio Spurs @ Dallas Mavericks (129-122)
+SUMMARY:Los Angeles Clippers @ Dallas Mavericks (100-110)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
-LOCATION:American Airlines Center
+LOCATION:American Airlines Center\, Dallas
 URL:https://inmycal.com/nba/dallas-mavericks/
 STATUS:CONFIRMED
 END:VEVENT

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-viktoria-koln-fortuna-dusseldorf@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261212T001703Z
 DTSTART:20261211T180000Z
 DTEND:20261211T195500Z
 TRANSP:OPAQUE
-SUMMARY:Viktoria Köln - Fortuna Düsseldorf
+SUMMARY:Viktoria Köln - Fortuna Düsseldorf (1-0)
 DESCRIPTION:3. Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Sportpark Höhenberg\, Cologne
 URL:https://inmycal.com/3-liga/viktoria-koln/
