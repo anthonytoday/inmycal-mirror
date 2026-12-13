@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-preussen-munster-sv-meppen@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261213T001649Z
 DTSTART:20261212T153000Z
 DTEND:20261212T172500Z
 TRANSP:OPAQUE
-SUMMARY:Preußen Münster - SV Meppen
+SUMMARY:Preußen Münster - SV Meppen (2-1)
 DESCRIPTION:3. Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:LVM-Preußenstadion\, Münster
 URL:https://inmycal.com/3-liga/preussen-munster/

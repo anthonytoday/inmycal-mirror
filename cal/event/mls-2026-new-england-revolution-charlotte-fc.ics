@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-new-england-revolution-charlotte-fc@sports.anthonytoday.com
-DTSTAMP:20261207T001956Z
+DTSTAMP:20261213T052403Z
 DTSTART:20261212T233000Z
 DTEND:20261213T012500Z
 TRANSP:OPAQUE
-SUMMARY:New England Revolution - Charlotte FC
+SUMMARY:New England Revolution - Charlotte FC (2-0)
 DESCRIPTION:MLS\, Eastern Conference\nhttps://inmycal.com
 LOCATION:Gillette Stadium\, Foxborough\, MA
 URL:https://inmycal.com/mls/new-england-revolution/

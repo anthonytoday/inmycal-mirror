@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-koln-rb-leipzig@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261213T051851Z
 DTSTART:20261212T143000Z
 DTEND:20261212T162500Z
 TRANSP:OPAQUE
-SUMMARY:Köln - RB Leipzig
+SUMMARY:Köln - RB Leipzig (4-1)
 DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:RheinEnergieStadion\, Cologne
 URL:https://inmycal.com/bundesliga/koln/

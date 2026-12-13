@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:segunda-202627-real-oviedo-c-d-castellon@sports.anthonytoday.com
-DTSTAMP:20261210T033247Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-TRANSP:TRANSPARENT
+DTSTAMP:20261213T001658Z
+DTSTART:20270103T173000Z
+DTEND:20270103T192500Z
+TRANSP:OPAQUE
 SUMMARY:Real Oviedo - C. D. Castellón
-DESCRIPTION:Segunda División\, Jornada 20\nKickoff time not announced yet.
- \nhttps://inmycal.com
+DESCRIPTION:Segunda División\, Jornada 20\nhttps://inmycal.com
 LOCATION:Carlos Tartiere
 URL:https://inmycal.com/
 STATUS:CONFIRMED

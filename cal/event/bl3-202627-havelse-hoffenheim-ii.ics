@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-havelse-hoffenheim-ii@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261213T001649Z
 DTSTART:20261212T130000Z
 DTEND:20261212T145500Z
 TRANSP:OPAQUE
-SUMMARY:TSV Havelse - Hoffenheim II
+SUMMARY:TSV Havelse - Hoffenheim II (1-0)
 DESCRIPTION:3. Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Wilhelm-Langrehr-Stadion\, Garbsen
 URL:https://inmycal.com/3-liga/havelse/

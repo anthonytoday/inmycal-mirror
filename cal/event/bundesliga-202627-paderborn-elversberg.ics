@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-paderborn-elversberg@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261213T051851Z
 DTSTART:20261212T143000Z
 DTEND:20261212T162500Z
 TRANSP:OPAQUE
-SUMMARY:Paderborn - Elversberg
+SUMMARY:Paderborn - Elversberg (1-4)
 DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Home Deluxe Arena\, Paderborn
 URL:https://inmycal.com/bundesliga/paderborn/

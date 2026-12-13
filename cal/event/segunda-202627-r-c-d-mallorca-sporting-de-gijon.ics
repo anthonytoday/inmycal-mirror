@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:segunda-202627-r-c-d-mallorca-sporting-de-gijon@sports.anthonytoday.com
-DTSTAMP:20261210T033247Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-TRANSP:TRANSPARENT
+DTSTAMP:20261213T001658Z
+DTSTART:20270103T200000Z
+DTEND:20270103T215500Z
+TRANSP:OPAQUE
 SUMMARY:R. C. D. Mallorca - Sporting de Gijón
-DESCRIPTION:Segunda División\, Jornada 20\nKickoff time not announced yet.
- \nhttps://inmycal.com
+DESCRIPTION:Segunda División\, Jornada 20\nhttps://inmycal.com
 LOCATION:Mallorca Son Moix
 URL:https://inmycal.com/
 STATUS:CONFIRMED

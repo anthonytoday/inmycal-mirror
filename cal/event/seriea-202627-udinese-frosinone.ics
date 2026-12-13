@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-udinese-frosinone@sports.anthonytoday.com
-DTSTAMP:20261212T075609Z
+DTSTAMP:20261213T002455Z
 DTSTART:20261211T194500Z
 DTEND:20261211T214000Z
 TRANSP:OPAQUE
-SUMMARY:Udinese - Frosinone
+SUMMARY:Udinese - Frosinone (2-3)
 DESCRIPTION:Serie A\, Matchday 15\nhttps://inmycal.com
 LOCATION:Bluenergy Stadium\, Udine
 URL:https://inmycal.com/serie-a/udinese/

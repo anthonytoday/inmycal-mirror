@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-blackburn-rovers-derby-county@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261213T002627Z
 DTSTART:20261212T150000Z
 DTEND:20261212T165500Z
 TRANSP:OPAQUE
-SUMMARY:Blackburn Rovers - Derby County
+SUMMARY:Blackburn Rovers - Derby County (0-1)
 DESCRIPTION:Championship\, Matchday 21\nhttps://inmycal.com
 LOCATION:Ewood Park\, Blackburn
 URL:https://inmycal.com/championship/blackburn-rovers/

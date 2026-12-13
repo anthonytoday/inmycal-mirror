@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-angers-strasbourg@sports.anthonytoday.com
-DTSTAMP:20261202T143708Z
+DTSTAMP:20261213T001622Z
 DTSTART:20261212T194500Z
 DTEND:20261212T214000Z
 TRANSP:OPAQUE
-SUMMARY:Angers - Strasbourg
+SUMMARY:Angers - Strasbourg (1-0)
 DESCRIPTION:Ligue 1\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stade Raymond Kopa\, Angers
 URL:https://inmycal.com/ligue-1/angers/

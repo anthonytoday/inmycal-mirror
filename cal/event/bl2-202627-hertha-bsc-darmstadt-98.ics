@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl2-202627-hertha-bsc-darmstadt-98@sports.anthonytoday.com
-DTSTAMP:20261106T000711Z
+DTSTAMP:20261213T001640Z
 DTSTART:20261212T120000Z
 DTEND:20261212T135500Z
 TRANSP:OPAQUE
-SUMMARY:Hertha BSC - Darmstadt 98
+SUMMARY:Hertha BSC - Darmstadt 98 (1-1)
 DESCRIPTION:2. Bundesliga\, Matchday 15\nhttps://inmycal.com
 LOCATION:Olympiastadion\, Berlin
 URL:https://inmycal.com/2-bundesliga/hertha-bsc/

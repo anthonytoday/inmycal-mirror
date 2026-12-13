@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-detroit-pistons-boston-celtics-20261205@sports.anthonytoday.
+ com
+DTSTAMP:20261213T003047Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Boston Celtics @ Detroit Pistons (117-103)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+LOCATION:Little Caesars Arena\, Detroit
+URL:https://inmycal.com/nba/detroit-pistons/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-preston-north-end-middlesbrough@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261213T002627Z
 DTSTART:20261212T123000Z
 DTEND:20261212T142500Z
 TRANSP:OPAQUE
-SUMMARY:Preston North End - Middlesbrough
+SUMMARY:Preston North End - Middlesbrough (1-3)
 DESCRIPTION:Championship\, Matchday 21\nhttps://inmycal.com
 LOCATION:Deepdale\, Preston
 URL:https://inmycal.com/championship/preston-north-end/

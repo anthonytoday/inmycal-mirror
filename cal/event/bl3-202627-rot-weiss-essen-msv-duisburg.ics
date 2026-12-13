@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-rot-weiss-essen-msv-duisburg@sports.anthonytoday.com
-DTSTAMP:20261113T121633Z
+DTSTAMP:20261213T001649Z
 DTSTART:20261212T130000Z
 DTEND:20261212T145500Z
 TRANSP:OPAQUE
-SUMMARY:Rot-Weiss Essen - MSV Duisburg
+SUMMARY:Rot-Weiss Essen - MSV Duisburg (2-1)
 DESCRIPTION:3. Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Stadion an der Hafenstraße\, Essen
 URL:https://inmycal.com/3-liga/rot-weiss-essen/

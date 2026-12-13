@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-manchester-city-chelsea@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261213T001545Z
 DTSTART:20261212T150000Z
 DTEND:20261212T165500Z
 TRANSP:OPAQUE
-SUMMARY:Manchester City - Chelsea
+SUMMARY:Manchester City - Chelsea (3-3)
 DESCRIPTION:Premier League\, Matchday 15\nhttps://inmycal.com
 LOCATION:Etihad Stadium\, Manchester
 URL:https://inmycal.com/premier-league/manchester-city/

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:segunda-202627-cordoba-c-f-f-c-andorra@sports.anthonytoday.com
-DTSTAMP:20261210T033247Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-TRANSP:TRANSPARENT
+DTSTAMP:20261213T001658Z
+DTSTART:20270103T130000Z
+DTEND:20270103T145500Z
+TRANSP:OPAQUE
 SUMMARY:Córdoba C. F. - F. C. Andorra
-DESCRIPTION:Segunda División\, Jornada 20\nKickoff time not announced yet.
- \nhttps://inmycal.com
+DESCRIPTION:Segunda División\, Jornada 20\nhttps://inmycal.com
 LOCATION:Nuevo Arcángel
 URL:https://inmycal.com/
 STATUS:CONFIRMED

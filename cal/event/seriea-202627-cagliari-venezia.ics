@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-cagliari-venezia@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261213T051919Z
 DTSTART:20261212T140000Z
 DTEND:20261212T155500Z
 TRANSP:OPAQUE
-SUMMARY:Cagliari - Venezia
+SUMMARY:Cagliari - Venezia (0-0)
 DESCRIPTION:Serie A\, Matchday 15\nhttps://inmycal.com
 LOCATION:Unipol Domus\, Cagliari
 URL:https://inmycal.com/serie-a/cagliari/

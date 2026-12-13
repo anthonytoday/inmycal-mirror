@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-dortmund-augsburg@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261213T051851Z
 DTSTART:20261212T143000Z
 DTEND:20261212T162500Z
 TRANSP:OPAQUE
-SUMMARY:Borussia Dortmund - Augsburg
+SUMMARY:Borussia Dortmund - Augsburg (4-2)
 DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Signal Iduna Park\, Dortmund
 URL:https://inmycal.com/bundesliga/dortmund/

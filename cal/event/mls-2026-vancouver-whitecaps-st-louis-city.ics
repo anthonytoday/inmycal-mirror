@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mls-2026-vancouver-whitecaps-st-louis-city@sports.anthonytoday.com
-DTSTAMP:20261207T122012Z
+DTSTAMP:20261213T052403Z
 DTSTART:20261213T000000Z
 DTEND:20261213T015500Z
 TRANSP:OPAQUE
-SUMMARY:Vancouver Whitecaps - St. Louis City
+SUMMARY:Vancouver Whitecaps - St. Louis City (2-0)
 DESCRIPTION:MLS\, Western Conference\nhttps://inmycal.com
 LOCATION:BC Place\, Vancouver\, British Columbia
 URL:https://inmycal.com/mls/vancouver-whitecaps/

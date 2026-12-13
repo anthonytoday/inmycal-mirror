@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20261212-main@sports.anthonytoday.com
-DTSTAMP:20261212T080414Z
-DTSTART:20261213T000000Z
-DTEND:20261213T033000Z
+DTSTAMP:20261213T052823Z
+DTSTART:20261213T010000Z
+DTEND:20261213T043000Z
 TRANSP:OPAQUE
 SUMMARY:UFC 335: Oliveira vs. Lopes
 DESCRIPTION:UFC\n\nMain card\n--------------------\n• Charles Oliveira (c
@@ -15,8 +15,9 @@ DESCRIPTION:UFC\n\nMain card\n--------------------\n• Charles Oliveira (c
  andon Moreno vs. Charles Johnson @125\n• King Green vs. Jared Gordon @16
  5\n• Damian Pinas vs. Christopher Ewert @205\n\nPrelims (2 hrs before th
  e main card\, its own entry): 8 bouts\n\nhttps://www.ufc.com/event/ufc-335
- \n\nStart time from TheSportsDB.\n\nhttps://inmycal.com\n\nAccurate as of 
- 12 Dec 2026\, 08:04 UTC
+ \n\nEstimated start (usual start for the region)\; the official time repla
+ ces it once published.\n\nhttps://inmycal.com\n\nAccurate as of 12 Dec 202
+ 6\, 08:04 UTC
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://inmycal.com/
 STATUS:CONFIRMED
