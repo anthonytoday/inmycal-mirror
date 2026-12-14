@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-14-la-sf@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261214T003038Z
 DTSTART:20261213T212500Z
 DTEND:20261214T004000Z
 TRANSP:OPAQUE
-SUMMARY:Los Angeles Rams @ San Francisco 49ers
+SUMMARY:Los Angeles Rams @ San Francisco 49ers (12-27)
 DESCRIPTION:NFL\, Week 14\nhttps://inmycal.com
 LOCATION:Levi's Stadium
 URL:https://inmycal.com/nfl/san-francisco-49ers/

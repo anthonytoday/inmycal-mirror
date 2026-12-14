@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-14-den-nyj@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261214T001900Z
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
 TRANSP:OPAQUE
-SUMMARY:Denver Broncos @ New York Jets
+SUMMARY:Denver Broncos @ New York Jets (24-22)
 DESCRIPTION:NFL\, Week 14\nhttps://inmycal.com
 LOCATION:MetLife Stadium
 URL:https://inmycal.com/nfl/new-york-jets/

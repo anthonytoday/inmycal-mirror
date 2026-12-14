@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-mainz-freiburg@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261214T001602Z
 DTSTART:20261213T143000Z
 DTEND:20261213T162500Z
 TRANSP:OPAQUE
-SUMMARY:Mainz 05 - Freiburg
+SUMMARY:Mainz 05 - Freiburg (1-4)
 DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Mewa Arena\, Mainz
 URL:https://inmycal.com/bundesliga/mainz/

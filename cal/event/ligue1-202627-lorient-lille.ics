@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-lorient-lille@sports.anthonytoday.com
-DTSTAMP:20261202T143708Z
+DTSTAMP:20261214T001620Z
 DTSTART:20261213T140000Z
 DTEND:20261213T155500Z
 TRANSP:OPAQUE
-SUMMARY:Lorient - Lille
+SUMMARY:Lorient - Lille (2-0)
 DESCRIPTION:Ligue 1\, Matchday 14\nhttps://inmycal.com
 LOCATION:Stade du Moustoir\, Lorient
 URL:https://inmycal.com/ligue-1/lorient/

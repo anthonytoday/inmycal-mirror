@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-werder-bremen-leverkusen@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261214T001602Z
 DTSTART:20261213T183000Z
 DTEND:20261213T202500Z
 TRANSP:OPAQUE
-SUMMARY:Werder Bremen - Leverkusen
+SUMMARY:Werder Bremen - Leverkusen (0-3)
 DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:Weserstadion\, Bremen
 URL:https://inmycal.com/bundesliga/werder-bremen/

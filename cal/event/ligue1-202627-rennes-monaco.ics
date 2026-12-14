@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-rennes-monaco@sports.anthonytoday.com
-DTSTAMP:20261202T143708Z
+DTSTAMP:20261214T001620Z
 DTSTART:20261213T161500Z
 DTEND:20261213T181000Z
 TRANSP:OPAQUE
-SUMMARY:Rennes - Monaco
+SUMMARY:Rennes - Monaco (4-2)
 DESCRIPTION:Ligue 1\, Matchday 14\nhttps://inmycal.com
 LOCATION:Roazhon Park\, Rennes
 URL:https://inmycal.com/ligue-1/rennes/

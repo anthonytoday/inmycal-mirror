@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-lazio-roma@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261214T004839Z
 DTSTART:20261213T113000Z
 DTEND:20261213T132500Z
 TRANSP:OPAQUE
-SUMMARY:Lazio - Roma
+SUMMARY:Lazio - Roma (2-1)
 DESCRIPTION:Serie A\, Matchday 15\nhttps://inmycal.com
 LOCATION:Stadio Olimpico\, Rome
 URL:https://inmycal.com/serie-a/lazio/

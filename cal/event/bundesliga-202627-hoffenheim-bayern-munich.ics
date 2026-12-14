@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hoffenheim-bayern-munich@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261214T001602Z
 DTSTART:20261213T163000Z
 DTEND:20261213T182500Z
 TRANSP:OPAQUE
-SUMMARY:Hoffenheim - Bayern Munich
+SUMMARY:Hoffenheim - Bayern Munich (3-1)
 DESCRIPTION:Bundesliga\, Matchday 13\nhttps://inmycal.com
 LOCATION:PreZero Arena\, Sinsheim
 URL:https://inmycal.com/bundesliga/hoffenheim/

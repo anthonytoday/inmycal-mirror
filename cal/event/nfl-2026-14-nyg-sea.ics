@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-14-nyg-sea@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261214T005427Z
 DTSTART:20261213T212500Z
 DTEND:20261214T004000Z
 TRANSP:OPAQUE
-SUMMARY:New York Giants @ Seattle Seahawks
+SUMMARY:New York Giants @ Seattle Seahawks (10-38)
 DESCRIPTION:NFL\, Week 14\nhttps://inmycal.com
 LOCATION:Lumen Field
 URL:https://inmycal.com/nfl/seattle-seahawks/

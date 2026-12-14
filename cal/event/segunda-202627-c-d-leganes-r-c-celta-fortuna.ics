@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:segunda-202627-c-d-leganes-r-c-celta-fortuna@sports.anthonytoday.com
-DTSTAMP:20261210T033247Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T001703Z
+DTSTART:20270104T180000Z
+DTEND:20270104T195500Z
+TRANSP:OPAQUE
 SUMMARY:C. D. Leganés - R. C. Celta Fortuna
-DESCRIPTION:Segunda División\, Jornada 20\nKickoff time not announced yet.
- \nhttps://inmycal.com
+DESCRIPTION:Segunda División\, Jornada 20\nhttps://inmycal.com
 LOCATION:Ontime Butarque
 URL:https://inmycal.com/
 STATUS:CONFIRMED

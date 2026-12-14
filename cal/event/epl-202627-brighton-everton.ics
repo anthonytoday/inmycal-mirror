@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-brighton-everton@sports.anthonytoday.com
-DTSTAMP:20261213T001545Z
+DTSTAMP:20261214T004659Z
 DTSTART:20261212T150000Z
 DTEND:20261212T165500Z
 TRANSP:OPAQUE
-SUMMARY:Brighton - Everton
+SUMMARY:Brighton - Everton (2-1)
 DESCRIPTION:Premier League\, Matchday 15\nhttps://inmycal.com
 LOCATION:Amex Stadium\, Brighton
 URL:https://inmycal.com/premier-league/brighton/

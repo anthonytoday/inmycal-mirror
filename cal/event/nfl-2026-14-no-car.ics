@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-14-no-car@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261214T001900Z
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
 TRANSP:OPAQUE
-SUMMARY:New Orleans Saints @ Carolina Panthers
+SUMMARY:New Orleans Saints @ Carolina Panthers (35-52)
 DESCRIPTION:NFL\, Week 14\nhttps://inmycal.com
 LOCATION:Bank of America Stadium
 URL:https://inmycal.com/nfl/carolina-panthers/

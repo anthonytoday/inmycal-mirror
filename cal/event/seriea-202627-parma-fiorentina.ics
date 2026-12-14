@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-parma-fiorentina@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261214T004839Z
 DTSTART:20261213T170000Z
 DTEND:20261213T185500Z
 TRANSP:OPAQUE
-SUMMARY:Parma - Fiorentina
+SUMMARY:Parma - Fiorentina (1-0)
 DESCRIPTION:Serie A\, Matchday 15\nhttps://inmycal.com
 LOCATION:Stadio Ennio Tardini\, Parma
 URL:https://inmycal.com/serie-a/parma/

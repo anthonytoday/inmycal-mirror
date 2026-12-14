@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-lyon-marseille@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
+DTSTAMP:20261214T001620Z
 DTSTART:20261213T194500Z
 DTEND:20261213T214000Z
 TRANSP:OPAQUE
-SUMMARY:Lyon - Marseille
+SUMMARY:Lyon - Marseille (1-2)
 DESCRIPTION:Ligue 1\, Matchday 14\nhttps://inmycal.com
 LOCATION:Groupama Stadium\, Décines-Charpieu
 URL:https://inmycal.com/ligue-1/lyon/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-14-tb-bal@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261214T001900Z
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
 TRANSP:OPAQUE
-SUMMARY:Tampa Bay Buccaneers @ Baltimore Ravens
+SUMMARY:Tampa Bay Buccaneers @ Baltimore Ravens (33-32)
 DESCRIPTION:NFL\, Week 14\nhttps://inmycal.com
 LOCATION:M&T Bank Stadium
 URL:https://inmycal.com/nfl/baltimore-ravens/

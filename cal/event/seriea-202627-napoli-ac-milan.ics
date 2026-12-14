@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-napoli-ac-milan@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261214T004839Z
 DTSTART:20261213T194500Z
 DTEND:20261213T214000Z
 TRANSP:OPAQUE
-SUMMARY:Napoli - AC Milan
+SUMMARY:Napoli - AC Milan (1-1)
 DESCRIPTION:Serie A\, Matchday 15\nhttps://inmycal.com
 LOCATION:Stadio Diego Armando Maradona\, Naples
 URL:https://inmycal.com/serie-a/napoli/

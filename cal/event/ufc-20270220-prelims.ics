@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270220-prelims@sports.anthonytoday.com
-DTSTAMP:20261115T074858Z
+DTSTAMP:20261214T001903Z
 DTSTART:20270220T230000Z
 DTEND:20270221T010000Z
 TRANSP:OPAQUE
-SUMMARY:UFC 337 (Prelims)
+SUMMARY:UFC 337: Strickland vs. Imavov 2 (Prelims)
 DESCRIPTION:UFC\nPrelims. Estimated start (usual start for the region)\; th
  e official time replaces it once published.\nhttps://inmycal.com
 LOCATION:Kia Center\, Orlando\, FL

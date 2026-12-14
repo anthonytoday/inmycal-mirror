@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-real-madrid-osasuna@sports.anthonytoday.com
-DTSTAMP:20261123T121539Z
+DTSTAMP:20261214T001543Z
 DTSTART:20261213T200000Z
 DTEND:20261213T215500Z
 TRANSP:OPAQUE
-SUMMARY:Real Madrid - Osasuna
+SUMMARY:Real Madrid - Osasuna (5-0)
 DESCRIPTION:La Liga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Santiago Bernabéu\, Madrid
 URL:https://inmycal.com/la-liga/real-madrid/

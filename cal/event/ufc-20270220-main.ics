@@ -5,13 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270220-main@sports.anthonytoday.com
-DTSTAMP:20261115T074858Z
+DTSTAMP:20261214T001903Z
 DTSTART:20270221T010000Z
 DTEND:20270221T043000Z
 TRANSP:OPAQUE
-SUMMARY:UFC 337
-DESCRIPTION:UFC\nMain card. Estimated start (usual start for the region)\; 
- the official time replaces it once published.\nhttps://inmycal.com
+SUMMARY:UFC 337: Strickland vs. Imavov 2
+DESCRIPTION:UFC\n\nMain card\n--------------------\n• Sean Strickland (c)
+  vs. Nassourdine Imavov @185 (title)\n• Jorge Masvidal vs. Mike Perry @1
+ 70\n\nhttps://www.ufc.com/event/ufc-337\n\nEstimated start (usual start fo
+ r the region)\; the official time replaces it once published.\n\nhttps://i
+ nmycal.com\n\nAccurate as of 14 Dec 2026\, 00:19 UTC
 LOCATION:Kia Center\, Orlando\, FL
 URL:https://inmycal.com/
 STATUS:CONFIRMED
