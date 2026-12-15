@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-memphis-grizzlies-milwaukee-bucks-20261212@sports.anthonytod
  ay.com
-DTSTAMP:20261213T123539Z
+DTSTAMP:20261215T123019Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
-SUMMARY:Milwaukee Bucks @ Memphis Grizzlies (136-103)
+SUMMARY:Milwaukee Bucks @ Memphis Grizzlies (103-136)
 DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:FedEx Forum
 URL:https://inmycal.com/nba/memphis-grizzlies/

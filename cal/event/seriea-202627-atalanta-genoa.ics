@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-atalanta-genoa@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261215T122436Z
 DTSTART:20261214T173000Z
 DTEND:20261214T192500Z
 TRANSP:OPAQUE
-SUMMARY:Atalanta - Genoa
+SUMMARY:Atalanta - Genoa (3-0)
 DESCRIPTION:Serie A\, Matchday 15\nhttps://inmycal.com
 LOCATION:Gewiss Stadium\, Bergamo
 URL:https://inmycal.com/serie-a/atalanta/

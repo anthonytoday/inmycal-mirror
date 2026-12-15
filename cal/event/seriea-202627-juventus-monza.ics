@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-juventus-monza@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261215T122436Z
 DTSTART:20261214T194500Z
 DTEND:20261214T214000Z
 TRANSP:OPAQUE
-SUMMARY:Juventus - Monza
+SUMMARY:Juventus - Monza (1-2)
 DESCRIPTION:Serie A\, Matchday 15\nhttps://inmycal.com
 LOCATION:Allianz Stadium\, Turin
 URL:https://inmycal.com/serie-a/juventus/

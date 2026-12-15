@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-hull-city-tottenham-hotspur@sports.anthonytoday.com
-DTSTAMP:20261213T001545Z
+DTSTAMP:20261215T080724Z
 DTSTART:20261212T150000Z
 DTEND:20261212T165500Z
 TRANSP:OPAQUE
-SUMMARY:Hull City - Tottenham Hotspur
+SUMMARY:Hull City - Tottenham Hotspur (2-0)
 DESCRIPTION:Premier League\, Matchday 15\nhttps://inmycal.com
 LOCATION:MKM Stadium\, Hull
 URL:https://inmycal.com/premier-league/hull-city/

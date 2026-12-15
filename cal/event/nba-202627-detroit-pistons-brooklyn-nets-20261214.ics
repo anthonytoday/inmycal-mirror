@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-detroit-pistons-brooklyn-nets-20261214@sports.anthonytoday.c
  om
-DTSTAMP:20261106T035335Z
-DTSTART:20261215T000000Z
-DTEND:20261215T023000Z
-TRANSP:OPAQUE
-SUMMARY:Brooklyn Nets @ Detroit Pistons
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261215T122217Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Brooklyn Nets @ Detroit Pistons (108-106)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Little Caesars Arena
 URL:https://inmycal.com/nba/detroit-pistons/
 STATUS:CONFIRMED

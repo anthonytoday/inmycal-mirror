@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-14-pit-jax@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261215T054230Z
 DTSTART:20261215T011500Z
 DTEND:20261215T043000Z
 TRANSP:OPAQUE
-SUMMARY:Pittsburgh Steelers @ Jacksonville Jaguars
+SUMMARY:Pittsburgh Steelers @ Jacksonville Jaguars (9-27)
 DESCRIPTION:NFL\, Week 14\nhttps://inmycal.com
 LOCATION:EverBank Stadium
 URL:https://inmycal.com/nfl/jacksonville-jaguars/
