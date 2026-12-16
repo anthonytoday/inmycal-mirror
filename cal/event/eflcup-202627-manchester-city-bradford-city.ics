@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eflcup-202627-manchester-city-bradford-city@sports.anthonytoday.com
-DTSTAMP:20261105T043933Z
+DTSTAMP:20261216T001743Z
 DTSTART:20261215T200000Z
 DTEND:20261215T215500Z
 TRANSP:OPAQUE
-SUMMARY:Manchester City - Bradford City [EFL]
+SUMMARY:Manchester City - Bradford City [EFL] (5-0)
 DESCRIPTION:EFL Cup\, Quarter-finals\nhttps://inmycal.com
 LOCATION:Etihad Stadium\, Manchester
 URL:https://inmycal.com/premier-league/manchester-city/

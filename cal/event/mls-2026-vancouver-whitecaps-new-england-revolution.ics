@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mls-2026-vancouver-whitecaps-new-england-revolution@sports.anthonytoday
+ .com
+DTSTAMP:20261216T075955Z
+DTSTART:20261219T020000Z
+DTEND:20261219T035500Z
+TRANSP:OPAQUE
+SUMMARY:Vancouver Whitecaps FC - New England Revolution
+DESCRIPTION:MLS\, MLS Cup\nhttps://inmycal.com
+LOCATION:BC Place\, Vancouver
+URL:https://inmycal.com/mls/vancouver-whitecaps/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

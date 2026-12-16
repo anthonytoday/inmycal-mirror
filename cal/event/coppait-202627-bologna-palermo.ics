@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:coppait-202627-bologna-palermo@sports.anthonytoday.com
-DTSTAMP:20261105T032058Z
+DTSTAMP:20261216T001758Z
 DTSTART:20261215T200000Z
 DTEND:20261215T215500Z
 TRANSP:OPAQUE
-SUMMARY:Bologna - Palermo [CI]
+SUMMARY:Bologna - Palermo [CI] (1-1)
 DESCRIPTION:Coppa Italia\, Round of 16\nhttps://inmycal.com
 LOCATION:Stadio Renato Dall'Ara\, Bologna
 URL:https://inmycal.com/serie-a/bologna/

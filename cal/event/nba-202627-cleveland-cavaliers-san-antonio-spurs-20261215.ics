@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-cleveland-cavaliers-san-antonio-spurs-20261215@sports.anthon
  ytoday.com
-DTSTAMP:20261106T022146Z
-DTSTART:20261216T010000Z
-DTEND:20261216T033000Z
-TRANSP:OPAQUE
-SUMMARY:San Antonio Spurs @ Cleveland Cavaliers
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261216T121521Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:San Antonio Spurs @ Cleveland Cavaliers (117-113)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Rocket Arena
 URL:https://inmycal.com/nba/cleveland-cavaliers/
 STATUS:CONFIRMED
