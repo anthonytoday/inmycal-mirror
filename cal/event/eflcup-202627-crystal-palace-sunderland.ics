@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eflcup-202627-crystal-palace-sunderland@sports.anthonytoday.com
-DTSTAMP:20261105T043933Z
+DTSTAMP:20261217T001840Z
 DTSTART:20261216T193000Z
 DTEND:20261216T212500Z
 TRANSP:OPAQUE
-SUMMARY:Crystal Palace - Sunderland [EFL]
+SUMMARY:Crystal Palace - Sunderland [EFL] (1-0)
 DESCRIPTION:EFL Cup\, Quarter-finals\nhttps://inmycal.com
 LOCATION:Selhurst Park\, Selhurst
 URL:https://inmycal.com/premier-league/crystal-palace/

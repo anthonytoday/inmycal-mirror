@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-atletico-madrid-racing-santander@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-TRANSP:TRANSPARENT
+DTSTAMP:20261217T001532Z
+DTSTART:20270109T130000Z
+DTEND:20270109T145500Z
+TRANSP:OPAQUE
 SUMMARY:Atlético Madrid - Racing Santander
-DESCRIPTION:La Liga\, Matchday 19\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 19\nhttps://inmycal.com
 LOCATION:Metropolitano\, Madrid
 URL:https://inmycal.com/la-liga/atletico-madrid/
 STATUS:CONFIRMED

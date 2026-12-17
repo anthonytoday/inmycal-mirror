@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfbpokal-202627-eintracht-frankfurt-freiburg@sports.anthonytoday.com
+DTSTAMP:20261217T003107Z
+DTSTART:20270202T194500Z
+DTEND:20270202T214000Z
+TRANSP:OPAQUE
+SUMMARY:Eintracht Frankfurt - Freiburg [DFB]
+DESCRIPTION:DFB-Pokal\, Quarter-finals\nhttps://inmycal.com
+LOCATION:Deutsche Bank Park\, Frankfurt
+URL:https://inmycal.com/bundesliga/eintracht-frankfurt/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:facup-202627-chelsea-manchester-united@sports.anthonytoday.com
+DTSTAMP:20261217T002953Z
+DTSTART:20270110T163000Z
+DTEND:20270110T182500Z
+TRANSP:OPAQUE
+SUMMARY:Chelsea - Manchester United [FAC]
+DESCRIPTION:FA Cup\, Third round\nhttps://inmycal.com
+LOCATION:Stamford Bridge\, Fulham
+URL:https://inmycal.com/premier-league/chelsea/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

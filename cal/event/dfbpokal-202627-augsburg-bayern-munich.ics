@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfbpokal-202627-augsburg-bayern-munich@sports.anthonytoday.com
+DTSTAMP:20261217T003107Z
+DTSTART:20270203T194500Z
+DTEND:20270203T214000Z
+TRANSP:OPAQUE
+SUMMARY:Augsburg - Bayern Munich [DFB]
+DESCRIPTION:DFB-Pokal\, Quarter-finals\nhttps://inmycal.com
+LOCATION:WWK Arena\, Augsburg
+URL:https://inmycal.com/bundesliga/augsburg/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

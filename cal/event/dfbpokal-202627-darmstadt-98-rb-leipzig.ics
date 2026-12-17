@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfbpokal-202627-darmstadt-98-rb-leipzig@sports.anthonytoday.com
+DTSTAMP:20261217T003107Z
+DTSTART:20270210T194500Z
+DTEND:20270210T214000Z
+TRANSP:OPAQUE
+SUMMARY:Darmstadt 98 - RB Leipzig [DFB]
+DESCRIPTION:DFB-Pokal\, Quarter-finals\nhttps://inmycal.com
+LOCATION:Merck-Stadion am Böllenfalltor\, Darmstadt
+URL:https://inmycal.com/2-bundesliga/darmstadt-98/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

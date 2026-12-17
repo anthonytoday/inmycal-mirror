@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-alaves-real-sociedad@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-TRANSP:TRANSPARENT
+DTSTAMP:20261217T001532Z
+DTSTART:20270110T130000Z
+DTEND:20270110T145500Z
+TRANSP:OPAQUE
 SUMMARY:Alavés - Real Sociedad
-DESCRIPTION:La Liga\, Matchday 19\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 19\nhttps://inmycal.com
 LOCATION:Mendizorrotza\, Vitoria-Gasteiz
 URL:https://inmycal.com/la-liga/alaves/
 STATUS:CONFIRMED

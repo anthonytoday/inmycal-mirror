@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seriec-202627-pergolettese-juventus-next-gen@sports.anthonytoday.com
+DTSTAMP:20261217T001821Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:Pergolettese - Juventus Next Gen
+DESCRIPTION:Serie C\, 22ª giornata (Girone A)\nKickoff time not announced 
+ yet.\nhttps://inmycal.com
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

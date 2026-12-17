@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270328-main@sports.anthonytoday.com
-DTSTAMP:20261214T001903Z
+DTSTAMP:20261217T003415Z
 DTSTART:20270328T040000Z
 DTEND:20270328T073000Z
 TRANSP:OPAQUE
-SUMMARY:UFC Fight Night 302
+SUMMARY:UFC Fight Night 303
 DESCRIPTION:UFC\nMain card. Estimated start (usual start for the region)\; 
  the official time replaces it once published.\nhttps://inmycal.com
 LOCATION:IG Arena\, Nagoya\, Japan

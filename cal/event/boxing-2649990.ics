@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2649990@sports.anthonytoday.com
+DTSTAMP:20261216T122614Z
+DTSTART:20270309T100000Z
+DTEND:20270309T140000Z
+TRANSP:OPAQUE
+SUMMARY:Naoya Inoue vs Bruce Carrington
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Tokyo Dome\, Tokyo\, Japan
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

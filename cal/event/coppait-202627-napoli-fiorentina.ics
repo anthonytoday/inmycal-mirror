@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:coppait-202627-napoli-fiorentina@sports.anthonytoday.com
-DTSTAMP:20261105T032058Z
+DTSTAMP:20261217T001915Z
 DTSTART:20261216T200000Z
 DTEND:20261216T215500Z
 TRANSP:OPAQUE
-SUMMARY:Napoli - Fiorentina [CI]
+SUMMARY:Napoli - Fiorentina [CI] (1-1)
 DESCRIPTION:Coppa Italia\, Round of 16\nhttps://inmycal.com
 LOCATION:Stadio Diego Armando Maradona\, Naples
 URL:https://inmycal.com/serie-a/napoli/

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfbpokal-202627-holstein-kiel-stuttgart@sports.anthonytoday.com
+DTSTAMP:20261217T003107Z
+DTSTART:20270209T194500Z
+DTEND:20270209T214000Z
+TRANSP:OPAQUE
+SUMMARY:Holstein Kiel - Stuttgart [DFB]
+DESCRIPTION:DFB-Pokal\, Quarter-finals\nhttps://inmycal.com
+LOCATION:Holstein-Stadion\, Kiel
+URL:https://inmycal.com/2-bundesliga/holstein-kiel/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

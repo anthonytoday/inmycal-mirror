@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ufc-20270320-main@sports.anthonytoday.com
+DTSTAMP:20261217T003415Z
+DTSTART:20270320T210000Z
+DTEND:20270321T003000Z
+TRANSP:OPAQUE
+SUMMARY:UFC Fight Night 302
+DESCRIPTION:UFC\nMain card. Estimated start (usual start for the region)\; 
+ the official time replaces it once published.\nhttps://inmycal.com
+LOCATION:The O2 Arena\, London\, UK
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

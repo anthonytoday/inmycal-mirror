@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efl1-202627-luton-town-milton-keynes-dons@sports.anthonytoday.com
+DTSTAMP:20261105T064202Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:Luton Town - Milton Keynes Dons
+DESCRIPTION:League One\, Matchday 25\nKickoff time not announced yet.\nhttp
+ s://inmycal.com
+LOCATION:Kenilworth Road
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
