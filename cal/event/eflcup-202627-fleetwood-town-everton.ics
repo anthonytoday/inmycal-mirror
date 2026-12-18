@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eflcup-202627-fleetwood-town-everton@sports.anthonytoday.com
-DTSTAMP:20261105T043933Z
+DTSTAMP:20261218T001814Z
 DTSTART:20261217T200000Z
 DTEND:20261217T215500Z
 TRANSP:OPAQUE
-SUMMARY:Fleetwood Town - Everton [EFL]
+SUMMARY:Fleetwood Town - Everton [EFL] (0-4)
 DESCRIPTION:EFL Cup\, Quarter-finals\nhttps://inmycal.com
 LOCATION:Highbury Stadium\, Fleetwood
 URL:https://inmycal.com/

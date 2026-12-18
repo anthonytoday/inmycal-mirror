@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eflcup-202627-liverpool-crystal-palace@sports.anthonytoday.com
+DTSTAMP:20261218T001814Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Liverpool - Crystal Palace [EFL]
+DESCRIPTION:EFL Cup\, Semi-finals\nKickoff time not announced yet.\nhttps:/
+ /inmycal.com
+LOCATION:Anfield Stadium\, Liverpool
+URL:https://inmycal.com/premier-league/liverpool/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

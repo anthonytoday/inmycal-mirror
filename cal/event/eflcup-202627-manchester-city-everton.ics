@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eflcup-202627-manchester-city-everton@sports.anthonytoday.com
+DTSTAMP:20261218T001814Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Manchester City - Everton [EFL]
+DESCRIPTION:EFL Cup\, Semi-finals\nKickoff time not announced yet.\nhttps:/
+ /inmycal.com
+LOCATION:Etihad Stadium\, Manchester
+URL:https://inmycal.com/premier-league/manchester-city/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

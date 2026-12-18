@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-indiana-pacers-golden-state-warriors-20261216@sports.anthony
  today.com
-DTSTAMP:20261217T003415Z
-DTSTART:20261217T000000Z
-DTEND:20261217T023000Z
-TRANSP:OPAQUE
-SUMMARY:Golden State Warriors @ Indiana Pacers
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261217T122125Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+SUMMARY:Golden State Warriors @ Indiana Pacers (106-129)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Gainbridge Fieldhouse
 URL:https://inmycal.com/nba/indiana-pacers/
 STATUS:CONFIRMED
