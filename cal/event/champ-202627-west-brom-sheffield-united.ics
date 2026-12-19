@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-west-brom-sheffield-united@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261219T001632Z
 DTSTART:20261218T200000Z
 DTEND:20261218T215500Z
 TRANSP:OPAQUE
-SUMMARY:West Brom - Sheffield United
+SUMMARY:West Brom - Sheffield United (2-0)
 DESCRIPTION:Championship\, Matchday 22\nhttps://inmycal.com
 LOCATION:The Hawthorns\, West Bromwich
 URL:https://inmycal.com/championship/west-brom/

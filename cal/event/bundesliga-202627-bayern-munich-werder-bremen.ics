@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-bayern-munich-werder-bremen@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261219T001614Z
 DTSTART:20261218T193000Z
 DTEND:20261218T212500Z
 TRANSP:OPAQUE
-SUMMARY:Bayern Munich - Werder Bremen
+SUMMARY:Bayern Munich - Werder Bremen (2-0)
 DESCRIPTION:Bundesliga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Allianz Arena\, Munich
 URL:https://inmycal.com/bundesliga/bayern-munich/

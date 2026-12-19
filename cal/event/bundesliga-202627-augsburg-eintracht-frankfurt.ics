@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-augsburg-eintracht-frankfurt@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261218T121552Z
+DTSTART:20270129T193000Z
+DTEND:20270129T212500Z
+TRANSP:OPAQUE
 SUMMARY:Augsburg - Eintracht Frankfurt
-DESCRIPTION:Bundesliga\, Matchday 19\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 19\nhttps://inmycal.com
 LOCATION:WWK Arena\, Augsburg
 URL:https://inmycal.com/bundesliga/augsburg/
 STATUS:CONFIRMED

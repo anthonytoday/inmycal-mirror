@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270123-prelims@sports.anthonytoday.com
-DTSTAMP:20261213T003126Z
+DTSTAMP:20261218T123113Z
 DTSTART:20270123T230000Z
 DTEND:20270124T010000Z
 TRANSP:OPAQUE
-SUMMARY:UFC Fight Night: Bonfim vs. Brady (Prelims)
+SUMMARY:UFC Fight Night: Brady vs. Bonfim (Prelims)
 DESCRIPTION:UFC\nPrelims. Estimated start (usual start for the region)\; th
  e official time replaces it once published.\nhttps://inmycal.com
 LOCATION:Meta Apex\, Las Vegas\, NV

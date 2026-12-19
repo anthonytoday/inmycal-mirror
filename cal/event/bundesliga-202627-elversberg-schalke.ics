@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-elversberg-schalke@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20261219T001614Z
+DTSTART:20270212T193000Z
+DTEND:20270212T212500Z
+TRANSP:OPAQUE
 SUMMARY:Elversberg - Schalke 04
-DESCRIPTION:Bundesliga\, Matchday 21\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 21\nhttps://inmycal.com
 LOCATION:Ursapharm-Arena an der Kaiserlinde\, Spiesen-Elversberg
 URL:https://inmycal.com/bundesliga/elversberg/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-frosinone-lazio@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261219T002507Z
 DTSTART:20261218T173000Z
 DTEND:20261218T192500Z
 TRANSP:OPAQUE
-SUMMARY:Frosinone - Lazio
+SUMMARY:Frosinone - Lazio (2-6)
 DESCRIPTION:Serie A\, Matchday 16\nhttps://inmycal.com
 LOCATION:Stadio Benito Stirpe\, Frosinone
 URL:https://inmycal.com/serie-a/frosinone/

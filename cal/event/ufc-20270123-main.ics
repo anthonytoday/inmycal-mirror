@@ -5,16 +5,22 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270123-main@sports.anthonytoday.com
-DTSTAMP:20261213T003126Z
+DTSTAMP:20261218T123113Z
 DTSTART:20270124T010000Z
 DTEND:20270124T043000Z
 TRANSP:OPAQUE
-SUMMARY:UFC Fight Night: Bonfim vs. Brady
-DESCRIPTION:UFC\n\nMain card\n--------------------\n• Gabriel Bonfim vs. 
- Sean Brady @170\n\nhttps://www.ufc.com/event/ufc-fight-night-january-23-20
- 27\n\nEstimated start (usual start for the region)\; the official time rep
- laces it once published.\n\nhttps://inmycal.com\n\nAccurate as of 15 Nov 2
- 026\, 07:48 UTC
+SUMMARY:UFC Fight Night: Brady vs. Bonfim
+DESCRIPTION:UFC\n\nMain card\n--------------------\n• Sean Brady vs. Gabr
+ iel Bonfim @170\n• Pat Sabatini vs. Vinicius Oliveira @145\n• Neil Mag
+ ny vs. Daniil Donchenko @170\n• Azamat Bekoev vs. Eric McConico @185\n
+ • Yadier del Valle vs. Ezra Elliott @145\n• Damian Piwowarczyk vs. Fel
+ ipe Franco @205\n• Trent Miller vs. Nick Klein @185\n• Ramon Taveras v
+ s. Roman Puga @145\n• Jamall Emmers vs. Ramiro Jiménez @145\n• Anna M
+ elisano vs. Marina Spasić @115\n• Smilla Sundell vs. Melissa Mullins @1
+ 35\n\nhttps://www.ufc.com/event/ufc-fight-night-january-23-2027\n\nEstimat
+ ed start (usual start for the region)\; the official time replaces it once
+  published.\n\nhttps://inmycal.com\n\nAccurate as of 18 Dec 2026\, 12:31 U
+ TC
 LOCATION:Meta Apex\, Las Vegas\, NV
 URL:https://inmycal.com/
 STATUS:CONFIRMED

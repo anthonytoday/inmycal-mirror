@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-leverkusen-mainz@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261219T001614Z
+DTSTART:20270221T183000Z
+DTEND:20270221T202500Z
+TRANSP:OPAQUE
 SUMMARY:Leverkusen - Mainz 05
-DESCRIPTION:Bundesliga\, Matchday 22\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 22\nhttps://inmycal.com
 LOCATION:BayArena\, Leverkusen
 URL:https://inmycal.com/bundesliga/leverkusen/
 STATUS:CONFIRMED

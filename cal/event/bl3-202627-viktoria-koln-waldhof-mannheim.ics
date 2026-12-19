@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-viktoria-koln-waldhof-mannheim@sports.anthonytoday.com
-DTSTAMP:20261113T163734Z
+DTSTAMP:20261219T001654Z
 DTSTART:20261218T180000Z
 DTEND:20261218T195500Z
 TRANSP:OPAQUE
-SUMMARY:Viktoria Köln - Waldhof Mannheim
+SUMMARY:Viktoria Köln - Waldhof Mannheim (1-0)
 DESCRIPTION:3. Liga\, Matchday 18\nhttps://inmycal.com
 LOCATION:Sportpark Höhenberg\, Cologne
 URL:https://inmycal.com/3-liga/viktoria-koln/

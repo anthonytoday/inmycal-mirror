@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdr-202627-sporting-gijon-barcelona@sports.anthonytoday.com
+DTSTAMP:20261219T002739Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Sporting Gijón - Barcelona [CDR]
+DESCRIPTION:Copa del Rey\, Round of 16\nKickoff time not announced yet.\nht
+ tps://inmycal.com
+LOCATION:El Molinón – Enrique Castro "Quini"\, Gijón
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

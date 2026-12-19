@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-hamburg-rb-leipzig@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261219T001614Z
+DTSTART:20270206T173000Z
+DTEND:20270206T192500Z
+TRANSP:OPAQUE
 SUMMARY:Hamburger SV - RB Leipzig
-DESCRIPTION:Bundesliga\, Matchday 20\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 20\nhttps://inmycal.com
 LOCATION:Volksparkstadion\, Hamburg
 URL:https://inmycal.com/bundesliga/hamburg/
 STATUS:CONFIRMED

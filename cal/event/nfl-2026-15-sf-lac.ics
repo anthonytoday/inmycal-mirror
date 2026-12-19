@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-sf-lac@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261218T121758Z
 DTSTART:20261218T011500Z
 DTEND:20261218T043000Z
 TRANSP:OPAQUE
-SUMMARY:San Francisco 49ers @ Los Angeles Chargers
+SUMMARY:San Francisco 49ers @ Los Angeles Chargers (31-21)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:SoFi Stadium
 URL:https://inmycal.com/nfl/los-angeles-chargers/

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-bayern-munich-elversberg@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261219T001614Z
+DTSTART:20270207T143000Z
+DTEND:20270207T162500Z
+TRANSP:OPAQUE
 SUMMARY:Bayern Munich - Elversberg
-DESCRIPTION:Bundesliga\, Matchday 20\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 20\nhttps://inmycal.com
 LOCATION:Allianz Arena\, Munich
 URL:https://inmycal.com/bundesliga/bayern-munich/
 STATUS:CONFIRMED

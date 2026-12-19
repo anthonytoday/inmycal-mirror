@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-paderborn-dortmund@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261219T001614Z
+DTSTART:20270207T163000Z
+DTEND:20270207T182500Z
+TRANSP:OPAQUE
 SUMMARY:Paderborn - Borussia Dortmund
-DESCRIPTION:Bundesliga\, Matchday 20\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 20\nhttps://inmycal.com
 LOCATION:Home Deluxe Arena\, Paderborn
 URL:https://inmycal.com/bundesliga/paderborn/
 STATUS:CONFIRMED

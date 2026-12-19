@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-elversberg-union-berlin@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261219T001614Z
+DTSTART:20270220T143000Z
+DTEND:20270220T162500Z
+TRANSP:OPAQUE
 SUMMARY:Elversberg - Union Berlin
-DESCRIPTION:Bundesliga\, Matchday 22\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 22\nhttps://inmycal.com
 LOCATION:Ursapharm-Arena an der Kaiserlinde\, Spiesen-Elversberg
 URL:https://inmycal.com/bundesliga/elversberg/
 STATUS:CONFIRMED

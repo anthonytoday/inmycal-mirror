@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-freiburg-eintracht-frankfurt@sports.anthonytoday.com
-DTSTAMP:20261104T043402Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20261219T001614Z
+DTSTART:20270214T163000Z
+DTEND:20270214T182500Z
+TRANSP:OPAQUE
 SUMMARY:Freiburg - Eintracht Frankfurt
-DESCRIPTION:Bundesliga\, Matchday 21\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:Bundesliga\, Matchday 21\nhttps://inmycal.com
 LOCATION:Europa-Park Stadion\, Freiburg
 URL:https://inmycal.com/bundesliga/freiburg/
 STATUS:CONFIRMED
