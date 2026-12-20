@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-leeds-united-fulham@sports.anthonytoday.com
-DTSTAMP:20261107T011515Z
+DTSTAMP:20261220T002448Z
 DTSTART:20261219T150000Z
 DTEND:20261219T165500Z
 TRANSP:OPAQUE
-SUMMARY:Leeds United - Fulham
+SUMMARY:Leeds United - Fulham (3-0)
 DESCRIPTION:Premier League\, Matchday 16\nhttps://inmycal.com
 LOCATION:Elland Road\, Leeds
 URL:https://inmycal.com/premier-league/leeds-united/

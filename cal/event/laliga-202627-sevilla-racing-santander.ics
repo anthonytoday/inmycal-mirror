@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-sevilla-racing-santander@sports.anthonytoday.com
-DTSTAMP:20261203T162647Z
+DTSTAMP:20261220T001539Z
 DTSTART:20261219T130000Z
 DTEND:20261219T145500Z
 TRANSP:OPAQUE
-SUMMARY:Sevilla - Racing Santander
+SUMMARY:Sevilla - Racing Santander (4-0)
 DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Ramón Sánchez-Pizjuán\, Seville
 URL:https://inmycal.com/la-liga/sevilla/

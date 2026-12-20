@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-middlesbrough-portsmouth@sports.anthonytoday.com
-DTSTAMP:20261107T012220Z
+DTSTAMP:20261220T001633Z
 DTSTART:20261219T150000Z
 DTEND:20261219T165500Z
 TRANSP:OPAQUE
-SUMMARY:Middlesbrough - Portsmouth
+SUMMARY:Middlesbrough - Portsmouth (1-0)
 DESCRIPTION:Championship\, Matchday 22\nhttps://inmycal.com
 LOCATION:Riverside Stadium\, Middlesbrough
 URL:https://inmycal.com/championship/middlesbrough/

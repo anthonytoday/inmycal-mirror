@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl2-202627-st-pauli-hertha-bsc@sports.anthonytoday.com
-DTSTAMP:20261106T000711Z
+DTSTAMP:20261220T001644Z
 DTSTART:20261219T120000Z
 DTEND:20261219T135500Z
 TRANSP:OPAQUE
-SUMMARY:St. Pauli - Hertha BSC
+SUMMARY:St. Pauli - Hertha BSC (1-4)
 DESCRIPTION:2. Bundesliga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Millerntor-Stadion\, Hamburg
 URL:https://inmycal.com/2-bundesliga/st-pauli/

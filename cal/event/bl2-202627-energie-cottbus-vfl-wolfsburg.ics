@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl2-202627-energie-cottbus-vfl-wolfsburg@sports.anthonytoday.com
-DTSTAMP:20261105T032053Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T001644Z
+DTSTART:20270213T120000Z
+DTEND:20270213T135500Z
+TRANSP:OPAQUE
 SUMMARY:Energie Cottbus - VfL Wolfsburg
-DESCRIPTION:2. Bundesliga\, Matchday 21\nKickoff time not announced yet.\nh
- ttps://inmycal.com
+DESCRIPTION:2. Bundesliga\, Matchday 21\nhttps://inmycal.com
 LOCATION:LEAG Energie Stadion\, Cottbus
 URL:https://inmycal.com/2-bundesliga/energie-cottbus/
 STATUS:CONFIRMED

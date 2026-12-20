@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl2-202627-darmstadt-98-kaiserslautern@sports.anthonytoday.com
-DTSTAMP:20261105T032053Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T001644Z
+DTSTART:20270214T123000Z
+DTEND:20270214T142500Z
+TRANSP:OPAQUE
 SUMMARY:Darmstadt 98 - Kaiserslautern
-DESCRIPTION:2. Bundesliga\, Matchday 21\nKickoff time not announced yet.\nh
- ttps://inmycal.com
+DESCRIPTION:2. Bundesliga\, Matchday 21\nhttps://inmycal.com
 LOCATION:Merck-Stadion am Böllenfalltor\, Darmstadt
 URL:https://inmycal.com/2-bundesliga/darmstadt-98/
 STATUS:CONFIRMED

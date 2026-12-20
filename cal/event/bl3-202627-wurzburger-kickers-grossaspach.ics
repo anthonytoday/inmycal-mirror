@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-wurzburger-kickers-grossaspach@sports.anthonytoday.com
-DTSTAMP:20261113T163734Z
+DTSTAMP:20261220T001649Z
 DTSTART:20261219T130000Z
 DTEND:20261219T145500Z
 TRANSP:OPAQUE
-SUMMARY:Würzburger Kickers - Großaspach
+SUMMARY:Würzburger Kickers - Großaspach (1-3)
 DESCRIPTION:3. Liga\, Matchday 18\nhttps://inmycal.com
 LOCATION:Flyeralarm Arena\, Würzburg
 URL:https://inmycal.com/3-liga/wurzburger-kickers/

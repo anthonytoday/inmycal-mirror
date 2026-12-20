@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efl1-202627-plymouth-argyle-stevenage@sports.anthonytoday.com
+DTSTAMP:20261105T070327Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Plymouth Argyle - Stevenage
+DESCRIPTION:League One\, Matchday 26\nKickoff time not announced yet.\nhttp
+ s://inmycal.com
+LOCATION:Home Park
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

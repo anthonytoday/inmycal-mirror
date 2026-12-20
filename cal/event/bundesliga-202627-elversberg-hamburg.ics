@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-elversberg-hamburg@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261220T001557Z
 DTSTART:20261219T143000Z
 DTEND:20261219T162500Z
 TRANSP:OPAQUE
-SUMMARY:Elversberg - Hamburger SV
+SUMMARY:Elversberg - Hamburger SV (1-1)
 DESCRIPTION:Bundesliga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Ursapharm-Arena an der Kaiserlinde\, Spiesen-Elversberg
 URL:https://inmycal.com/bundesliga/elversberg/

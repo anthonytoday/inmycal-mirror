@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-watford-bolton-wanderers@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261220T001633Z
 DTSTART:20261219T123000Z
 DTEND:20261219T142500Z
 TRANSP:OPAQUE
-SUMMARY:Watford - Bolton Wanderers
+SUMMARY:Watford - Bolton Wanderers (3-2)
 DESCRIPTION:Championship\, Matchday 22\nhttps://inmycal.com
 LOCATION:Vicarage Road\, Watford
 URL:https://inmycal.com/championship/watford/

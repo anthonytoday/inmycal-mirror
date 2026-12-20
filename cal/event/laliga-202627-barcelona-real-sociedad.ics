@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-barcelona-real-sociedad@sports.anthonytoday.com
-DTSTAMP:20261203T162647Z
+DTSTAMP:20261220T001539Z
 DTSTART:20261219T200000Z
 DTEND:20261219T215500Z
 TRANSP:OPAQUE
-SUMMARY:Barcelona - Real Sociedad
+SUMMARY:Barcelona - Real Sociedad (3-0)
 DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Spotify Camp Nou\, Barcelona
 URL:https://inmycal.com/la-liga/barcelona/

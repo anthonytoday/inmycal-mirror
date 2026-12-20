@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-san-antonio-spurs-chicago-bulls-20261218@sports.anthonytoday
  .com
-DTSTAMP:20261106T022146Z
-DTSTART:20261219T010000Z
-DTEND:20261219T033000Z
-TRANSP:OPAQUE
-SUMMARY:Chicago Bulls @ San Antonio Spurs
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261219T122013Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Chicago Bulls @ San Antonio Spurs (111-107)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Frost Bank Center
 URL:https://inmycal.com/nba/san-antonio-spurs/
 STATUS:CONFIRMED

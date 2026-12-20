@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-bournemouth-coventry-city@sports.anthonytoday.com
-DTSTAMP:20261107T011515Z
+DTSTAMP:20261220T002448Z
 DTSTART:20261219T150000Z
 DTEND:20261219T165500Z
 TRANSP:OPAQUE
-SUMMARY:Bournemouth - Coventry City
+SUMMARY:Bournemouth - Coventry City (1-1)
 DESCRIPTION:Premier League\, Matchday 16\nhttps://inmycal.com
 LOCATION:Vitality Stadium\, Bournemouth
 URL:https://inmycal.com/premier-league/bournemouth/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-valencia-espanyol@sports.anthonytoday.com
-DTSTAMP:20261203T162647Z
+DTSTAMP:20261220T001539Z
 DTSTART:20261219T151500Z
 DTEND:20261219T171000Z
 TRANSP:OPAQUE
-SUMMARY:Valencia - Espanyol
+SUMMARY:Valencia - Espanyol (0-2)
 DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Mestalla\, Valencia
 URL:https://inmycal.com/la-liga/valencia/

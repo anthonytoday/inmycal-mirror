@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-osasuna-villarreal@sports.anthonytoday.com
-DTSTAMP:20261203T162647Z
+DTSTAMP:20261220T001539Z
 DTSTART:20261219T173000Z
 DTEND:20261219T192500Z
 TRANSP:OPAQUE
-SUMMARY:Osasuna - Villarreal
+SUMMARY:Osasuna - Villarreal (1-3)
 DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:El Sadar\, Pamplona
 URL:https://inmycal.com/la-liga/osasuna/

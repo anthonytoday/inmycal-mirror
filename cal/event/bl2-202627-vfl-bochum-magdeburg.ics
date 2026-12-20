@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl2-202627-vfl-bochum-magdeburg@sports.anthonytoday.com
-DTSTAMP:20261106T000711Z
+DTSTAMP:20261220T001644Z
 DTSTART:20261219T193000Z
 DTEND:20261219T212500Z
 TRANSP:OPAQUE
-SUMMARY:VfL Bochum - Magdeburg
+SUMMARY:VfL Bochum - Magdeburg (2-3)
 DESCRIPTION:2. Bundesliga\, Matchday 16\nhttps://inmycal.com
 LOCATION:Vonovia Ruhrstadion\, Bochum
 URL:https://inmycal.com/2-bundesliga/vfl-bochum/

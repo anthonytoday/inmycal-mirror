@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-rb-leipzig-dortmund@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261220T001557Z
 DTSTART:20261219T173000Z
 DTEND:20261219T192500Z
 TRANSP:OPAQUE
-SUMMARY:RB Leipzig - Borussia Dortmund
+SUMMARY:RB Leipzig - Borussia Dortmund (2-0)
 DESCRIPTION:Bundesliga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Red Bull Arena\, Leipzig
 URL:https://inmycal.com/bundesliga/rb-leipzig/
