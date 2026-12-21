@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-detroit-pistons-san-antonio-spurs-20270327@sports.anthonytod
  ay.com
-DTSTAMP:20261105T060318Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T234758Z
+DTSTART:20270327T190000Z
+DTEND:20270327T213000Z
+TRANSP:OPAQUE
 SUMMARY:San Antonio Spurs @ Detroit Pistons
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Little Caesars Arena
 URL:https://inmycal.com/nba/detroit-pistons/
 STATUS:CONFIRMED

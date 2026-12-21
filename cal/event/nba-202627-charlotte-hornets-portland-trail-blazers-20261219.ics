@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-charlotte-hornets-portland-trail-blazers-20261219@sports.ant
  honytoday.com
-DTSTAMP:20261220T003102Z
-DTSTART:20261219T230000Z
-DTEND:20261220T013000Z
-TRANSP:OPAQUE
-SUMMARY:Portland Trail Blazers @ Charlotte Hornets
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261220T122333Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Portland Trail Blazers @ Charlotte Hornets (119-108)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Spectrum Center
 URL:https://inmycal.com/nba/charlotte-hornets/
 STATUS:CONFIRMED

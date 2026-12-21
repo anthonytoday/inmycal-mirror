@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-new-york-knicks-indiana-pacers-20270411@sports.anthonytoday.
  com
-DTSTAMP:20261105T060638Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T001613Z
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+TRANSP:OPAQUE
 SUMMARY:Indiana Pacers @ New York Knicks
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Madison Square Garden
 URL:https://inmycal.com/nba/new-york-knicks/
 STATUS:CONFIRMED

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-venezia-monza@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261221T052144Z
 DTSTART:20261220T140000Z
 DTEND:20261220T155500Z
 TRANSP:OPAQUE
-SUMMARY:Venezia - Monza
+SUMMARY:Venezia - Monza (1-2)
 DESCRIPTION:Serie A\, Matchday 16\nhttps://inmycal.com
 LOCATION:Stadio Pier Luigi Penzo\, Venice
 URL:https://inmycal.com/serie-a/venezia/

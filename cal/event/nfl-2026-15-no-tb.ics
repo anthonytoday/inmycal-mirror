@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-no-tb@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261220T222945Z
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
 TRANSP:OPAQUE
-SUMMARY:New Orleans Saints @ Tampa Bay Buccaneers
+SUMMARY:New Orleans Saints @ Tampa Bay Buccaneers (32-20)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:Raymond James Stadium
 URL:https://inmycal.com/nfl/tampa-bay-buccaneers/

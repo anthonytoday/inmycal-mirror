@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-portland-trail-blazers-milwaukee-bucks-20270327@sports.antho
  nytoday.com
-DTSTAMP:20261105T060709Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T234758Z
+DTSTART:20270328T020000Z
+DTEND:20270328T043000Z
+TRANSP:OPAQUE
 SUMMARY:Milwaukee Bucks @ Portland Trail Blazers
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Moda Center
 URL:https://inmycal.com/nba/portland-trail-blazers/
 STATUS:CONFIRMED

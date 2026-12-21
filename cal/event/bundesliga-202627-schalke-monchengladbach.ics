@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bundesliga-202627-schalke-monchengladbach@sports.anthonytoday.com
-DTSTAMP:20261202T143622Z
+DTSTAMP:20261220T222148Z
 DTSTART:20261220T183000Z
 DTEND:20261220T202500Z
 TRANSP:OPAQUE
-SUMMARY:Schalke 04 - Mönchengladbach
+SUMMARY:Schalke 04 - Mönchengladbach (2-1)
 DESCRIPTION:Bundesliga\, Matchday 14\nhttps://inmycal.com
 LOCATION:Veltins-Arena\, Gelsenkirchen
 URL:https://inmycal.com/bundesliga/schalke/

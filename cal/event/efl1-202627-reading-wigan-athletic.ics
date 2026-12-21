@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:efl1-202627-reading-wigan-athletic@sports.anthonytoday.com
-DTSTAMP:20261105T064202Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T222447Z
+DTSTART:20270116T150000Z
+DTEND:20270116T165500Z
+TRANSP:OPAQUE
 SUMMARY:Reading - Wigan Athletic
-DESCRIPTION:League One\, Matchday 25\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:League One\, Matchday 25\nhttps://inmycal.com
 LOCATION:Select Car Leasing Stadium
 URL:https://inmycal.com/
 STATUS:CONFIRMED

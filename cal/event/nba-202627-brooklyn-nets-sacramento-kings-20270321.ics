@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-brooklyn-nets-sacramento-kings-20270321@sports.anthonytoday.
  com
-DTSTAMP:20261105T054100Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T234758Z
+DTSTART:20270321T190000Z
+DTEND:20270321T213000Z
+TRANSP:OPAQUE
 SUMMARY:Sacramento Kings @ Brooklyn Nets
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Barclays Center
 URL:https://inmycal.com/nba/brooklyn-nets/
 STATUS:CONFIRMED

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-san-antonio-spurs-cleveland-cavaliers-20270407@sports.anthon
  ytoday.com
-DTSTAMP:20261105T055836Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T234758Z
+DTSTART:20270407T233000Z
+DTEND:20270408T020000Z
+TRANSP:OPAQUE
 SUMMARY:Cleveland Cavaliers @ San Antonio Spurs
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Frost Bank Center
 URL:https://inmycal.com/nba/san-antonio-spurs/
 STATUS:CONFIRMED

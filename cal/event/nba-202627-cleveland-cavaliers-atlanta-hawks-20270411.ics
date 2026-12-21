@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-cleveland-cavaliers-atlanta-hawks-20270411@sports.anthonytod
  ay.com
-DTSTAMP:20261105T054100Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T001542Z
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+TRANSP:OPAQUE
 SUMMARY:Atlanta Hawks @ Cleveland Cavaliers
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Rocket Arena
 URL:https://inmycal.com/nba/cleveland-cavaliers/
 STATUS:CONFIRMED

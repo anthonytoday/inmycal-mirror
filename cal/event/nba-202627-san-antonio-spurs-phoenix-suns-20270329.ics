@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-san-antonio-spurs-phoenix-suns-20270329@sports.anthonytoday.
  com
-DTSTAMP:20261105T060716Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T234758Z
+DTSTART:20270330T013000Z
+DTEND:20270330T040000Z
+TRANSP:OPAQUE
 SUMMARY:Phoenix Suns @ San Antonio Spurs
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Frost Bank Center
 URL:https://inmycal.com/nba/san-antonio-spurs/
 STATUS:CONFIRMED

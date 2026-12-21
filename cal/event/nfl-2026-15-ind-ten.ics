@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-ind-ten@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261220T222945Z
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
 TRANSP:OPAQUE
-SUMMARY:Indianapolis Colts @ Tennessee Titans
+SUMMARY:Indianapolis Colts @ Tennessee Titans (14-20)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:Nissan Stadium
 URL:https://inmycal.com/nfl/tennessee-titans/

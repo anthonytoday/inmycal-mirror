@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-getafe-levante@sports.anthonytoday.com
-DTSTAMP:20261205T001618Z
+DTSTAMP:20261220T233839Z
 DTSTART:20261220T173000Z
 DTEND:20261220T192500Z
 TRANSP:OPAQUE
-SUMMARY:Getafe - Levante
+SUMMARY:Getafe - Levante (1-0)
 DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Coliseum\, Getafe
 URL:https://inmycal.com/la-liga/getafe/

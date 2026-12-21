@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue2-202627-saint-etienne-boulogne@sports.anthonytoday.com
-DTSTAMP:20261105T064214Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T222540Z
+DTSTART:20270116T190000Z
+DTEND:20270116T205500Z
+TRANSP:OPAQUE
 SUMMARY:Saint-Étienne - Boulogne
-DESCRIPTION:Ligue 2\, Matchday 17\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:Ligue 2\, Matchday 17\nhttps://inmycal.com
 LOCATION:Stade Geoffroy-Guichard
 URL:https://inmycal.com/
 STATUS:CONFIRMED

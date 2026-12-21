@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-fiorentina-bologna@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261221T052144Z
 DTSTART:20261220T113000Z
 DTEND:20261220T132500Z
 TRANSP:OPAQUE
-SUMMARY:Fiorentina - Bologna
+SUMMARY:Fiorentina - Bologna (1-3)
 DESCRIPTION:Serie A\, Matchday 16\nhttps://inmycal.com
 LOCATION:Stadio Artemio Franchi\, Florence
 URL:https://inmycal.com/serie-a/fiorentina/

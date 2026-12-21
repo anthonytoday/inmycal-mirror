@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-rayo-vallecano-malaga@sports.anthonytoday.com
-DTSTAMP:20261203T162647Z
+DTSTAMP:20261220T233839Z
 DTSTART:20261220T130000Z
 DTEND:20261220T145500Z
 TRANSP:OPAQUE
-SUMMARY:Rayo Vallecano - Málaga
+SUMMARY:Rayo Vallecano - Málaga (3-2)
 DESCRIPTION:La Liga\, Matchday 17\nhttps://inmycal.com
 LOCATION:Estadio de Vallecas\, Madrid
 URL:https://inmycal.com/la-liga/rayo-vallecano/

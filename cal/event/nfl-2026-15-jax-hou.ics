@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-jax-hou@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261220T222945Z
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
 TRANSP:OPAQUE
-SUMMARY:Jacksonville Jaguars @ Houston Texans
+SUMMARY:Jacksonville Jaguars @ Houston Texans (16-10)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:Reliant Stadium
 URL:https://inmycal.com/nfl/houston-texans/

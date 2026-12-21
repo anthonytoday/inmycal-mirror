@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-arsenal-manchester-united@sports.anthonytoday.com
-DTSTAMP:20261220T001520Z
+DTSTAMP:20261221T052049Z
 DTSTART:20261219T150000Z
 DTEND:20261219T165500Z
 TRANSP:OPAQUE
-SUMMARY:Arsenal - Manchester United
+SUMMARY:Arsenal - Manchester United (3-2)
 DESCRIPTION:Premier League\, Matchday 16\nhttps://inmycal.com
 LOCATION:Emirates Stadium\, London
 URL:https://inmycal.com/premier-league/arsenal/

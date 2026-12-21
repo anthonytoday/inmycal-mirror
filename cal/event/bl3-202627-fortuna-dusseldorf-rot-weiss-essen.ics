@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-fortuna-dusseldorf-rot-weiss-essen@sports.anthonytoday.com
-DTSTAMP:20261113T163734Z
+DTSTAMP:20261220T222032Z
 DTSTART:20261220T183000Z
 DTEND:20261220T202500Z
 TRANSP:OPAQUE
-SUMMARY:Fortuna Düsseldorf - Rot-Weiss Essen
+SUMMARY:Fortuna Düsseldorf - Rot-Weiss Essen (2-1)
 DESCRIPTION:3. Liga\, Matchday 18\nhttps://inmycal.com
 LOCATION:Merkur Spiel-Arena\, Düsseldorf
 URL:https://inmycal.com/3-liga/fortuna-dusseldorf/

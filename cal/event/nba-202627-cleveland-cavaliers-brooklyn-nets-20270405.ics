@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-cleveland-cavaliers-brooklyn-nets-20270405@sports.anthonytod
  ay.com
-DTSTAMP:20261105T054100Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T001542Z
+DTSTART:20270405T230000Z
+DTEND:20270406T013000Z
+TRANSP:OPAQUE
 SUMMARY:Brooklyn Nets @ Cleveland Cavaliers
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Rocket Arena
 URL:https://inmycal.com/nba/cleveland-cavaliers/
 STATUS:CONFIRMED

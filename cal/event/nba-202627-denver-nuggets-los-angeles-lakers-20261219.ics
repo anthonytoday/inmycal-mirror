@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-denver-nuggets-los-angeles-lakers-20261219@sports.anthonytod
  ay.com
-DTSTAMP:20261220T042658Z
-DTSTART:20261220T020000Z
-DTEND:20261220T043000Z
-TRANSP:OPAQUE
-SUMMARY:Los Angeles Lakers @ Denver Nuggets
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261220T085015Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Los Angeles Lakers @ Denver Nuggets (114-106)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Ball Arena
 URL:https://inmycal.com/nba/denver-nuggets/
 STATUS:CONFIRMED

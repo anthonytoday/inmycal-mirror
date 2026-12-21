@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-mia-gb@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261220T222945Z
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
 TRANSP:OPAQUE
-SUMMARY:Miami Dolphins @ Green Bay Packers
+SUMMARY:Miami Dolphins @ Green Bay Packers (7-28)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:Lambeau Field
 URL:https://inmycal.com/nfl/green-bay-packers/

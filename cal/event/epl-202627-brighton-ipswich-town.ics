@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-brighton-ipswich-town@sports.anthonytoday.com
-DTSTAMP:20261220T001520Z
+DTSTAMP:20261221T052049Z
 DTSTART:20261219T150000Z
 DTEND:20261219T165500Z
 TRANSP:OPAQUE
-SUMMARY:Brighton - Ipswich Town
+SUMMARY:Brighton - Ipswich Town (4-0)
 DESCRIPTION:Premier League\, Matchday 16\nhttps://inmycal.com
 LOCATION:Amex Stadium\, Brighton
 URL:https://inmycal.com/premier-league/brighton/

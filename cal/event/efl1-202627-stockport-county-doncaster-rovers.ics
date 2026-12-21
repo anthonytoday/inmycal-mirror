@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:efl1-202627-stockport-county-doncaster-rovers@sports.anthonytoday.com
-DTSTAMP:20261105T070327Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T222447Z
+DTSTART:20270119T194500Z
+DTEND:20270119T214000Z
+TRANSP:OPAQUE
 SUMMARY:Stockport County - Doncaster Rovers
-DESCRIPTION:League One\, Matchday 26\nKickoff time not announced yet.\nhttp
- s://inmycal.com
+DESCRIPTION:League One\, Matchday 26\nhttps://inmycal.com
 LOCATION:Edgeley Park
 URL:https://inmycal.com/
 STATUS:CONFIRMED

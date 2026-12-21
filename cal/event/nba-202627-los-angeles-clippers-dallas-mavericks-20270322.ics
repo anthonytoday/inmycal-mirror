@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-clippers-dallas-mavericks-20270322@sports.anthon
  ytoday.com
-DTSTAMP:20261105T060318Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T001542Z
+DTSTART:20270323T023000Z
+DTEND:20270323T050000Z
+TRANSP:OPAQUE
 SUMMARY:Dallas Mavericks @ Los Angeles Clippers
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Intuit Dome
 URL:https://inmycal.com/nba/los-angeles-clippers/
 STATUS:CONFIRMED

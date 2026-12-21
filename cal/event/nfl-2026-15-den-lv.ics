@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-den-lv@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261221T052807Z
 DTSTART:20261220T212500Z
 DTEND:20261221T004000Z
 TRANSP:OPAQUE
-SUMMARY:Denver Broncos @ Las Vegas Raiders
+SUMMARY:Denver Broncos @ Las Vegas Raiders (31-30)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:Allegiant Stadium
 URL:https://inmycal.com/nfl/las-vegas-raiders/

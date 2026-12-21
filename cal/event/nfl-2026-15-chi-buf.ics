@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-chi-buf@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261220T083537Z
 DTSTART:20261220T012000Z
 DTEND:20261220T043500Z
 TRANSP:OPAQUE
-SUMMARY:Chicago Bears @ Buffalo Bills
+SUMMARY:Chicago Bears @ Buffalo Bills (28-34)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:Highmark Stadium
 URL:https://inmycal.com/nfl/buffalo-bills/

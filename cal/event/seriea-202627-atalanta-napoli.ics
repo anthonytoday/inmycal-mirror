@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:seriea-202627-atalanta-napoli@sports.anthonytoday.com
-DTSTAMP:20261202T143700Z
+DTSTAMP:20261221T052144Z
 DTSTART:20261220T194500Z
 DTEND:20261220T214000Z
 TRANSP:OPAQUE
-SUMMARY:Atalanta - Napoli
+SUMMARY:Atalanta - Napoli (2-2)
 DESCRIPTION:Serie A\, Matchday 16\nhttps://inmycal.com
 LOCATION:Gewiss Stadium\, Bergamo
 URL:https://inmycal.com/serie-a/atalanta/

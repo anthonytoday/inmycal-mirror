@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-houston-rockets-20270207@sports.anthonytoda
  y.com
-DTSTAMP:20261105T060638Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T234758Z
+DTSTART:20270208T033000Z
+DTEND:20270208T060000Z
+TRANSP:OPAQUE
 SUMMARY:Houston Rockets @ Sacramento Kings
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/
 STATUS:CONFIRMED

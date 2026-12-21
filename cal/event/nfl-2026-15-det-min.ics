@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-15-det-min@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261221T052807Z
 DTSTART:20261221T012000Z
 DTEND:20261221T043500Z
 TRANSP:OPAQUE
-SUMMARY:Detroit Lions @ Minnesota Vikings
+SUMMARY:Detroit Lions @ Minnesota Vikings (27-24)
 DESCRIPTION:NFL\, Week 15\nhttps://inmycal.com
 LOCATION:U.S. Bank Stadium
 URL:https://inmycal.com/nfl/minnesota-vikings/
