@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-lyon-nancy@sports.anthonytoday.com
+DTSTAMP:20261222T043430Z
+DTSTART:20261220T124500Z
+DTEND:20261220T144000Z
+TRANSP:OPAQUE
+SUMMARY:Lyon - Nancy [CDF] (2-2)
+DESCRIPTION:Coupe de France\, Group C\nhttps://inmycal.com
+LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
+URL:https://inmycal.com/ligue-1/lyon/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

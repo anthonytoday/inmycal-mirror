@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-valenciennes-lille@sports.anthonytoday.com
+DTSTAMP:20261222T043430Z
+DTSTART:20261220T124500Z
+DTEND:20261220T144000Z
+TRANSP:OPAQUE
+SUMMARY:Valenciennes - Lille [CDF] (1-3)
+DESCRIPTION:Coupe de France\, Group C\nhttps://inmycal.com
+LOCATION:Stade du Hainaut\, Valenciennes
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

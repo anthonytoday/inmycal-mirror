@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-racing-club-de-france-le-havre@sports.anthonytoday.com
+DTSTAMP:20261222T043430Z
+DTSTART:20261219T160000Z
+DTEND:20261219T175500Z
+TRANSP:OPAQUE
+SUMMARY:Racing Club de France - Le Havre [CDF] (1-2)
+DESCRIPTION:Coupe de France\, Group C\nhttps://inmycal.com
+LOCATION:Stade Alphonse Le Gallo\, Colombes
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-antequera-real-sociedad@sports.anthonytoday.com
-DTSTAMP:20261219T002739Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T002615Z
+DTSTART:20270106T153000Z
+DTEND:20270106T172500Z
+TRANSP:OPAQUE
 SUMMARY:Antequera - Real Sociedad [CDR]
-DESCRIPTION:Copa del Rey\, Round of 16\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Copa del Rey\, Round of 16\nhttps://inmycal.com
 LOCATION:El Maulí\, Antequera
 URL:https://inmycal.com/
 STATUS:CONFIRMED

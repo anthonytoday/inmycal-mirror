@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-saint-pierre-de-milizac-paris-saint-germain@sports.anthonyto
+ day.com
+DTSTAMP:20261222T002650Z
+DTSTART:20261219T200000Z
+DTEND:20261219T215500Z
+TRANSP:OPAQUE
+SUMMARY:Saint-Pierre de Milizac - Paris Saint-Germain [CDF] (0-6)
+DESCRIPTION:Coupe de France\, Group B\nhttps://inmycal.com
+LOCATION:Stade Francis-Le Blé\, Brest
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

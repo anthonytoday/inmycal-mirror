@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-europa-real-madrid@sports.anthonytoday.com
-DTSTAMP:20261219T002739Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T002615Z
+DTSTART:20270106T200000Z
+DTEND:20270106T215500Z
+TRANSP:OPAQUE
 SUMMARY:Europa - Real Madrid [CDR]
-DESCRIPTION:Copa del Rey\, Round of 16\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Copa del Rey\, Round of 16\nhttps://inmycal.com
 LOCATION:Nou Sardenya\, Barcelona
 URL:https://inmycal.com/
 STATUS:CONFIRMED

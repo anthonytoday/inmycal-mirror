@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-athletic-club-deportivo-la-coruna@sports.anthonytoday.com
-DTSTAMP:20261219T002739Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T002615Z
+DTSTART:20270106T174500Z
+DTEND:20270106T194000Z
+TRANSP:OPAQUE
 SUMMARY:Athletic Club - Deportivo La Coruña [CDR]
-DESCRIPTION:Copa del Rey\, Round of 16\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Copa del Rey\, Round of 16\nhttps://inmycal.com
 LOCATION:San Mamés\, Bilbao
 URL:https://inmycal.com/la-liga/athletic-club/
 STATUS:CONFIRMED

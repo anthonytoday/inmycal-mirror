@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-paris-fc-sochaux@sports.anthonytoday.com
+DTSTAMP:20261222T043430Z
+DTSTART:20261220T124500Z
+DTEND:20261220T144000Z
+TRANSP:OPAQUE
+SUMMARY:Paris FC - Sochaux [CDF] (2-3)
+DESCRIPTION:Coupe de France\, Group C\nhttps://inmycal.com
+LOCATION:Stade Jean-Bouin\, Paris
+URL:https://inmycal.com/ligue-1/paris-fc/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

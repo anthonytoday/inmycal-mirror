@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-us-oberlauterbach-strasbourg@sports.anthonytoday.com
+DTSTAMP:20261222T043430Z
+DTSTART:20261218T184500Z
+DTEND:20261218T204000Z
+TRANSP:OPAQUE
+SUMMARY:US Oberlauterbach - Strasbourg [CDF] (0-8)
+DESCRIPTION:Coupe de France\, Group C\nhttps://inmycal.com
+LOCATION:Stade de la Meinau\, Strasbourg
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

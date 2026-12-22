@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:urc-202627-sharks-lions@sports.anthonytoday.com
-DTSTAMP:20261105T050800Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T054457Z
+DTSTART:20270102T150000Z
+DTEND:20270102T164000Z
+TRANSP:OPAQUE
 SUMMARY:Sharks - Lions
-DESCRIPTION:United Rugby Championship\, Round 9\nKickoff time not announced
-  yet.\nhttps://inmycal.com
+DESCRIPTION:United Rugby Championship\, Round 9\nhttps://inmycal.com
 LOCATION:Kings Park Stadium\, Durban
 URL:https://inmycal.com/
 STATUS:CONFIRMED

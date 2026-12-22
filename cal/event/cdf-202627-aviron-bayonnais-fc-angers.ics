@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf-202627-aviron-bayonnais-fc-angers@sports.anthonytoday.com
+DTSTAMP:20261222T002650Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214000Z
+TRANSP:OPAQUE
+SUMMARY:Aviron Bayonnais FC - Angers [CDF] (3-0)
+DESCRIPTION:Coupe de France\, Group B\nhttps://inmycal.com
+LOCATION:Stade Didier Deschamps\, Bayonne
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

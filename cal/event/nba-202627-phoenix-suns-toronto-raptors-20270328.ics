@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-phoenix-suns-toronto-raptors-20270328@sports.anthonytoday.co
  m
-DTSTAMP:20261105T060716Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T001529Z
+DTSTART:20270329T010000Z
+DTEND:20270329T033000Z
+TRANSP:OPAQUE
 SUMMARY:Toronto Raptors @ Phoenix Suns
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Mortgage Matchup Center
 URL:https://inmycal.com/nba/phoenix-suns/
 STATUS:CONFIRMED

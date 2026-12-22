@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-clippers-new-york-knicks-20270310@sports.anthony
  today.com
-DTSTAMP:20261105T060638Z
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T001529Z
+DTSTART:20270311T033000Z
+DTEND:20270311T060000Z
+TRANSP:OPAQUE
 SUMMARY:New York Knicks @ Los Angeles Clippers
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Intuit Dome
 URL:https://inmycal.com/nba/los-angeles-clippers/
 STATUS:CONFIRMED
