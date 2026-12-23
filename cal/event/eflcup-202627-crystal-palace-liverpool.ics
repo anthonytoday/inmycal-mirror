@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eflcup-202627-crystal-palace-liverpool@sports.anthonytoday.com
-DTSTAMP:20261218T001814Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T181859Z
+DTSTART:20270203T200000Z
+DTEND:20270203T215500Z
+TRANSP:OPAQUE
 SUMMARY:Crystal Palace - Liverpool [EFL]
-DESCRIPTION:EFL Cup\, Semi-finals\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:EFL Cup\, Semi-finals\nhttps://inmycal.com
 LOCATION:Selhurst Park\, Selhurst
 URL:https://inmycal.com/premier-league/crystal-palace/
 STATUS:CONFIRMED

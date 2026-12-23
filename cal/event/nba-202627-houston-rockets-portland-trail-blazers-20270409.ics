@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-houston-rockets-portland-trail-blazers-20270409@sports.antho
  nytoday.com
-DTSTAMP:20261105T060638Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T182228Z
+DTSTART:20270410T003000Z
+DTEND:20270410T030000Z
+TRANSP:OPAQUE
 SUMMARY:Portland Trail Blazers @ Houston Rockets
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Toyota Center
 URL:https://inmycal.com/nba/houston-rockets/
 STATUS:CONFIRMED

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-lakers-indiana-pacers-20261221@sports.anthonytod
  ay.com
-DTSTAMP:20261222T043850Z
-DTSTART:20261222T030000Z
-DTEND:20261222T053000Z
-TRANSP:OPAQUE
-SUMMARY:Indiana Pacers @ Los Angeles Lakers
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261222T121701Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Indiana Pacers @ Los Angeles Lakers (108-109)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Crypto.com Arena
 URL:https://inmycal.com/nba/los-angeles-lakers/
 STATUS:CONFIRMED

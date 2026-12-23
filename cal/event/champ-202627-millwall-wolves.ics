@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-millwall-wolves@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-TRANSP:TRANSPARENT
+DTSTAMP:20261222T182939Z
+DTSTART:20270101T123000Z
+DTEND:20270101T142500Z
+TRANSP:OPAQUE
 SUMMARY:Millwall - Wolves
-DESCRIPTION:Championship\, Matchday 25\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 25\nhttps://inmycal.com
 LOCATION:The Den\, London
 URL:https://inmycal.com/championship/millwall/
 STATUS:CONFIRMED
