@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-charlotte-hornets-atlanta-hawks-20270105@sports.anthonytoday
  .com
-DTSTAMP:20261105T054100Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T102608Z
+DTSTART:20270106T000000Z
+DTEND:20270106T023000Z
+TRANSP:OPAQUE
 SUMMARY:Atlanta Hawks @ Charlotte Hornets
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Spectrum Center
 URL:https://inmycal.com/nba/charlotte-hornets/
 STATUS:CONFIRMED

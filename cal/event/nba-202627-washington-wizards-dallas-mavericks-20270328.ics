@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-washington-wizards-dallas-mavericks-20270328@sports.anthonyt
+ oday.com
+DTSTAMP:20261223T122538Z
+DTSTART:20270328T220000Z
+DTEND:20270329T003000Z
+TRANSP:OPAQUE
+SUMMARY:Dallas Mavericks @ Washington Wizards
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Capital One Arena
+URL:https://inmycal.com/nba/washington-wizards/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

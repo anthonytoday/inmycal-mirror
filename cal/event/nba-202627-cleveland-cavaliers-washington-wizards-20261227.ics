@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-cleveland-cavaliers-washington-wizards-20261227@sports.antho
+ nytoday.com
+DTSTAMP:20261223T122538Z
+DTSTART:20261227T230000Z
+DTEND:20261228T013000Z
+TRANSP:OPAQUE
+SUMMARY:Washington Wizards @ Cleveland Cavaliers
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Rocket Arena
+URL:https://inmycal.com/nba/cleveland-cavaliers/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-toronto-raptors-boston-celtics-20270131@sports.anthonytoday.
+ com
+DTSTAMP:20261223T104533Z
+DTSTART:20270131T230000Z
+DTEND:20270201T013000Z
+TRANSP:OPAQUE
+SUMMARY:Boston Celtics @ Toronto Raptors
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Scotiabank Arena
+URL:https://inmycal.com/nba/toronto-raptors/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

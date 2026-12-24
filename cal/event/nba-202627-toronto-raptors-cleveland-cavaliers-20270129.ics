@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-toronto-raptors-cleveland-cavaliers-20270129@sports.anthonyt
+ oday.com
+DTSTAMP:20261223T122538Z
+DTSTART:20270130T000000Z
+DTEND:20270130T023000Z
+TRANSP:OPAQUE
+SUMMARY:Cleveland Cavaliers @ Toronto Raptors
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Scotiabank Arena
+URL:https://inmycal.com/nba/toronto-raptors/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

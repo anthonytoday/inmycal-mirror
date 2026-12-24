@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-denver-nuggets-charlotte-hornets-20270116@sports.anthonytoda
+ y.com
+DTSTAMP:20261223T122538Z
+DTSTART:20270117T020000Z
+DTEND:20270117T043000Z
+TRANSP:OPAQUE
+SUMMARY:Charlotte Hornets @ Denver Nuggets
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Ball Arena
+URL:https://inmycal.com/nba/denver-nuggets/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

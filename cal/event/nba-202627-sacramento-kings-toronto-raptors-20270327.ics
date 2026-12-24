@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-sacramento-kings-toronto-raptors-20270327@sports.anthonytoda
+ y.com
+DTSTAMP:20261224T001804Z
+DTSTART:20270328T020000Z
+DTEND:20270328T043000Z
+TRANSP:OPAQUE
+SUMMARY:Toronto Raptors @ Sacramento Kings
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Golden 1 Center
+URL:https://inmycal.com/nba/sacramento-kings/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

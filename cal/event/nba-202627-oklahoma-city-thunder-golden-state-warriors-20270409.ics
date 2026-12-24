@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-oklahoma-city-thunder-golden-state-warriors-20270409@sports.
+ anthonytoday.com
+DTSTAMP:20261223T122538Z
+DTSTART:20270410T000000Z
+DTEND:20270410T023000Z
+TRANSP:OPAQUE
+SUMMARY:Golden State Warriors @ Oklahoma City Thunder
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Paycom Center
+URL:https://inmycal.com/nba/oklahoma-city-thunder/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

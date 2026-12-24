@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-washington-wizards-brooklyn-nets-20270212@sports.anthonytoda
+ y.com
+DTSTAMP:20261224T001804Z
+DTSTART:20270213T000000Z
+DTEND:20270213T023000Z
+TRANSP:OPAQUE
+SUMMARY:Brooklyn Nets @ Washington Wizards
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Capital One Arena
+URL:https://inmycal.com/nba/washington-wizards/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

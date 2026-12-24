@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-oklahoma-city-thunder-detroit-pistons-20261222@sports.anthon
  ytoday.com
-DTSTAMP:20261106T013708Z
-DTSTART:20261223T010000Z
-DTEND:20261223T033000Z
-TRANSP:OPAQUE
-SUMMARY:Detroit Pistons @ Oklahoma City Thunder
-DESCRIPTION:NBA\nhttps://inmycal.com
+DTSTAMP:20261223T122538Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Detroit Pistons @ Oklahoma City Thunder (127-117)
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
 LOCATION:Paycom Center
 URL:https://inmycal.com/nba/oklahoma-city-thunder/
 STATUS:CONFIRMED

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-atlanta-hawks-los-angeles-clippers-20270331@sports.anthonyto
+ day.com
+DTSTAMP:20261223T104533Z
+DTSTART:20270331T230000Z
+DTEND:20270401T013000Z
+TRANSP:OPAQUE
+SUMMARY:Los Angeles Clippers @ Atlanta Hawks
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:State Farm Arena
+URL:https://inmycal.com/nba/atlanta-hawks/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

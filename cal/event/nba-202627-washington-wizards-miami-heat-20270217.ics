@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-washington-wizards-miami-heat-20270217@sports.anthonytoday.c
+ om
+DTSTAMP:20261223T122706Z
+DTSTART:20270218T000000Z
+DTEND:20270218T023000Z
+TRANSP:OPAQUE
+SUMMARY:Miami Heat @ Washington Wizards
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Capital One Arena
+URL:https://inmycal.com/nba/washington-wizards/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

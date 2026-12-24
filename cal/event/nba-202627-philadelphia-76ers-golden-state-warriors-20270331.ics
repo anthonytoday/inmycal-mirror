@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-philadelphia-76ers-golden-state-warriors-20270331@sports.ant
+ honytoday.com
+DTSTAMP:20261224T001754Z
+DTSTART:20270331T230000Z
+DTEND:20270401T013000Z
+TRANSP:OPAQUE
+SUMMARY:Golden State Warriors @ Philadelphia 76ers
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Xfinity Mobile Arena
+URL:https://inmycal.com/nba/philadelphia-76ers/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

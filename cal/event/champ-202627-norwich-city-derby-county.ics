@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-norwich-city-derby-county@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T102314Z
+DTSTART:20270126T194500Z
+DTEND:20270126T214000Z
+TRANSP:OPAQUE
 SUMMARY:Norwich City - Derby County
-DESCRIPTION:Championship\, Matchday 28\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 28\nhttps://inmycal.com
 LOCATION:Carrow Road\, Norwich
 URL:https://inmycal.com/championship/norwich-city/
 STATUS:CONFIRMED

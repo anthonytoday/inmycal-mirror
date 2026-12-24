@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdr-202627-sporting-gijon-barcelona@sports.anthonytoday.com
-DTSTAMP:20261222T002615Z
+DTSTAMP:20261223T122409Z
 DTSTART:20270107T200000Z
 DTEND:20270107T215500Z
 TRANSP:OPAQUE
 SUMMARY:Sporting Gijón - Barcelona [CDR]
 DESCRIPTION:Copa del Rey\, Round of 16\nhttps://inmycal.com
-LOCATION:El Molinón – Enrique Castro "Quini"\, Gijón
+LOCATION:El Molinón\, Gijón
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT

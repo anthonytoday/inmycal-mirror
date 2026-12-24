@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-new-york-knicks-atlanta-hawks-20270128@sports.anthonytoday.c
+ om
+DTSTAMP:20261223T104533Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:Atlanta Hawks @ New York Knicks
+DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+LOCATION:Madison Square Garden
+URL:https://inmycal.com/nba/new-york-knicks/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

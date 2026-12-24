@@ -5,13 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:boxing-2646698@sports.anthonytoday.com
-DTSTAMP:20261209T122924Z
-DTSTART:20261224T130000Z
-DTEND:20261224T170000Z
+DTSTAMP:20261223T134634Z
+DTSTART:20261224T190000Z
+DTEND:20261224T230000Z
 TRANSP:OPAQUE
 SUMMARY:Jake Paul vs Cédric Doumbé
-DESCRIPTION:Boxing\nStart: main card (TheSportsDB). The end time is an esti
- mate.\nhttps://inmycal.com
+DESCRIPTION:Boxing\nMain card.\n\nHarvey vs Morgan\nThibeault vs Watpool\nO
+ vereem vs Zimmerman\nCameron vs Mayer\nPaul vs Doumbé\n\nThe start time i
+ s from the promoter's running order\; the end time is an estimate.\nhttps:
+ //inmycal.com
 LOCATION:Dubai\, UAE
 URL:https://inmycal.com/
 STATUS:CONFIRMED

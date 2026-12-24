@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-charlotte-hornets-brooklyn-nets-20270409@sports.anthonytoday
  .com
-DTSTAMP:20261105T054100Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T102608Z
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+TRANSP:OPAQUE
 SUMMARY:Brooklyn Nets @ Charlotte Hornets
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Spectrum Center
 URL:https://inmycal.com/nba/charlotte-hornets/
 STATUS:CONFIRMED

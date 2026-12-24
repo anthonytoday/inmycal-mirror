@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-charlotte-hornets-toronto-raptors-20270217@sports.anthonytod
+ ay.com
+DTSTAMP:20261223T122726Z
+DTSTART:20270218T000000Z
+DTEND:20270218T023000Z
+TRANSP:OPAQUE
+SUMMARY:Toronto Raptors @ Charlotte Hornets
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Spectrum Center
+URL:https://inmycal.com/nba/charlotte-hornets/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

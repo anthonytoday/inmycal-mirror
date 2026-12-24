@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-portsmouth-lincoln-city@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T104232Z
+DTSTART:20270303T194500Z
+DTEND:20270303T214000Z
+TRANSP:OPAQUE
 SUMMARY:Portsmouth - Lincoln City
-DESCRIPTION:Championship\, Matchday 35\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 35\nhttps://inmycal.com
 LOCATION:Fratton Park\, Portsmouth
 URL:https://inmycal.com/championship/portsmouth/
 STATUS:CONFIRMED

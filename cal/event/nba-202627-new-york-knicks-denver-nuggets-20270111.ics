@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-new-york-knicks-denver-nuggets-20270111@sports.anthonytoday.
+ com
+DTSTAMP:20261223T122538Z
+DTSTART:20270112T000000Z
+DTEND:20270112T023000Z
+TRANSP:OPAQUE
+SUMMARY:Denver Nuggets @ New York Knicks
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Madison Square Garden
+URL:https://inmycal.com/nba/new-york-knicks/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-blackburn-rovers-portsmouth@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T104232Z
+DTSTART:20270220T150000Z
+DTEND:20270220T165500Z
+TRANSP:OPAQUE
 SUMMARY:Blackburn Rovers - Portsmouth
-DESCRIPTION:Championship\, Matchday 33\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 33\nhttps://inmycal.com
 LOCATION:Ewood Park\, Blackburn
 URL:https://inmycal.com/championship/blackburn-rovers/
 STATUS:CONFIRMED

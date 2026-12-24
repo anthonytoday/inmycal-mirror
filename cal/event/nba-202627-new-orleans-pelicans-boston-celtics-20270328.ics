@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nba-202627-new-orleans-pelicans-boston-celtics-20270328@sports.anthonyt
+ oday.com
+DTSTAMP:20261223T104533Z
+DTSTART:20270328T230000Z
+DTEND:20270329T013000Z
+TRANSP:OPAQUE
+SUMMARY:Boston Celtics @ New Orleans Pelicans
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Smoothie King Center
+URL:https://inmycal.com/nba/new-orleans-pelicans/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

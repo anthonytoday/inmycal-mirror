@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-derby-county-portsmouth@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T122246Z
+DTSTART:20270420T184500Z
+DTEND:20270420T204000Z
+TRANSP:OPAQUE
 SUMMARY:Derby County - Portsmouth
-DESCRIPTION:Championship\, Matchday 44\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 44\nhttps://inmycal.com
 LOCATION:Pride Park\, Derby
 URL:https://inmycal.com/championship/derby-county/
 STATUS:CONFIRMED

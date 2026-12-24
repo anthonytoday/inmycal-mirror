@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-wrexham-norwich-city@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T104232Z
+DTSTART:20270316T194500Z
+DTEND:20270316T214000Z
+TRANSP:OPAQUE
 SUMMARY:Wrexham - Norwich City
-DESCRIPTION:Championship\, Matchday 38\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 38\nhttps://inmycal.com
 LOCATION:Racecourse Ground\, Wrexham
 URL:https://inmycal.com/championship/wrexham/
 STATUS:CONFIRMED

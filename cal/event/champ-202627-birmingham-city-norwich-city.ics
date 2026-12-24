@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-birmingham-city-norwich-city@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T104232Z
+DTSTART:20270407T190000Z
+DTEND:20270407T205500Z
+TRANSP:OPAQUE
 SUMMARY:Birmingham City - Norwich City
-DESCRIPTION:Championship\, Matchday 41\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 41\nhttps://inmycal.com
 LOCATION:St Andrew's\, Birmingham
 URL:https://inmycal.com/championship/birmingham-city/
 STATUS:CONFIRMED

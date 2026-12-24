@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-portland-trail-blazers-utah-jazz-20270402@sports.anthonytoda
  y.com
-DTSTAMP:20261105T060722Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
-TRANSP:TRANSPARENT
+DTSTAMP:20261223T122718Z
+DTSTART:20270403T020000Z
+DTEND:20270403T043000Z
+TRANSP:OPAQUE
 SUMMARY:Utah Jazz @ Portland Trail Blazers
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Moda Center
 URL:https://inmycal.com/nba/portland-trail-blazers/
 STATUS:CONFIRMED
