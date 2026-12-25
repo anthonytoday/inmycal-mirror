@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-phoenix-suns-indiana-pacers-20261223@sports.anthonytoday.com
-DTSTAMP:20261224T021905Z
+DTSTAMP:20261224T121851Z
 DTSTART:20261224T020000Z
 DTEND:20261224T043000Z
 TRANSP:OPAQUE
-SUMMARY:Indiana Pacers @ Phoenix Suns
+SUMMARY:Indiana Pacers @ Phoenix Suns (111-82)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Mortgage Matchup Center
 URL:https://inmycal.com/nba/phoenix-suns/

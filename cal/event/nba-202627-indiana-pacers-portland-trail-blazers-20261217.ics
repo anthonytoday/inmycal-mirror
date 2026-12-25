@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-indiana-pacers-portland-trail-blazers-20261217@sports.anthon
  ytoday.com
-DTSTAMP:20261218T121948Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T001510Z
+DTSTART:20261218T000000Z
+DTEND:20261218T023000Z
+TRANSP:OPAQUE
 SUMMARY:Portland Trail Blazers @ Indiana Pacers (108-100)
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Gainbridge Fieldhouse
 URL:https://inmycal.com/nba/indiana-pacers/
 STATUS:CONFIRMED

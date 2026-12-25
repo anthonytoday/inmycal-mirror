@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-toronto-raptors-houston-rockets-20261220@sports.anthonytoday
  .com
-DTSTAMP:20261223T122655Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T001510Z
+DTSTART:20261220T203000Z
+DTEND:20261220T230000Z
+TRANSP:OPAQUE
 SUMMARY:Houston Rockets @ Toronto Raptors (106-108)
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Scotiabank Arena
 URL:https://inmycal.com/nba/toronto-raptors/
 STATUS:CONFIRMED

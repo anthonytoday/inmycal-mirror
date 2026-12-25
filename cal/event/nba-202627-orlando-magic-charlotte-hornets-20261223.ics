@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-orlando-magic-charlotte-hornets-20261223@sports.anthonytoday
  .com
-DTSTAMP:20261224T003021Z
+DTSTAMP:20261224T121509Z
 DTSTART:20261224T000000Z
 DTEND:20261224T023000Z
 TRANSP:OPAQUE
-SUMMARY:Charlotte Hornets @ Orlando Magic
+SUMMARY:Charlotte Hornets @ Orlando Magic (129-114)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Kia Center
 URL:https://inmycal.com/nba/orlando-magic/

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-washington-wizards-cleveland-cavaliers-20261223@sports.antho
  nytoday.com
-DTSTAMP:20261224T003021Z
+DTSTAMP:20261224T121838Z
 DTSTART:20261224T000000Z
 DTEND:20261224T023000Z
 TRANSP:OPAQUE
-SUMMARY:Cleveland Cavaliers @ Washington Wizards
+SUMMARY:Cleveland Cavaliers @ Washington Wizards (125-112)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Capital One Arena
 URL:https://inmycal.com/nba/washington-wizards/

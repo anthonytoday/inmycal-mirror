@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-lakers-sacramento-kings-20270122@sports.anthonyt
  oday.com
-DTSTAMP:20261223T122655Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T001510Z
+DTSTART:20270123T030000Z
+DTEND:20270123T053000Z
+TRANSP:OPAQUE
 SUMMARY:Sacramento Kings @ Los Angeles Lakers
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Crypto.com Arena
 URL:https://inmycal.com/nba/los-angeles-lakers/
 STATUS:CONFIRMED

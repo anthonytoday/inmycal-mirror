@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-denver-nuggets-20270329@sports.anthonytoday
  .com
-DTSTAMP:20261223T122538Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T001815Z
+DTSTART:20270330T020000Z
+DTEND:20270330T043000Z
+TRANSP:OPAQUE
 SUMMARY:Denver Nuggets @ Sacramento Kings
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/
 STATUS:CONFIRMED

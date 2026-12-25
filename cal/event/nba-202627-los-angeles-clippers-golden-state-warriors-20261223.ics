@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-clippers-golden-state-warriors-20261223@sports.a
  nthonytoday.com
-DTSTAMP:20261224T063231Z
+DTSTAMP:20261224T121838Z
 DTSTART:20261224T033000Z
 DTEND:20261224T060000Z
 TRANSP:OPAQUE
-SUMMARY:Golden State Warriors @ Los Angeles Clippers
+SUMMARY:Golden State Warriors @ Los Angeles Clippers (109-114)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Intuit Dome
 URL:https://inmycal.com/nba/los-angeles-clippers/

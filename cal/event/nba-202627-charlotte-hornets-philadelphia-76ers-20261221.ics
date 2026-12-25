@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-charlotte-hornets-philadelphia-76ers-20261221@sports.anthony
  today.com
-DTSTAMP:20261224T064504Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T002903Z
+DTSTART:20261222T000000Z
+DTEND:20261222T023000Z
+TRANSP:OPAQUE
 SUMMARY:Philadelphia 76ers @ Charlotte Hornets (96-107)
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
-LOCATION:Spectrum Center
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:Spectrum Center\, Charlotte
 URL:https://inmycal.com/nba/charlotte-hornets/
 STATUS:CONFIRMED
 END:VEVENT

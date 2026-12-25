@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-dallas-mavericks-new-orleans-pelicans-20270326@sports.anthon
  ytoday.com
-DTSTAMP:20261224T063140Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T052751Z
+DTSTART:20270327T000000Z
+DTEND:20270327T023000Z
+TRANSP:OPAQUE
 SUMMARY:New Orleans Pelicans @ Dallas Mavericks
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
-LOCATION:American Airlines Center
+DESCRIPTION:NBA\nhttps://inmycal.com
+LOCATION:American Airlines Center\, Dallas
 URL:https://inmycal.com/nba/dallas-mavericks/
 STATUS:CONFIRMED
 END:VEVENT

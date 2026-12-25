@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-new-orleans-pelicans-sacramento-kings-20261218@sports.anthon
  ytoday.com
-DTSTAMP:20261223T122706Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T001732Z
+DTSTART:20261219T010000Z
+DTEND:20261219T033000Z
+TRANSP:OPAQUE
 SUMMARY:Sacramento Kings @ New Orleans Pelicans (123-112)
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Smoothie King Center
 URL:https://inmycal.com/nba/new-orleans-pelicans/
 STATUS:CONFIRMED

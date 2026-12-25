@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-dallas-mavericks-20261223@sports.anthonytod
  ay.com
-DTSTAMP:20261224T063231Z
+DTSTAMP:20261224T121838Z
 DTSTART:20261224T030000Z
 DTEND:20261224T053000Z
 TRANSP:OPAQUE
-SUMMARY:Dallas Mavericks @ Sacramento Kings
+SUMMARY:Dallas Mavericks @ Sacramento Kings (117-111)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-new-orleans-pelicans-oklahoma-city-thunder-20261223@sports.a
  nthonytoday.com
-DTSTAMP:20261224T021905Z
+DTSTAMP:20261224T121901Z
 DTSTART:20261224T010000Z
 DTEND:20261224T033000Z
 TRANSP:OPAQUE
-SUMMARY:Oklahoma City Thunder @ New Orleans Pelicans
+SUMMARY:Oklahoma City Thunder @ New Orleans Pelicans (108-98)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Smoothie King Center
 URL:https://inmycal.com/nba/new-orleans-pelicans/

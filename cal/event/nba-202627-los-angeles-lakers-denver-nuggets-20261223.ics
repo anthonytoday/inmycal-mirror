@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-lakers-denver-nuggets-20261223@sports.anthonytod
  ay.com
-DTSTAMP:20261224T063231Z
+DTSTAMP:20261224T121838Z
 DTSTART:20261224T030000Z
 DTEND:20261224T053000Z
 TRANSP:OPAQUE
-SUMMARY:Denver Nuggets @ Los Angeles Lakers
+SUMMARY:Denver Nuggets @ Los Angeles Lakers (132-110)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Crypto.com Arena
 URL:https://inmycal.com/nba/los-angeles-lakers/

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-toronto-raptors-san-antonio-spurs-20261216@sports.anthonytod
  ay.com
-DTSTAMP:20261223T122726Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T001815Z
+DTSTART:20261217T003000Z
+DTEND:20261217T030000Z
+TRANSP:OPAQUE
 SUMMARY:San Antonio Spurs @ Toronto Raptors (106-93)
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Scotiabank Arena
 URL:https://inmycal.com/nba/toronto-raptors/
 STATUS:CONFIRMED

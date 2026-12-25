@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-toronto-raptors-golden-state-warriors-20261218@sports.anthon
  ytoday.com
-DTSTAMP:20261219T121503Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
+DTSTAMP:20261225T001815Z
+DTSTART:20261219T000000Z
+DTEND:20261219T023000Z
+TRANSP:OPAQUE
 SUMMARY:Golden State Warriors @ Toronto Raptors (112-115)
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Scotiabank Arena
 URL:https://inmycal.com/nba/toronto-raptors/
 STATUS:CONFIRMED

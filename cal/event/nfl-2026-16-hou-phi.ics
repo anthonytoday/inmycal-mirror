@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-hou-phi@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261225T052754Z
 DTSTART:20261225T011500Z
 DTEND:20261225T043000Z
 TRANSP:OPAQUE
-SUMMARY:Houston Texans @ Philadelphia Eagles
+SUMMARY:Houston Texans @ Philadelphia Eagles (17-13)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:Lincoln Financial Field
 URL:https://inmycal.com/nfl/philadelphia-eagles/

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-memphis-grizzlies-toronto-raptors-20261223@sports.anthonytod
  ay.com
-DTSTAMP:20261224T021905Z
+DTSTAMP:20261224T121851Z
 DTSTART:20261224T010000Z
 DTEND:20261224T033000Z
 TRANSP:OPAQUE
-SUMMARY:Toronto Raptors @ Memphis Grizzlies
+SUMMARY:Toronto Raptors @ Memphis Grizzlies (104-141)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:FedExForum
 URL:https://inmycal.com/nba/memphis-grizzlies/
