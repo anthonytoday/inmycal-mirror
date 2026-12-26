@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-buf-den@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261226T034937Z
 DTSTART:20261225T213000Z
 DTEND:20261226T004500Z
 TRANSP:OPAQUE
-SUMMARY:Buffalo Bills @ Denver Broncos
+SUMMARY:Buffalo Bills @ Denver Broncos (24-20)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:Empower Field at Mile High
 URL:https://inmycal.com/nfl/denver-broncos/

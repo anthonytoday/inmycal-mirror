@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-new-york-knicks-san-antonio-spurs-20261225@sports.anthonytod
  ay.com
-DTSTAMP:20261106T013708Z
+DTSTAMP:20261226T001836Z
 DTSTART:20261225T170000Z
 DTEND:20261225T193000Z
 TRANSP:OPAQUE
-SUMMARY:San Antonio Spurs @ New York Knicks
+SUMMARY:San Antonio Spurs @ New York Knicks (93-91)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Madison Square Garden
 URL:https://inmycal.com/nba/new-york-knicks/

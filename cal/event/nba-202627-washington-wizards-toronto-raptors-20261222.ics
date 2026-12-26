@@ -6,12 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-washington-wizards-toronto-raptors-20261222@sports.anthonyto
  day.com
-DTSTAMP:20261223T090053Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-TRANSP:TRANSPARENT
+DTSTAMP:20261226T001915Z
+DTSTART:20261223T000000Z
+DTEND:20261223T023000Z
+TRANSP:OPAQUE
 SUMMARY:Toronto Raptors @ Washington Wizards (102-109)
-DESCRIPTION:NBA\nStart time not announced yet.\nhttps://inmycal.com
+DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Capital One Arena
 URL:https://inmycal.com/nba/washington-wizards/
 STATUS:CONFIRMED
