@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-newcastle-united-manchester-city@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261227T001531Z
 DTSTART:20261226T200000Z
 DTEND:20261226T215500Z
 TRANSP:OPAQUE
-SUMMARY:Newcastle United - Manchester City
+SUMMARY:Newcastle United - Manchester City (1-2)
 DESCRIPTION:Premier League\, Matchday 17\nhttps://inmycal.com
 LOCATION:St James' Park\, Newcastle
 URL:https://inmycal.com/premier-league/newcastle-united/

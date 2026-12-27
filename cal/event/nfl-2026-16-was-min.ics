@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-was-min@sports.anthonytoday.com
-DTSTAMP:20261215T001951Z
+DTSTAMP:20261227T043730Z
 DTSTART:20261227T010000Z
 DTEND:20261227T041500Z
 TRANSP:OPAQUE
-SUMMARY:Washington Commanders @ Minnesota Vikings
+SUMMARY:Washington Commanders @ Minnesota Vikings (17-10)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:U.S. Bank Stadium
 URL:https://inmycal.com/nfl/minnesota-vikings/

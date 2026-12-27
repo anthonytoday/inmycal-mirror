@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-la-sea@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261226T121419Z
 DTSTART:20261226T011500Z
 DTEND:20261226T043000Z
 TRANSP:OPAQUE
-SUMMARY:Los Angeles Rams @ Seattle Seahawks
+SUMMARY:Los Angeles Rams @ Seattle Seahawks (13-20)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:Lumen Field
 URL:https://inmycal.com/nfl/seattle-seahawks/

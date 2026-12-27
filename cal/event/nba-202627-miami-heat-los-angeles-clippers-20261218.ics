@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-miami-heat-los-angeles-clippers-20261218@sports.anthonytoday
  .com
-DTSTAMP:20261226T040549Z
+DTSTAMP:20261227T053047Z
 DTSTART:20261219T010000Z
 DTEND:20261219T033000Z
 TRANSP:OPAQUE
-SUMMARY:Los Angeles Clippers @ Miami Heat (107-119)
+SUMMARY:Los Angeles Clippers @ Miami Heat (106-117)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Kaseya Center
 URL:https://inmycal.com/nba/miami-heat/

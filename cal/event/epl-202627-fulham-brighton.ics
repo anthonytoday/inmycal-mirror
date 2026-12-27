@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-fulham-brighton@sports.anthonytoday.com
-DTSTAMP:20261114T002208Z
+DTSTAMP:20261227T001531Z
 DTSTART:20261226T150000Z
 DTEND:20261226T165500Z
 TRANSP:OPAQUE
-SUMMARY:Fulham - Brighton
+SUMMARY:Fulham - Brighton (0-4)
 DESCRIPTION:Premier League\, Matchday 17\nhttps://inmycal.com
 LOCATION:Craven Cottage\, London
 URL:https://inmycal.com/premier-league/fulham/

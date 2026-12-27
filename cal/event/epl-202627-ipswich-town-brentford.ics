@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-ipswich-town-brentford@sports.anthonytoday.com
-DTSTAMP:20261114T002208Z
+DTSTAMP:20261227T001531Z
 DTSTART:20261226T150000Z
 DTEND:20261226T165500Z
 TRANSP:OPAQUE
-SUMMARY:Ipswich Town - Brentford
+SUMMARY:Ipswich Town - Brentford (0-0)
 DESCRIPTION:Premier League\, Matchday 17\nhttps://inmycal.com
 LOCATION:Portman Road\, Ipswich
 URL:https://inmycal.com/premier-league/ipswich-town/

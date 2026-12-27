@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-charlton-athletic-southampton@sports.anthonytoday.com
-DTSTAMP:20261114T002317Z
+DTSTAMP:20261227T001550Z
 DTSTART:20261226T150000Z
 DTEND:20261226T165500Z
 TRANSP:OPAQUE
-SUMMARY:Charlton Athletic - Southampton
+SUMMARY:Charlton Athletic - Southampton (2-1)
 DESCRIPTION:Championship\, Matchday 23\nhttps://inmycal.com
 LOCATION:The Valley\, London
 URL:https://inmycal.com/championship/charlton-athletic/

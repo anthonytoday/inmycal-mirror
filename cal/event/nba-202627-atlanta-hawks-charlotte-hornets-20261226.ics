@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-atlanta-hawks-charlotte-hornets-20261226@sports.anthonytoday
  .com
-DTSTAMP:20261223T102608Z
+DTSTAMP:20261227T003355Z
 DTSTART:20261226T203000Z
 DTEND:20261226T230000Z
 TRANSP:OPAQUE
-SUMMARY:Charlotte Hornets @ Atlanta Hawks
+SUMMARY:Charlotte Hornets @ Atlanta Hawks (111-107)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:State Farm Arena
 URL:https://inmycal.com/nba/atlanta-hawks/

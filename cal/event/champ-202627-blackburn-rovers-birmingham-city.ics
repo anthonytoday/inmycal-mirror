@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-blackburn-rovers-birmingham-city@sports.anthonytoday.com
-DTSTAMP:20261114T002317Z
+DTSTAMP:20261227T001550Z
 DTSTART:20261226T150000Z
 DTEND:20261226T165500Z
 TRANSP:OPAQUE
-SUMMARY:Blackburn Rovers - Birmingham City
+SUMMARY:Blackburn Rovers - Birmingham City (0-2)
 DESCRIPTION:Championship\, Matchday 23\nhttps://inmycal.com
 LOCATION:Ewood Park\, Blackburn
 URL:https://inmycal.com/championship/blackburn-rovers/

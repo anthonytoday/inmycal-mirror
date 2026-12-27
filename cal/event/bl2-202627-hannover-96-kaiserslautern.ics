@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl2-202627-hannover-96-kaiserslautern@sports.anthonytoday.com
-DTSTAMP:20261220T171733Z
+DTSTAMP:20261226T120626Z
 DTSTART:20261220T123000Z
 DTEND:20261220T142500Z
 TRANSP:OPAQUE
 SUMMARY:Hannover 96 - Kaiserslautern (3-1)
 DESCRIPTION:2. Bundesliga\, Matchday 16\nhttps://inmycal.com
-LOCATION:Heinz von Heiden Arena\, Hanover
+LOCATION:Heinz-von-Heiden-Arena\, Hannover
 URL:https://inmycal.com/2-bundesliga/hannover-96/
 STATUS:CONFIRMED
 END:VEVENT

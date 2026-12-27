@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-minnesota-timberwolves-oklahoma-city-thunder-20261225@sports
  .anthonytoday.com
-DTSTAMP:20261226T034949Z
+DTSTAMP:20261226T121411Z
 DTSTART:20261226T010000Z
 DTEND:20261226T033000Z
 TRANSP:OPAQUE
-SUMMARY:Oklahoma City Thunder @ Minnesota Timberwolves
+SUMMARY:Oklahoma City Thunder @ Minnesota Timberwolves (114-107)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Target Center
 URL:https://inmycal.com/nba/minnesota-timberwolves/

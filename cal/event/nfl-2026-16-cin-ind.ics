@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-cin-ind@sports.anthonytoday.com
-DTSTAMP:20261215T001951Z
+DTSTAMP:20261227T043730Z
 DTSTART:20261226T213000Z
 DTEND:20261227T004500Z
 TRANSP:OPAQUE
-SUMMARY:Cincinnati Bengals @ Indianapolis Colts
+SUMMARY:Cincinnati Bengals @ Indianapolis Colts (41-23)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:Lucas Oil Stadium
 URL:https://inmycal.com/nfl/indianapolis-colts/

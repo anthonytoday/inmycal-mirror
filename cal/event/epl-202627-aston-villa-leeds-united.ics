@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-aston-villa-leeds-united@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261227T001531Z
 DTSTART:20261226T123000Z
 DTEND:20261226T142500Z
 TRANSP:OPAQUE
-SUMMARY:Aston Villa - Leeds United
+SUMMARY:Aston Villa - Leeds United (2-0)
 DESCRIPTION:Premier League\, Matchday 17\nhttps://inmycal.com
 LOCATION:Villa Park\, Birmingham
 URL:https://inmycal.com/premier-league/aston-villa/

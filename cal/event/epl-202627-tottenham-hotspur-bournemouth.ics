@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-tottenham-hotspur-bournemouth@sports.anthonytoday.com
-DTSTAMP:20261114T002208Z
+DTSTAMP:20261227T001531Z
 DTSTART:20261226T150000Z
 DTEND:20261226T165500Z
 TRANSP:OPAQUE
-SUMMARY:Tottenham Hotspur - Bournemouth
+SUMMARY:Tottenham Hotspur - Bournemouth (1-0)
 DESCRIPTION:Premier League\, Matchday 17\nhttps://inmycal.com
 LOCATION:Tottenham Hotspur Stadium\, London
 URL:https://inmycal.com/premier-league/tottenham-hotspur/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-hull-city-liverpool@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261227T001531Z
 DTSTART:20261226T173000Z
 DTEND:20261226T192500Z
 TRANSP:OPAQUE
-SUMMARY:Hull City - Liverpool
+SUMMARY:Hull City - Liverpool (1-1)
 DESCRIPTION:Premier League\, Matchday 17\nhttps://inmycal.com
 LOCATION:MKM Stadium\, Hull
 URL:https://inmycal.com/premier-league/hull-city/

@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bl3-202627-stuttgart-ii-saarbrucken@sports.anthonytoday.com
-DTSTAMP:20261220T171810Z
+DTSTAMP:20261226T120644Z
 DTSTART:20261220T123000Z
 DTEND:20261220T142500Z
 TRANSP:OPAQUE
 SUMMARY:Stuttgart II - Saarbrücken (0-2)
 DESCRIPTION:3. Liga\, Matchday 18\nhttps://inmycal.com
-LOCATION:Gazi-Stadion auf der Waldau\, Stuttgart
+LOCATION:WIRmachenDRUCK Arena\, Aspach-Großaspach
 URL:https://inmycal.com/3-liga/stuttgart-ii/
 STATUS:CONFIRMED
 END:VEVENT
