@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-jax-dal@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261228T051737Z
 DTSTART:20261228T012000Z
 DTEND:20261228T043500Z
 TRANSP:OPAQUE
-SUMMARY:Jacksonville Jaguars @ Dallas Cowboys
+SUMMARY:Jacksonville Jaguars @ Dallas Cowboys (30-24)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:AT&T Stadium
 URL:https://inmycal.com/nfl/dallas-cowboys/

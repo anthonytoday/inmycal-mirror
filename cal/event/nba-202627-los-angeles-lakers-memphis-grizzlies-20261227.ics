@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-lakers-memphis-grizzlies-20261227@sports.anthony
  today.com
-DTSTAMP:20261106T041036Z
+DTSTAMP:20261228T051714Z
 DTSTART:20261228T020000Z
 DTEND:20261228T043000Z
 TRANSP:OPAQUE
-SUMMARY:Memphis Grizzlies @ Los Angeles Lakers
+SUMMARY:Memphis Grizzlies @ Los Angeles Lakers (98-110)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Crypto.com Arena
 URL:https://inmycal.com/nba/los-angeles-lakers/

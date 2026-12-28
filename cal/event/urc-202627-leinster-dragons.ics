@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:urc-202627-leinster-dragons@sports.anthonytoday.com
-DTSTAMP:20261105T050800Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20261228T002948Z
+DTSTART:20270123T173000Z
+DTEND:20270123T191000Z
+TRANSP:OPAQUE
 SUMMARY:Leinster - Dragons
-DESCRIPTION:United Rugby Championship\, Round 10\nKickoff time not announce
- d yet.\nhttps://inmycal.com
+DESCRIPTION:United Rugby Championship\, Round 10\nhttps://inmycal.com
 LOCATION:RDS Arena\, Dublin
 URL:https://inmycal.com/
 STATUS:CONFIRMED

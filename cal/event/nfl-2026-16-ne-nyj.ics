@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-ne-nyj@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261228T002041Z
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
 TRANSP:OPAQUE
-SUMMARY:New England Patriots @ New York Jets
+SUMMARY:New England Patriots @ New York Jets (0-34)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:MetLife Stadium
 URL:https://inmycal.com/nfl/new-york-jets/

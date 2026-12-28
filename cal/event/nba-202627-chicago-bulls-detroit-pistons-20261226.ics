@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-chicago-bulls-detroit-pistons-20261226@sports.anthonytoday.c
  om
-DTSTAMP:20261227T044946Z
+DTSTAMP:20261227T123222Z
 DTSTART:20261227T010000Z
 DTEND:20261227T033000Z
 TRANSP:OPAQUE
-SUMMARY:Detroit Pistons @ Chicago Bulls
+SUMMARY:Detroit Pistons @ Chicago Bulls (115-106)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:United Center
 URL:https://inmycal.com/nba/chicago-bulls/

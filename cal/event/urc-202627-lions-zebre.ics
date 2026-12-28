@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:urc-202627-lions-zebre@sports.anthonytoday.com
-DTSTAMP:20261105T050800Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20261228T002948Z
+DTSTART:20270123T124500Z
+DTEND:20270123T142500Z
+TRANSP:OPAQUE
 SUMMARY:Lions - Zebre
-DESCRIPTION:United Rugby Championship\, Round 10\nKickoff time not announce
- d yet.\nhttps://inmycal.com
+DESCRIPTION:United Rugby Championship\, Round 10\nhttps://inmycal.com
 LOCATION:Ellis Park Stadium\, Jo'burg
 URL:https://inmycal.com/
 STATUS:CONFIRMED

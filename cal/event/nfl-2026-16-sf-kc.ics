@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-sf-kc@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261228T003008Z
 DTSTART:20261227T212500Z
 DTEND:20261228T004000Z
 TRANSP:OPAQUE
-SUMMARY:San Francisco 49ers @ Kansas City Chiefs
+SUMMARY:San Francisco 49ers @ Kansas City Chiefs (9-20)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:GEHA Field at Arrowhead Stadium
 URL:https://inmycal.com/nfl/kansas-city-chiefs/

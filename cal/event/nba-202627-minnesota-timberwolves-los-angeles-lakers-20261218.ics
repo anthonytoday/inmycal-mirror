@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-minnesota-timberwolves-los-angeles-lakers-20261218@sports.an
  thonytoday.com
-DTSTAMP:20261227T053047Z
+DTSTAMP:20261228T051714Z
 DTSTART:20261219T010000Z
 DTEND:20261219T033000Z
 TRANSP:OPAQUE
-SUMMARY:Los Angeles Lakers @ Minnesota Timberwolves (131-116)
+SUMMARY:Los Angeles Lakers @ Minnesota Timberwolves (131-114)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Target Center
 URL:https://inmycal.com/nba/minnesota-timberwolves/

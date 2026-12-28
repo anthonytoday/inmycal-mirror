@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2939798@sports.anthonytoday.com
+DTSTAMP:20261228T042154Z
+DTSTART:20270111T100000Z
+DTEND:20270111T140000Z
+TRANSP:OPAQUE
+SUMMARY:Shokichi Iwata vs Rene Santiago
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Tokyo\, Japan
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

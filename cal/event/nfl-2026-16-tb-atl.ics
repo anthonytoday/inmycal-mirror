@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-tb-atl@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261228T002041Z
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
 TRANSP:OPAQUE
-SUMMARY:Tampa Bay Buccaneers @ Atlanta Falcons
+SUMMARY:Tampa Bay Buccaneers @ Atlanta Falcons (26-9)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:Mercedes-Benz Stadium
 URL:https://inmycal.com/nfl/atlanta-falcons/
