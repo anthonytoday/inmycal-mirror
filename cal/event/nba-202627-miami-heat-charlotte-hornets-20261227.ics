@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-miami-heat-charlotte-hornets-20261227@sports.anthonytoday.co
  m
-DTSTAMP:20261228T003041Z
+DTSTAMP:20261228T082958Z
 DTSTART:20261227T230000Z
 DTEND:20261228T013000Z
 TRANSP:OPAQUE
-SUMMARY:Charlotte Hornets @ Miami Heat
+SUMMARY:Charlotte Hornets @ Miami Heat (129-123)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Kaseya Center
 URL:https://inmycal.com/nba/miami-heat/

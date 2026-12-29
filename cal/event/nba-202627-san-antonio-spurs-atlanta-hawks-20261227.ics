@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-san-antonio-spurs-atlanta-hawks-20261227@sports.anthonytoday
  .com
-DTSTAMP:20261228T003041Z
+DTSTAMP:20261228T121913Z
 DTSTART:20261228T000000Z
 DTEND:20261228T023000Z
 TRANSP:OPAQUE
-SUMMARY:Atlanta Hawks @ San Antonio Spurs
+SUMMARY:Atlanta Hawks @ San Antonio Spurs (96-132)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Frost Bank Center
 URL:https://inmycal.com/nba/san-antonio-spurs/

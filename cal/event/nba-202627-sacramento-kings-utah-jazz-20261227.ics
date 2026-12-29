@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-utah-jazz-20261227@sports.anthonytoday.com
-DTSTAMP:20261228T003041Z
+DTSTAMP:20261228T121913Z
 DTSTART:20261227T230000Z
 DTEND:20261228T013000Z
 TRANSP:OPAQUE
-SUMMARY:Utah Jazz @ Sacramento Kings
+SUMMARY:Utah Jazz @ Sacramento Kings (122-117)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/

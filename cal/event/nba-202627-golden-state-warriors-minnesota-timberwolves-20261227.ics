@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-golden-state-warriors-minnesota-timberwolves-20261227@sports
  .anthonytoday.com
-DTSTAMP:20261228T042139Z
+DTSTAMP:20261228T132442Z
 DTSTART:20261228T013000Z
 DTEND:20261228T040000Z
 TRANSP:OPAQUE
-SUMMARY:Minnesota Timberwolves @ Golden State Warriors
+SUMMARY:Minnesota Timberwolves @ Golden State Warriors (104-105)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Chase Center
 URL:https://inmycal.com/nba/golden-state-warriors/

@@ -5,13 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270227@sports.anthonytoday.com
-DTSTAMP:20261206T002828Z
+DTSTAMP:20261229T003059Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
-SUMMARY:UFC Fight Night 300
-DESCRIPTION:UFC\nStart time not published yet\; check the fight card on the
-  day.\nhttps://inmycal.com
+SUMMARY:UFC Fight Night: Fiziev vs. Ribovics
+DESCRIPTION:UFC\n\nAnnounced bouts\n--------------------\n• Rafael Fiziev
+  vs. Esteban Ribovics @155\n• Bruce Whitehead vs. Salhahuddin Everett @1
+ 70\n• Damien Anderson vs. Ryan Kuse @145\n• Alexia Thainara vs. Loopy 
+ Godínez @115\n• Lucas Armand vs. Adama Diop @265\n\nhttps://www.ufc.com
+ /event/ufc-fight-night-february-27-2027\n\nStart time not published yet\; 
+ check the fight card on the day.\n\nhttps://inmycal.com\n\nAccurate as of 
+ 29 Dec 2026\, 00:30 UTC
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT

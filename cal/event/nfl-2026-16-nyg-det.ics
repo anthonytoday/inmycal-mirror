@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-16-nyg-det@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20261229T074527Z
 DTSTART:20261229T011500Z
 DTEND:20261229T043000Z
 TRANSP:OPAQUE
-SUMMARY:New York Giants @ Detroit Lions
+SUMMARY:New York Giants @ Detroit Lions (10-17)
 DESCRIPTION:NFL\, Week 16\nhttps://inmycal.com
 LOCATION:Ford Field
 URL:https://inmycal.com/nfl/detroit-lions/

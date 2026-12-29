@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-orlando-magic-milwaukee-bucks-20261227@sports.anthonytoday.c
  om
-DTSTAMP:20261228T003041Z
+DTSTAMP:20261228T082958Z
 DTSTART:20261227T230000Z
 DTEND:20261228T013000Z
 TRANSP:OPAQUE
-SUMMARY:Milwaukee Bucks @ Orlando Magic
+SUMMARY:Milwaukee Bucks @ Orlando Magic (92-113)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Kia Center
 URL:https://inmycal.com/nba/orlando-magic/
