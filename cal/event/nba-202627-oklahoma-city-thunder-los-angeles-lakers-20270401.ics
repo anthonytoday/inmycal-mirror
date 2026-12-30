@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-oklahoma-city-thunder-los-angeles-lakers-20270401@sports.ant
  honytoday.com
-DTSTAMP:20261229T074515Z
+DTSTAMP:20261230T002105Z
 DTSTART:20270402T013000Z
 DTEND:20270402T040000Z
 TRANSP:OPAQUE
 SUMMARY:Los Angeles Lakers @ Oklahoma City Thunder
 DESCRIPTION:NBA\nhttps://inmycal.com
-LOCATION:Paycom Center
+LOCATION:Paycom Center\, Oklahoma City
 URL:https://inmycal.com/nba/oklahoma-city-thunder/
 STATUS:CONFIRMED
 END:VEVENT

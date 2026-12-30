@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-derby-county-sheffield-united@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261230T001656Z
 DTSTART:20261229T194500Z
 DTEND:20261229T214000Z
 TRANSP:OPAQUE
-SUMMARY:Derby County - Sheffield United
+SUMMARY:Derby County - Sheffield United (2-2)
 DESCRIPTION:Championship\, Matchday 24\nhttps://inmycal.com
 LOCATION:Pride Park\, Derby
 URL:https://inmycal.com/championship/derby-county/

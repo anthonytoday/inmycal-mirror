@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-memphis-grizzlies-dallas-mavericks-20270112@sports.anthonyto
  day.com
-DTSTAMP:20261229T074515Z
+DTSTAMP:20261230T074023Z
 DTSTART:20270113T010000Z
 DTEND:20270113T033000Z
 TRANSP:OPAQUE
 SUMMARY:Dallas Mavericks @ Memphis Grizzlies
 DESCRIPTION:NBA\nhttps://inmycal.com
-LOCATION:FedExForum
+LOCATION:FedExForum\, Memphis
 URL:https://inmycal.com/nba/memphis-grizzlies/
 STATUS:CONFIRMED
 END:VEVENT

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-norwich-city-charlton-athletic@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261230T001656Z
 DTSTART:20261229T194500Z
 DTEND:20261229T214000Z
 TRANSP:OPAQUE
-SUMMARY:Norwich City - Charlton Athletic
+SUMMARY:Norwich City - Charlton Athletic (1-0)
 DESCRIPTION:Championship\, Matchday 24\nhttps://inmycal.com
 LOCATION:Carrow Road\, Norwich
 URL:https://inmycal.com/championship/norwich-city/

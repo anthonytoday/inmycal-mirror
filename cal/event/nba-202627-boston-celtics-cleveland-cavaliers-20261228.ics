@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-boston-celtics-cleveland-cavaliers-20261228@sports.anthonyto
  day.com
-DTSTAMP:20261229T074558Z
+DTSTAMP:20261229T122854Z
 DTSTART:20261229T010000Z
 DTEND:20261229T033000Z
 TRANSP:OPAQUE
-SUMMARY:Cleveland Cavaliers @ Boston Celtics
+SUMMARY:Cleveland Cavaliers @ Boston Celtics (120-134)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:TD Garden
 URL:https://inmycal.com/nba/boston-celtics/

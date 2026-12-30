@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-everton-manchester-city@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261230T001552Z
 DTSTART:20261229T201500Z
 DTEND:20261229T221000Z
 TRANSP:OPAQUE
-SUMMARY:Everton - Manchester City
+SUMMARY:Everton - Manchester City (0-0)
 DESCRIPTION:Premier League\, Matchday 18\nhttps://inmycal.com
 LOCATION:Hill Dickinson Stadium\, Liverpool
 URL:https://inmycal.com/premier-league/everton/

@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:laliga-202627-atletico-madrid-real-sociedad@sports.anthonytoday.com
-DTSTAMP:20261104T043357Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261230T001614Z
+DTSTART:20270116T151500Z
+DTEND:20270116T171000Z
+TRANSP:OPAQUE
 SUMMARY:Atlético Madrid - Real Sociedad
-DESCRIPTION:La Liga\, Matchday 20\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:La Liga\, Matchday 20\nhttps://inmycal.com
 LOCATION:Metropolitano\, Madrid
 URL:https://inmycal.com/la-liga/atletico-madrid/
 STATUS:CONFIRMED

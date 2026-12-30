@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2939799@sports.anthonytoday.com
+DTSTAMP:20261230T003428Z
+DTSTART:20270124T030000Z
+DTEND:20270124T070000Z
+TRANSP:OPAQUE
+SUMMARY:Arnold Barboza Jr vs Oscar Duarte
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Anaheim
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

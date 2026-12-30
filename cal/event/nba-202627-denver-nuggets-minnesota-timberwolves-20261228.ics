@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-denver-nuggets-minnesota-timberwolves-20261228@sports.anthon
  ytoday.com
-DTSTAMP:20261229T074558Z
+DTSTAMP:20261230T001505Z
 DTSTART:20261229T033000Z
 DTEND:20261229T060000Z
 TRANSP:OPAQUE
-SUMMARY:Minnesota Timberwolves @ Denver Nuggets
+SUMMARY:Minnesota Timberwolves @ Denver Nuggets (113-101)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Ball Arena
 URL:https://inmycal.com/nba/denver-nuggets/

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-burnley-lincoln-city@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261230T001656Z
 DTSTART:20261229T194500Z
 DTEND:20261229T214000Z
 TRANSP:OPAQUE
-SUMMARY:Burnley - Lincoln City
+SUMMARY:Burnley - Lincoln City (1-0)
 DESCRIPTION:Championship\, Matchday 24\nhttps://inmycal.com
 LOCATION:Turf Moor\, Burnley
 URL:https://inmycal.com/championship/burnley/

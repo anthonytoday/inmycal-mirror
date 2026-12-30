@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-wrexham-blackburn-rovers@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
+DTSTAMP:20261230T001656Z
 DTSTART:20261229T180000Z
 DTEND:20261229T195500Z
 TRANSP:OPAQUE
-SUMMARY:Wrexham - Blackburn Rovers
+SUMMARY:Wrexham - Blackburn Rovers (0-1)
 DESCRIPTION:Championship\, Matchday 24\nhttps://inmycal.com
 LOCATION:Racecourse Ground\, Wrexham
 URL:https://inmycal.com/championship/wrexham/

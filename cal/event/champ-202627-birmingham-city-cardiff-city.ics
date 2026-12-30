@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-birmingham-city-cardiff-city@sports.anthonytoday.com
-DTSTAMP:20261222T190122Z
+DTSTAMP:20261230T001656Z
 DTSTART:20261229T200000Z
 DTEND:20261229T215500Z
 TRANSP:OPAQUE
-SUMMARY:Birmingham City - Cardiff City
+SUMMARY:Birmingham City - Cardiff City (3-4)
 DESCRIPTION:Championship\, Matchday 24\nhttps://inmycal.com
 LOCATION:St Andrew's\, Birmingham
 URL:https://inmycal.com/championship/birmingham-city/
