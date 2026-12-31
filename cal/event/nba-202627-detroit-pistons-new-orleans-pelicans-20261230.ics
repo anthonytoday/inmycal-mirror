@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-detroit-pistons-new-orleans-pelicans-20261230@sports.anthony
  today.com
-DTSTAMP:20261106T003438Z
+DTSTAMP:20261231T053123Z
 DTSTART:20261231T000000Z
 DTEND:20261231T023000Z
 TRANSP:OPAQUE
-SUMMARY:New Orleans Pelicans @ Detroit Pistons
+SUMMARY:New Orleans Pelicans @ Detroit Pistons (97-115)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Little Caesars Arena
 URL:https://inmycal.com/nba/detroit-pistons/

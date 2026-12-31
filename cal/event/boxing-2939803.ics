@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2939803@sports.anthonytoday.com
+DTSTAMP:20261231T003955Z
+DTSTART:20270306T190000Z
+DTEND:20270306T230000Z
+TRANSP:OPAQUE
+SUMMARY:Chris Eubank Jr vs Kell Brook
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Manchester\, UK
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

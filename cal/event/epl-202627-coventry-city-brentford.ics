@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-coventry-city-brentford@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261231T001558Z
 DTSTART:20261230T193000Z
 DTEND:20261230T212500Z
 TRANSP:OPAQUE
-SUMMARY:Coventry City - Brentford
+SUMMARY:Coventry City - Brentford (1-3)
 DESCRIPTION:Premier League\, Matchday 18\nhttps://inmycal.com
 LOCATION:Coventry Building Society Arena\, Coventry
 URL:https://inmycal.com/premier-league/coventry-city/

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-portland-trail-blazers-brooklyn-nets-20261229@sports.anthony
  today.com
-DTSTAMP:20261230T074136Z
+DTSTAMP:20261230T121921Z
 DTSTART:20261230T030000Z
 DTEND:20261230T053000Z
 TRANSP:OPAQUE
-SUMMARY:Brooklyn Nets @ Portland Trail Blazers
+SUMMARY:Brooklyn Nets @ Portland Trail Blazers (118-132)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Moda Center
 URL:https://inmycal.com/nba/portland-trail-blazers/

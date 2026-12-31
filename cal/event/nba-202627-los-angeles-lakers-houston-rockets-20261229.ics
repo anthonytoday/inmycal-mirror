@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-los-angeles-lakers-houston-rockets-20261229@sports.anthonyto
  day.com
-DTSTAMP:20261230T074136Z
+DTSTAMP:20261230T085602Z
 DTSTART:20261230T033000Z
 DTEND:20261230T060000Z
 TRANSP:OPAQUE
-SUMMARY:Houston Rockets @ Los Angeles Lakers
+SUMMARY:Houston Rockets @ Los Angeles Lakers (113-131)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Crypto.com Arena
 URL:https://inmycal.com/nba/los-angeles-lakers/

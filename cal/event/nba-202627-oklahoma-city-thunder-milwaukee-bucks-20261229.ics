@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-oklahoma-city-thunder-milwaukee-bucks-20261229@sports.anthon
  ytoday.com
-DTSTAMP:20261230T074136Z
+DTSTAMP:20261230T121508Z
 DTSTART:20261230T010000Z
 DTEND:20261230T033000Z
 TRANSP:OPAQUE
-SUMMARY:Milwaukee Bucks @ Oklahoma City Thunder
+SUMMARY:Milwaukee Bucks @ Oklahoma City Thunder (104-116)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Paycom Center
 URL:https://inmycal.com/nba/oklahoma-city-thunder/

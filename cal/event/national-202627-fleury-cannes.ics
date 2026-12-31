@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:national-202627-fleury-cannes@sports.anthonytoday.com
+DTSTAMP:20261105T064218Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:Fleury - Cannes
+DESCRIPTION:National\, Matchday 18\nKickoff time not announced yet.\nhttps:
+ //inmycal.com
+LOCATION:Stade Auguste Gentelet
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

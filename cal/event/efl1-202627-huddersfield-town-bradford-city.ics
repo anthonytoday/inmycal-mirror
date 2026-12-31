@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efl1-202627-huddersfield-town-bradford-city@sports.anthonytoday.com
+DTSTAMP:20261106T025135Z
+DTSTART:20270130T123000Z
+DTEND:20270130T142500Z
+TRANSP:OPAQUE
+SUMMARY:Huddersfield Town - Bradford City
+DESCRIPTION:League One\, Matchday 28\nhttps://inmycal.com
+LOCATION:Accu Stadium
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

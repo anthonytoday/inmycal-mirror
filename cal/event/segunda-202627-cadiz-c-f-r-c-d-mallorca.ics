@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-cadiz-c-f-r-c-d-mallorca@sports.anthonytoday.com
+DTSTAMP:20261231T052512Z
+DTSTART:20270115T193000Z
+DTEND:20270115T212500Z
+TRANSP:OPAQUE
+SUMMARY:Cádiz C. F. - R. C. D. Mallorca
+DESCRIPTION:Segunda División\, Jornada 22\nhttps://inmycal.com
+LOCATION:Nuevo Mirandilla
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

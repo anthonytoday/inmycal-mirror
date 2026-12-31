@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-aston-villa-liverpool@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261231T001558Z
 DTSTART:20261230T201500Z
 DTEND:20261230T221000Z
 TRANSP:OPAQUE
-SUMMARY:Aston Villa - Liverpool
+SUMMARY:Aston Villa - Liverpool (2-5)
 DESCRIPTION:Premier League\, Matchday 18\nhttps://inmycal.com
 LOCATION:Villa Park\, Birmingham
 URL:https://inmycal.com/premier-league/aston-villa/

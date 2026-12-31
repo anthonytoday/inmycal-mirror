@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:epl-202627-ipswich-town-chelsea@sports.anthonytoday.com
-DTSTAMP:20261104T043335Z
+DTSTAMP:20261231T001558Z
 DTSTART:20261230T201500Z
 DTEND:20261230T221000Z
 TRANSP:OPAQUE
-SUMMARY:Ipswich Town - Chelsea
+SUMMARY:Ipswich Town - Chelsea (0-4)
 DESCRIPTION:Premier League\, Matchday 18\nhttps://inmycal.com
 LOCATION:Portman Road\, Ipswich
 URL:https://inmycal.com/premier-league/ipswich-town/

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2941533@sports.anthonytoday.com
+DTSTAMP:20261230T085912Z
+DTSTART:20270131T030000Z
+DTEND:20270131T070000Z
+TRANSP:OPAQUE
+SUMMARY:Lindolfo Delgado vs Arthur Biyarslanov
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:Bleaulive Theatre\, Las Vegas\, NV
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

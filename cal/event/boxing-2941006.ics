@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boxing-2941006@sports.anthonytoday.com
+DTSTAMP:20261230T143237Z
+DTSTART:20270221T000000Z
+DTEND:20270221T040000Z
+TRANSP:OPAQUE
+SUMMARY:Caroline Dubois vs Stephanie Han
+DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
+ time replaces it once published.\nhttps://inmycal.com
+LOCATION:GECU Arena at the Don Haskins Center\, El Paso
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

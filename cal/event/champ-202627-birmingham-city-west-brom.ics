@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-birmingham-city-west-brom@sports.anthonytoday.com
-DTSTAMP:20261223T104232Z
-DTSTART:20270227T150000Z
-DTEND:20270227T165500Z
-TRANSP:OPAQUE
+DTSTAMP:20261230T084410Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
 SUMMARY:Birmingham City - West Brom
-DESCRIPTION:Championship\, Matchday 34\nhttps://inmycal.com
+DESCRIPTION:Championship\, Matchday 34\nKickoff time not announced yet.\nht
+ tps://inmycal.com
 LOCATION:St Andrew's\, Birmingham
 URL:https://inmycal.com/championship/birmingham-city/
 STATUS:CONFIRMED

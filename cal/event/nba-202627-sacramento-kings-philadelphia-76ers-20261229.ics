@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-philadelphia-76ers-20261229@sports.anthonyt
  oday.com
-DTSTAMP:20261230T074136Z
+DTSTAMP:20261230T121921Z
 DTSTART:20261230T030000Z
 DTEND:20261230T053000Z
 TRANSP:OPAQUE
-SUMMARY:Philadelphia 76ers @ Sacramento Kings
+SUMMARY:Philadelphia 76ers @ Sacramento Kings (128-85)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/

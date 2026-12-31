@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-charlotte-hornets-san-antonio-spurs-20261231@sports.anthonyt
  oday.com
-DTSTAMP:20261106T022146Z
+DTSTAMP:20261231T003824Z
 DTSTART:20261231T180000Z
 DTEND:20261231T203000Z
 TRANSP:OPAQUE
 SUMMARY:San Antonio Spurs @ Charlotte Hornets
 DESCRIPTION:NBA\nhttps://inmycal.com
-LOCATION:Spectrum Center
+LOCATION:Spectrum Center\, Charlotte
 URL:https://inmycal.com/nba/charlotte-hornets/
 STATUS:CONFIRMED
 END:VEVENT

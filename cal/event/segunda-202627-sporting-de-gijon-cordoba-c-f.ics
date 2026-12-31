@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-sporting-de-gijon-cordoba-c-f@sports.anthonytoday.com
+DTSTAMP:20261231T052512Z
+DTSTART:20270110T173000Z
+DTEND:20270110T192500Z
+TRANSP:OPAQUE
+SUMMARY:Sporting de Gijón - Córdoba C. F.
+DESCRIPTION:Segunda División\, Jornada 21\nhttps://inmycal.com
+LOCATION:El Molinón
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

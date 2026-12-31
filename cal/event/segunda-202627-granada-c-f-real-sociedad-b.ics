@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-granada-c-f-real-sociedad-b@sports.anthonytoday.com
+DTSTAMP:20261231T052512Z
+DTSTART:20270117T151500Z
+DTEND:20270117T171000Z
+TRANSP:OPAQUE
+SUMMARY:Granada C. F. - Real Sociedad "B"
+DESCRIPTION:Segunda División\, Jornada 22\nhttps://inmycal.com
+LOCATION:Nuevo Los Cármenes
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

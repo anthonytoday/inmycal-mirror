@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-atlanta-hawks-chicago-bulls-20261229@sports.anthonytoday.com
-DTSTAMP:20261230T003416Z
+DTSTAMP:20261230T123904Z
 DTSTART:20261230T000000Z
 DTEND:20261230T023000Z
 TRANSP:OPAQUE
-SUMMARY:Chicago Bulls @ Atlanta Hawks
+SUMMARY:Chicago Bulls @ Atlanta Hawks (111-112)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:State Farm Arena
 URL:https://inmycal.com/nba/atlanta-hawks/

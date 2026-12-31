@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-middlesbrough-birmingham-city@sports.anthonytoday.com
-DTSTAMP:20261223T104232Z
-DTSTART:20270220T150000Z
-DTEND:20270220T165500Z
-TRANSP:OPAQUE
+DTSTAMP:20261230T084410Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+TRANSP:TRANSPARENT
 SUMMARY:Middlesbrough - Birmingham City
-DESCRIPTION:Championship\, Matchday 33\nhttps://inmycal.com
+DESCRIPTION:Championship\, Matchday 33\nKickoff time not announced yet.\nht
+ tps://inmycal.com
 LOCATION:Riverside Stadium\, Middlesbrough
 URL:https://inmycal.com/championship/middlesbrough/
 STATUS:CONFIRMED

@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-charlotte-hornets-orlando-magic-20261229@sports.anthonytoday
  .com
-DTSTAMP:20261230T003416Z
+DTSTAMP:20261231T003824Z
 DTSTART:20261230T000000Z
 DTEND:20261230T023000Z
 TRANSP:OPAQUE
-SUMMARY:Orlando Magic @ Charlotte Hornets
+SUMMARY:Orlando Magic @ Charlotte Hornets (79-102)
 DESCRIPTION:NBA\nhttps://inmycal.com
-LOCATION:Spectrum Center
+LOCATION:Spectrum Center\, Charlotte
 URL:https://inmycal.com/nba/charlotte-hornets/
 STATUS:CONFIRMED
 END:VEVENT

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:national-202627-paris-13-atletico-villefranche-beaujolais@sports.anthon
+ ytoday.com
+DTSTAMP:20261105T064218Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:Paris 13 Atletico - Villefranche Beaujolais
+DESCRIPTION:National\, Matchday 18\nKickoff time not announced yet.\nhttps:
+ //inmycal.com
+LOCATION:Stade Sébastien-Charléty
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

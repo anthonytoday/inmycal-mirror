@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-indiana-pacers-los-angeles-clippers-20261229@sports.anthonyt
  oday.com
-DTSTAMP:20261230T003416Z
+DTSTAMP:20261230T151522Z
 DTSTART:20261230T000000Z
 DTEND:20261230T023000Z
 TRANSP:OPAQUE
-SUMMARY:Los Angeles Clippers @ Indiana Pacers
+SUMMARY:Los Angeles Clippers @ Indiana Pacers (118-120)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Gainbridge Fieldhouse
 URL:https://inmycal.com/nba/indiana-pacers/

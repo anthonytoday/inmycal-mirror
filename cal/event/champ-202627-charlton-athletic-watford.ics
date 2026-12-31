@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-charlton-athletic-watford@sports.anthonytoday.com
-DTSTAMP:20261226T001707Z
-DTSTART:20270116T150000Z
-DTEND:20270116T165500Z
-TRANSP:OPAQUE
+DTSTAMP:20261230T084410Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
 SUMMARY:Charlton Athletic - Watford
-DESCRIPTION:Championship\, Matchday 26\nhttps://inmycal.com
+DESCRIPTION:Championship\, Matchday 26\nKickoff time not announced yet.\nht
+ tps://inmycal.com
 LOCATION:The Valley\, London
 URL:https://inmycal.com/championship/charlton-athletic/
 STATUS:CONFIRMED

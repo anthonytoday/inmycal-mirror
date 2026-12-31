@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-c-d-eldense-albacete-balompie@sports.anthonytoday.com
+DTSTAMP:20261231T052512Z
+DTSTART:20270116T200000Z
+DTEND:20270116T215500Z
+TRANSP:OPAQUE
+SUMMARY:C. D. Eldense - Albacete Balompié
+DESCRIPTION:Segunda División\, Jornada 22\nhttps://inmycal.com
+LOCATION:Nuevo Pepico Amat
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-real-sociedad-b-c-d-eldense@sports.anthonytoday.com
+DTSTAMP:20261231T052512Z
+DTSTART:20270111T193000Z
+DTEND:20270111T212500Z
+TRANSP:OPAQUE
+SUMMARY:Real Sociedad "B" - C. D. Eldense
+DESCRIPTION:Segunda División\, Jornada 21\nhttps://inmycal.com
+LOCATION:Zubieta
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-real-valladolid-c-f-a-d-ceuta-f-c@sports.anthonytoday.co
+ m
+DTSTAMP:20261231T052512Z
+DTSTART:20270116T130000Z
+DTEND:20270116T145500Z
+TRANSP:OPAQUE
+SUMMARY:Real Valladolid C. F. - A. D. Ceuta F. C.
+DESCRIPTION:Segunda División\, Jornada 22\nhttps://inmycal.com
+LOCATION:José Zorrilla
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

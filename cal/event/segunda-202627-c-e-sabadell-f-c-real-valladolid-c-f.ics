@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:segunda-202627-c-e-sabadell-f-c-real-valladolid-c-f@sports.anthonytoday
+ .com
+DTSTAMP:20261231T052512Z
+DTSTART:20270108T193000Z
+DTEND:20270108T212500Z
+TRANSP:OPAQUE
+SUMMARY:C. E. Sabadell F. C. - Real Valladolid C. F.
+DESCRIPTION:Segunda División\, Jornada 21\nhttps://inmycal.com
+LOCATION:Nova Creu Alta
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
