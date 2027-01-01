@@ -6,13 +6,13 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-new-orleans-pelicans-dallas-mavericks-20270122@sports.anthon
  ytoday.com
-DTSTAMP:20261231T053123Z
+DTSTAMP:20270101T002106Z
 DTSTART:20270123T010000Z
 DTEND:20270123T033000Z
 TRANSP:OPAQUE
 SUMMARY:Dallas Mavericks @ New Orleans Pelicans
 DESCRIPTION:NBA\nhttps://inmycal.com
-LOCATION:Smoothie King Center\, New Orleans
+LOCATION:Smoothie King Center
 URL:https://inmycal.com/nba/new-orleans-pelicans/
 STATUS:CONFIRMED
 END:VEVENT

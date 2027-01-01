@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-chicago-bulls-boston-celtics-20261230@sports.anthonytoday.co
  m
-DTSTAMP:20261231T053200Z
+DTSTAMP:20261231T123316Z
 DTSTART:20261231T010000Z
 DTEND:20261231T033000Z
 TRANSP:OPAQUE
-SUMMARY:Boston Celtics @ Chicago Bulls
+SUMMARY:Boston Celtics @ Chicago Bulls (115-100)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:United Center
 URL:https://inmycal.com/nba/chicago-bulls/

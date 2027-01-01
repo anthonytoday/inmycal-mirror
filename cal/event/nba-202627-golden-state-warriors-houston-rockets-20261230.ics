@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-golden-state-warriors-houston-rockets-20261230@sports.anthon
  ytoday.com
-DTSTAMP:20261231T053200Z
+DTSTAMP:20261231T121510Z
 DTSTART:20261231T030000Z
 DTEND:20261231T053000Z
 TRANSP:OPAQUE
-SUMMARY:Houston Rockets @ Golden State Warriors
+SUMMARY:Houston Rockets @ Golden State Warriors (104-105)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Chase Center
 URL:https://inmycal.com/nba/golden-state-warriors/

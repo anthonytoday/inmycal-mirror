@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:boxing-2941535@sports.anthonytoday.com
-DTSTAMP:20261230T085912Z
+DTSTAMP:20261231T133854Z
 DTSTART:20270104T000000Z
 DTEND:20270104T040000Z
 TRANSP:OPAQUE
 SUMMARY:Armando Martinez Jr vs Eridson Garcia
 DESCRIPTION:Boxing\nMain card at the usual 7 pm local start\; the official 
  time replaces it once published.\nhttps://inmycal.com
-LOCATION:Seminole Hard Rock Hotel & Casino Hollywood\, Hollywood\, FL
+LOCATION:Seminole Hard Rock Hotel & Casino\, Hollywood\, FL
 URL:https://inmycal.com/
 STATUS:CONFIRMED
 END:VEVENT
