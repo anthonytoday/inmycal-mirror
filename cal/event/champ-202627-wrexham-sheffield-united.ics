@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-wrexham-sheffield-united@sports.anthonytoday.com
-DTSTAMP:20261105T024819Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20270102T001720Z
+DTSTART:20270123T150000Z
+DTEND:20270123T165500Z
+TRANSP:OPAQUE
 SUMMARY:Wrexham - Sheffield United
-DESCRIPTION:Championship\, Matchday 27\nKickoff time not announced yet.\nht
- tps://inmycal.com
+DESCRIPTION:Championship\, Matchday 27\nhttps://inmycal.com
 LOCATION:Racecourse Ground\, Wrexham
 URL:https://inmycal.com/championship/wrexham/
 STATUS:CONFIRMED

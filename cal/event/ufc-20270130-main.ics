@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270130-main@sports.anthonytoday.com
-DTSTAMP:20261115T074858Z
-DTSTART:20270131T010000Z
-DTEND:20270131T043000Z
+DTSTAMP:20270102T003007Z
+DTSTART:20270130T230000Z
+DTEND:20270131T023000Z
 TRANSP:OPAQUE
 SUMMARY:UFC 336: Van vs. Kape
 DESCRIPTION:UFC\n\nMain card\n--------------------\n• Joshua Van (c) vs. 
  Manel Kape @125 (title)\n• Carlos Prates vs. Michael Morales @170 (title
- )\n\nhttps://www.ufc.com/event/ufc-336\n\nEstimated start (usual start for
-  the region)\; the official time replaces it once published.\n\nhttps://in
- mycal.com\n\nAccurate as of 7 Nov 2026\, 05:37 UTC
+ )\n\nhttps://www.ufc.com/event/ufc-336\n\nStart time from TheSportsDB.\n\n
+ https://inmycal.com\n\nAccurate as of 7 Nov 2026\, 05:37 UTC
 LOCATION:Scotiabank Arena\, Toronto\, Canada
 URL:https://inmycal.com/
 STATUS:CONFIRMED

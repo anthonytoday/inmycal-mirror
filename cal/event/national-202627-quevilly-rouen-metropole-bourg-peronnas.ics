@@ -6,13 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:national-202627-quevilly-rouen-metropole-bourg-peronnas@sports.anthonyt
  oday.com
-DTSTAMP:20261105T064218Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20270102T002550Z
+DTSTART:20270123T134500Z
+DTEND:20270123T154000Z
+TRANSP:OPAQUE
 SUMMARY:Quevilly-Rouen Métropole - Bourg-Péronnas
-DESCRIPTION:National\, Matchday 17\nKickoff time not announced yet.\nhttps:
- //inmycal.com
+DESCRIPTION:National\, Matchday 17\nhttps://inmycal.com
 LOCATION:Stade Robert Diochon
 URL:https://inmycal.com/
 STATUS:CONFIRMED

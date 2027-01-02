@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:national-202627-versailles-fleury@sports.anthonytoday.com
-DTSTAMP:20261105T064218Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20270102T002550Z
+DTSTART:20270123T134500Z
+DTEND:20270123T154000Z
+TRANSP:OPAQUE
 SUMMARY:Versailles - Fleury
-DESCRIPTION:National\, Matchday 17\nKickoff time not announced yet.\nhttps:
- //inmycal.com
+DESCRIPTION:National\, Matchday 17\nhttps://inmycal.com
 LOCATION:Stade Municipal Georges Lefèvre
 URL:https://inmycal.com/
 STATUS:CONFIRMED

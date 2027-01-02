@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ligue1-202627-auxerre-strasbourg@sports.anthonytoday.com
-DTSTAMP:20261104T043413Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20270102T032233Z
+DTSTART:20270213T194500Z
+DTEND:20270213T214000Z
+TRANSP:OPAQUE
 SUMMARY:Auxerre - Strasbourg
-DESCRIPTION:Ligue 1\, Matchday 20\nKickoff time not announced yet.\nhttps:/
- /inmycal.com
+DESCRIPTION:Ligue 1\, Matchday 20\nhttps://inmycal.com
 LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
 URL:https://inmycal.com/ligue-1/auxerre/
 STATUS:CONFIRMED

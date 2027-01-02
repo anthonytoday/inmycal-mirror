@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-cleveland-cavaliers-los-angeles-clippers-20261231@sports.ant
  honytoday.com
-DTSTAMP:20270101T003522Z
+DTSTAMP:20270101T121506Z
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
 TRANSP:OPAQUE
-SUMMARY:Los Angeles Clippers @ Cleveland Cavaliers
+SUMMARY:Los Angeles Clippers @ Cleveland Cavaliers (123-135)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Rocket Arena
 URL:https://inmycal.com/nba/cleveland-cavaliers/

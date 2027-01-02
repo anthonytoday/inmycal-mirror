@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270130-prelims@sports.anthonytoday.com
-DTSTAMP:20261107T053726Z
-DTSTART:20270130T230000Z
-DTEND:20270131T010000Z
+DTSTAMP:20270102T003007Z
+DTSTART:20270130T210000Z
+DTEND:20270130T230000Z
 TRANSP:OPAQUE
 SUMMARY:UFC 336: Van vs. Kape (Prelims)
-DESCRIPTION:UFC\nPrelims. Estimated start (usual start for the region)\; th
- e official time replaces it once published.\nhttps://inmycal.com
+DESCRIPTION:UFC\nPrelims. Start time from TheSportsDB.\nhttps://inmycal.com
 LOCATION:Scotiabank Arena\, Toronto\, Canada
 URL:https://inmycal.com/
 STATUS:CONFIRMED

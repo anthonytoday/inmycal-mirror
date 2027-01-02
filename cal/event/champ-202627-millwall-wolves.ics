@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:champ-202627-millwall-wolves@sports.anthonytoday.com
-DTSTAMP:20261222T182939Z
+DTSTAMP:20270102T032236Z
 DTSTART:20270101T123000Z
 DTEND:20270101T142500Z
 TRANSP:OPAQUE
-SUMMARY:Millwall - Wolves
+SUMMARY:Millwall - Wolves (2-0)
 DESCRIPTION:Championship\, Matchday 25\nhttps://inmycal.com
 LOCATION:The Den\, London
 URL:https://inmycal.com/championship/millwall/

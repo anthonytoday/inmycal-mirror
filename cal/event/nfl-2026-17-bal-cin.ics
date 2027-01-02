@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nfl-2026-17-bal-cin@sports.anthonytoday.com
-DTSTAMP:20261105T030314Z
+DTSTAMP:20270101T122112Z
 DTSTART:20270101T011500Z
 DTEND:20270101T043000Z
 TRANSP:OPAQUE
-SUMMARY:Baltimore Ravens @ Cincinnati Bengals
+SUMMARY:Baltimore Ravens @ Cincinnati Bengals (30-37)
 DESCRIPTION:NFL\, Week 17\nhttps://inmycal.com
 LOCATION:Paycor Stadium
 URL:https://inmycal.com/nfl/cincinnati-bengals/

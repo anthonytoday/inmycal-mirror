@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-indiana-pacers-orlando-magic-20261231@sports.anthonytoday.co
  m
-DTSTAMP:20270101T003522Z
+DTSTAMP:20270101T122128Z
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
 TRANSP:OPAQUE
-SUMMARY:Orlando Magic @ Indiana Pacers
+SUMMARY:Orlando Magic @ Indiana Pacers (135-110)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Gainbridge Fieldhouse
 URL:https://inmycal.com/nba/indiana-pacers/

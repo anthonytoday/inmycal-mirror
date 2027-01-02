@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cdf-202627-us-concarneau-paris-saint-germain@sports.anthonytoday.com
-DTSTAMP:20261222T050133Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-TRANSP:TRANSPARENT
+DTSTAMP:20270102T032716Z
+DTSTART:20270109T200000Z
+DTEND:20270109T215500Z
+TRANSP:OPAQUE
 SUMMARY:US Concarneau - Paris Saint-Germain [CDF]
-DESCRIPTION:Coupe de France\, Round of 32\nKickoff time not announced yet.\
- nhttps://inmycal.com
+DESCRIPTION:Coupe de France\, Round of 32\nhttps://inmycal.com
 LOCATION:Stade Guy-Piriou\, Concarneau
 URL:https://inmycal.com/
 STATUS:CONFIRMED

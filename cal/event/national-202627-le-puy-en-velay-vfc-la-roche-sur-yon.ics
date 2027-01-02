@@ -6,13 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:national-202627-le-puy-en-velay-vfc-la-roche-sur-yon@sports.anthonytoda
  y.com
-DTSTAMP:20261105T064218Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20270102T002550Z
+DTSTART:20270123T134500Z
+DTEND:20270123T154000Z
+TRANSP:OPAQUE
 SUMMARY:Le Puy-en-Velay - VFC La Roche-sur-Yon
-DESCRIPTION:National\, Matchday 17\nKickoff time not announced yet.\nhttps:
- //inmycal.com
+DESCRIPTION:National\, Matchday 17\nhttps://inmycal.com
 LOCATION:Stade Charles Massot
 URL:https://inmycal.com/
 STATUS:CONFIRMED

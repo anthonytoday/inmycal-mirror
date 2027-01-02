@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-oklahoma-city-thunder-miami-heat-20261231@sports.anthonytoda
  y.com
-DTSTAMP:20261106T003438Z
+DTSTAMP:20270101T122132Z
 DTSTART:20270101T010000Z
 DTEND:20270101T033000Z
 TRANSP:OPAQUE
-SUMMARY:Miami Heat @ Oklahoma City Thunder
+SUMMARY:Miami Heat @ Oklahoma City Thunder (109-114)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Paycom Center
 URL:https://inmycal.com/nba/oklahoma-city-thunder/

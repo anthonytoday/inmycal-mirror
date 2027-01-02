@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//inmycal.com//InMyCal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ufc-20270227-prelims@sports.anthonytoday.com
+DTSTAMP:20270102T003007Z
+DTSTART:20270227T220000Z
+DTEND:20270228T000000Z
+TRANSP:OPAQUE
+SUMMARY:UFC Fight Night: Fiziev vs. Ribovics (Prelims)
+DESCRIPTION:UFC\n\nAnnounced bouts\n--------------------\n• Rafael Fiziev
+  vs. Esteban Ribovics @155\n• Bruce Whitehead vs. Salhahuddin Everett @1
+ 70\n• Damien Anderson vs. Ryan Kuse @145\n• Alexia Thainara vs. Loopy 
+ Godínez @115\n• Lucas Armand vs. Adama Diop @265\n\nhttps://www.ufc.com
+ /event/ufc-fight-night-february-27-2027\n\nStart time from TheSportsDB.\n\
+ nhttps://inmycal.com\n\nAccurate as of 29 Dec 2026\, 00:30 UTC
+URL:https://inmycal.com/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

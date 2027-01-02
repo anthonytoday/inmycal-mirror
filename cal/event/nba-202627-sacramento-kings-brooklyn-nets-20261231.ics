@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-sacramento-kings-brooklyn-nets-20261231@sports.anthonytoday.
  com
-DTSTAMP:20270101T003522Z
+DTSTAMP:20270102T002925Z
 DTSTART:20261231T230000Z
 DTEND:20270101T013000Z
 TRANSP:OPAQUE
-SUMMARY:Brooklyn Nets @ Sacramento Kings
+SUMMARY:Brooklyn Nets @ Sacramento Kings (129-104)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Golden 1 Center
 URL:https://inmycal.com/nba/sacramento-kings/

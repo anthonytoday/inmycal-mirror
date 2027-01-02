@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-phoenix-suns-new-york-knicks-20261231@sports.anthonytoday.co
  m
-DTSTAMP:20261106T013708Z
+DTSTAMP:20270101T122132Z
 DTSTART:20270101T020000Z
 DTEND:20270101T043000Z
 TRANSP:OPAQUE
-SUMMARY:New York Knicks @ Phoenix Suns
+SUMMARY:New York Knicks @ Phoenix Suns (102-121)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:Mortgage Matchup Center
 URL:https://inmycal.com/nba/phoenix-suns/

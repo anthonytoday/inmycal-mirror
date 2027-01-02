@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nba-202627-atlanta-hawks-milwaukee-bucks-20261231@sports.anthonytoday.c
  om
-DTSTAMP:20270101T003522Z
+DTSTAMP:20270101T122132Z
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
 TRANSP:OPAQUE
-SUMMARY:Milwaukee Bucks @ Atlanta Hawks
+SUMMARY:Milwaukee Bucks @ Atlanta Hawks (111-128)
 DESCRIPTION:NBA\nhttps://inmycal.com
 LOCATION:State Farm Arena
 URL:https://inmycal.com/nba/atlanta-hawks/

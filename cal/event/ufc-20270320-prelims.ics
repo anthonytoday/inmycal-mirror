@@ -5,13 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ufc-20270320-prelims@sports.anthonytoday.com
-DTSTAMP:20261217T003415Z
-DTSTART:20270320T190000Z
-DTEND:20270320T210000Z
+DTSTAMP:20270102T003007Z
+DTSTART:20270320T170000Z
+DTEND:20270320T190000Z
 TRANSP:OPAQUE
 SUMMARY:UFC Fight Night 302 (Prelims)
-DESCRIPTION:UFC\nPrelims. Estimated start (usual start for the region)\; th
- e official time replaces it once published.\nhttps://inmycal.com
+DESCRIPTION:UFC\nPrelims. Start time from TheSportsDB.\nhttps://inmycal.com
 LOCATION:The O2 Arena\, London\, UK
 URL:https://inmycal.com/
 STATUS:CONFIRMED
